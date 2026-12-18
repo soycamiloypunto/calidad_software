@@ -1,0 +1,1169 @@
+﻿Sesión sincrónica Calidad de software-bxa-mofn-jmg
+Asistentes
+AIMER JOSE MACIAS CAMPOS, ANDRES FELIPE MENA ROJAS, ANDRES SEBASTIAN TARAZONA RIVERA, ANGELA MARIA ZEA MESA, ARLEY MONROY ORTEGA, BREINER JOSE LLANOS LOPEZ, CARLOS MAURICIO PASSOS GUTIERREZ, CRISTIAN CAMILO PARRA GARAVITO, DAVID ENRIQUE GIRAL OSPINA, DAVID MORALES LADINO, DAYANA MORENO GONZALEZ, DAYRON ALEXANDER NONTOA ESPINOSA, DIANA CAROLINA MORA CALDERON, DIDIER CHÁVEZ GONZÁLEZ, EDGAR JOSE SALAS SUAREZ, EDISSON SABOGAL CESPEDES, EDWIN GIOVANNI AGUDELO GONZALEZ, ELIAN RODOLFO CASALLAS QUINTERO, ELKIN ANDRÉS PACHECO CORDOBA, GEORGE DAN CALDERON MORALES, HECTOR ADOLFO HERNANDEZ PRIETO, HENRY ARLEY MENDEZ ORTIZ, JEAN PAUL ANDRES CORREA MONTOYA, JHOJAN ALEXANDER ALZATE TORRES, JONATHAN STEVEN HERRERA ROMERO, JOSE ANGEL BARRAGAN VARGAS, JOSE ANTONIO GOMEZ, JUAN CAMILO ROCHA MARTINEZ, JUAN DAVID AGUIAR CRUZ, JUAN DAVID CANGREJO QUINTERO, JUAN DAVID CAPERA CASTRILLON, JUAN ESTEBAN FEIJOO MORALES, JULIO MARIO RAMOS BROCHERO, KAREN ANDREA CULMAN TACUMA, KEINER HUGO BERTEL SANJUAN, KEVIN CAMILO GELVEZ LEON, KEVIN GAVIRIA MARTINEZ, LAURA SOFIA GASCA TORRES, LEIDY ALEJANDRA RODRIGUEZ PEÑA, LIZBETH CAMILA MEDRANO FRANCO, LOUIS ALBERTO MOSQUERA AUDOR, MIGUEL ANGEL CARDENAS GOMEZ, OMAR DAVID CUELLO CASTRO, RAUL ALBERTO RIVERA DIAZ, ROBERTO JOSE LOPEZ MARQUEZ, ROBINSON URREGO GOEZ, SAMUEL RODRIGUEZ QUITIAN, SAMUEL VELASQUEZ AGUIRRE, SANTIAGO DAVID CASTRO MEDINA, SARAI JOHANNA GONZALEZ VARGAS, SERGIO ALEXANDER MORA NOVOA, VALENTINA SUÁREZ GARCÍA, WILLIAM HUMBERTO ESPINEL CORREDOR, YEIMY CAROLINA GOMEZ ESCOBAR, YOANIS SHAILETH ROMEO ACOSTA, YOHN ESTIVEN PEREZ MATALLANA
+Transcripción
+00:10:00
+SERGIO ALEXANDER MORA NOVOA: Hola, hola.
+SERGIO ALEXANDER MORA NOVOA: Muy buenas tardes para todos y todas.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo están?
+DAYRON ALEXANDER NONTOA ESPINOSA: Buenas tardes,
+AIMER JOSE MACIAS CAMPOS: Buenas tardes.
+SANTIAGO DAVID CASTRO MEDINA: Hola,
+CRISTIAN CAMILO PARRA GARAVITO: Buenas tardes,
+SANTIAGO DAVID CASTRO MEDINA: ¿qué tal?
+BREINER JOSE LLANOS LOPEZ: No tardes.
+CRISTIAN CAMILO PARRA GARAVITO: instructor
+BREINER JOSE LLANOS LOPEZ: Bien,
+LOUIS ALBERTO MOSQUERA AUDOR: Buenas tardes,
+SERGIO ALEXANDER MORA NOVOA: Excelente,
+BREINER JOSE LLANOS LOPEZ: señor.
+SERGIO ALEXANDER MORA NOVOA: excelente.
+SERGIO ALEXANDER MORA NOVOA: Me alegra que se encuentren muy bien en la tarde noche del día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Bien, primero que todo me voy a presentar.
+SERGIO ALEXANDER MORA NOVOA: Discúlpame, Breiner, tienes el micro encendido, te lo voy a silenciar.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Eh, ah, listo.
+SERGIO ALEXANDER MORA NOVOA: Eh, primero que todo me voy a presentar, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Mi nombre es Sergio Alexander Moranovoa.
+SERGIO ALEXANDER MORA NOVOA: Eh, soy ingeniero de sistemas, cuento con una especialización en pedagogía para el desarrollo de la inteligencia y otra especialización en gestión de tecnologías de la información.
+SERGIO ALEXANDER MORA NOVOA: E ya en el ámbito profesional cuento con año y medio de experiencia en la parte de desarrollo de administración de páginas web y también un año en la parte de administración de redes eh de telecomunicaciones.
+SERGIO ALEXANDER MORA NOVOA: Y ya como docente cuento con 8 años de experiencia.
+SERGIO ALEXANDER MORA NOVOA: Teniendo en cuenta esto, pues voy a ser su tutor e o docente durante esta asignatura que es calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Nos estaremos encontrando, pues estas próximas 8 semanas, pues viendo diferentes aspectos que son relevantes y que tienen que ver puntualmente con lo que es la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, teniendo en cuenta esto, eh primero que todo quisiera saber, bueno, acá ya todos son estudiantes que vienen eh de manera normal en la en la institución, en la CUN Hoy.
+SERGIO ALEXANDER MORA NOVOA: ¿Hay alguno de ustedes que esté llegando eh de homologación, que sean nuevos ahorita en la institución?
+SERGIO ALEXANDER MORA NOVOA: Me gustaría que me cuente.
+SERGIO ALEXANDER MORA NOVOA: Puede ser por el chat.
+SERGIO ALEXANDER MORA NOVOA: Eh, o si quieren también hablar, levantar la manito.
+SERGIO ALEXANDER MORA NOVOA: Nos cuentan.
+SERGIO ALEXANDER MORA NOVOA: Juan Camilo, levanta la tienes la manito levantada.
+JUAN CAMILO ROCHA MARTINEZ: Buenas noches, profesor.
+JUAN CAMILO ROCHA MARTINEZ: Buenas noches, compañero.
+JUAN CAMILO ROCHA MARTINEZ: Bueno, en mi caso vengo homologado,
+SERGIO ALEXANDER MORA NOVOA: Buenas noches.
+JUAN CAMILO ROCHA MARTINEZ: disculpen, eh, octavo semestre y sí,
+SERGIO ALEXANDER MORA NOVOA: Okay.
+JUAN CAMILO ROCHA MARTINEZ: pues estamos un poquito enredados algunos.
+JUAN CAMILO ROCHA MARTINEZ: En mi caso, pues lo estoy porque a somos nuevos, como quien dice, primíparo y sí tenemos muchas confusiones.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Juan Camilo, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, eh para contextualizarle un poquito de ti a tus compañeros, pues justamente estas primeras sesiones para hm eh abordar esos aspectos generales en torno pues desde mi parte de la asignatura y también pues les voy a hacer un recorrido a la plataforma,
+SERGIO ALEXANDER MORA NOVOA: actividades y demás para que les quede muy claro eh cómo se van a abordar las diferentes actividades.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, para que también lo tengas en cuenta.
+SERGIO ALEXANDER MORA NOVOA: José Antonio, cuéntanos.
+JOSE ANTONIO GOMEZ: Profe, buenas noches.
+JOSE ANTONIO GOMEZ: ¿Cómo está, profe?
+JOSE ANTONIO GOMEZ: Sí,
+SERGIO ALEXANDER MORA NOVOA: Buenas noches.
+JOSE ANTONIO GOMEZ: yo también estoy con el compañero.
+JOSE ANTONIO GOMEZ: Vengo de homologación, de una tecnología y también pues estoy acá empezando pues en el acá en
+SERGIO ALEXANDER MORA NOVOA: Okay.
+JOSE ANTONIO GOMEZ: la institución de la A ver cómo nos va.
+SERGIO ALEXANDER MORA NOVOA: Ah, okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Excelente, José.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muy bien.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias por por tu participación.
+SERGIO ALEXANDER MORA NOVOA: Omar, cuéntanos.
+OMAR DAVID CUELLO CASTRO: Igual, igual, profe, también estoy homologando.
+OMAR DAVID CUELLO CASTRO: Hice un tecnólogo hace 5 años,
+SERGIO ALEXANDER MORA NOVOA: Ok.
+OMAR DAVID CUELLO CASTRO: lo terminé hace 5 años análisis y desarrollo información con con el Sena.
+OMAR DAVID CUELLO CASTRO: Eh, y pues en actualmente me quise homologar, quería homologar ingeniería de software, pero pues como es una carrera nueva, entonces pues me dieron la oportunidad de logarla como ingeniería en sistema.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: S, Omar.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muchas gracias también por tu comentario.
+SERGIO ALEXANDER MORA NOVOA: Eh, Andrés Sebastián, cuéntanos.
+ANDRES SEBASTIAN TARAZONA RIVERA: ¿Qué tal, profe?
+ANDRES SEBASTIAN TARAZONA RIVERA: Buenas noches.
+ANDRES SEBASTIAN TARAZONA RIVERA: ¿Cómo está?
+SERGIO ALEXANDER MORA NOVOA: Buenas noches.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Cuéntame cómo lo
+ANDRES SEBASTIAN TARAZONA RIVERA: No, igualmente también de homologado el Chena,
+SERGIO ALEXANDER MORA NOVOA: haciendo.
+ANDRES SEBASTIAN TARAZONA RIVERA: pero igualmente el bloque pasado me tocó con su merced en ingeniería web.
+SERGIO ALEXANDER MORA NOVOA: Ah, ya nos vimos,
+ANDRES SEBASTIAN TARAZONA RIVERA: Entonces continúa usted lo converse.
+SERGIO ALEXANDER MORA NOVOA: Andrés.
+SERGIO ALEXANDER MORA NOVOA: Oh, s,
+ANDRES SEBASTIAN TARAZONA RIVERA: Sí, señor.
+SERGIO ALEXANDER MORA NOVOA: ¿cómo te fue?
+ANDRES SEBASTIAN TARAZONA RIVERA: Entonces continúo con su No,
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo te fue en ingeniería web?
+ANDRES SEBASTIAN TARAZONA RIVERA: excelente, profe.
+ANDRES SEBASTIAN TARAZONA RIVERA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: S. Ah, bueno, bien, bien, bien.
+SERGIO ALEXANDER MORA NOVOA: Ah, listo.
+SERGIO ALEXANDER MORA NOVOA: Qué bueno que repitamos.
+SERGIO ALEXANDER MORA NOVOA: Y bueno, en el chat veo que todos escriben que en homologación al parecer la mayoría o por no decir todos hacen parte de homologación, entonces apenas hay algunos que apenas están ingresando a pues a la institución.
+SERGIO ALEXANDER MORA NOVOA: Eh, como decía Juan Camilo al inicio, de pronto todavía no conoce muchos aspectos de las dinámicas de las sesiones, de la plataforma y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esta primera sesión sobre todo es para abordar esos aspectos, comentarles las actividades que están para esta semana y y bueno, cualquier duda que puedan llegar a tener en torno al proceso que estaremos llevando durante estas próximas semanas,
+SERGIO ALEXANDER MORA NOVOA: pues se las estaré comentando ahorita en esta sesión.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh primero que todo, todo.
+SERGIO ALEXANDER MORA NOVOA: Les voy a presentar la plataforma que algunos de ustedes ya la conocen, otros veo que tal vez no no hemos tenido oportunidad de explorarla.
+00:15:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá tenemos la plataforma.
+SERGIO ALEXANDER MORA NOVOA: Eh, Samuel también es homologante.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, la mayoría la mayoría son homologantes.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, hoy vamos a prestar mucha atención porque voy a ser muy específico en lo que en lo que tiene que ver con el manejo de la plataforma y demás para que porfa estén muy muy atentos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, una vez ingresamos a nuestro curso, lo primero que, bueno, entramos a C digital y nos van a aparecer las diferentes asignaturas que tenemos, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y en ese caso, pues vamos a buscar la que dice calidad de software, la seleccionamos y esto es lo que nos va a aparecer.
+SERGIO ALEXANDER MORA NOVOA: De esto que nos va a aparecer al principio, ¿qué debemos tener en cuenta?
+SERGIO ALEXANDER MORA NOVOA: Principalmente, lo primero que ustedes deben enfocarse y y y abordar es el nombre de la asignatura, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: porque pues de pronto estén ingresando a una a una diferente a la que quieren ingresar y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces nos damos cuenta que estemos ingresando a la asignatura que deseamos eh ingresar.
+SERGIO ALEXANDER MORA NOVOA: En ese caso que que para este momento está calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Consecutivamente vamos a encontrar un número que inicia por cinco.
+SERGIO ALEXANDER MORA NOVOA: El grupo que yo estoy mostrando 5525. ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eso, ¿qué es y qué significar es el número de grupo al cual ustedes pertenecen para esta clase calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Yo tengo asignados varios grupos, entonces no se preocupen si de pronto ese número que estamos viendo en pantalla no es el mismo e al cual pues eh al cual les le aparece a ustedes.
+SERGIO ALEXANDER MORA NOVOA: Eh, puede ser uno diferente, no importa.
+SERGIO ALEXANDER MORA NOVOA: Lo que lo que sí deben fijarse para darse cuenta que son parte de mi grupo es este cronograma.
+SERGIO ALEXANDER MORA NOVOA: Si les aparece este cronograma, significa que hacen parte de mi grupo.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, denme un segundito por acá que un compañero ustedes que me había escrito que no le había llegado la invitación a la sesión.
+SERGIO ALEXANDER MORA NOVOA: Entonces, lo voy a agregar rápidamente para que no se pierda la sesión de hoy.
+JUAN DAVID CANGREJO QUINTERO: Esta me queda grabada y subida, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Sí, señor.
+SERGIO ALEXANDER MORA NOVOA: Sí, la clase queda grabada.
+SERGIO ALEXANDER MORA NOVOA: la sesión.
+SERGIO ALEXANDER MORA NOVOA: Ah, pero sí, sí le llegó la invitación.
+SERGIO ALEXANDER MORA NOVOA: Qué raro.
+SERGIO ALEXANDER MORA NOVOA: Bueno, listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, les continúo comentando.
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno, mira, José, eh aparece un un grupo diferente, no significa que no estén conmigo.
+SERGIO ALEXANDER MORA NOVOA: Yo tengo varios grupos asignados, solo que están discriminados y están divididos por diferentes grupos, que justamente ese es el número que aparece después del nombre de la asignatura.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh ese número es importante.
+SERGIO ALEXANDER MORA NOVOA: Acá en la institución nosotros le decimos número de ficha.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué es importante ese número de ficha?
+SERGIO ALEXANDER MORA NOVOA: Porque eh en el caso tal de que ustedes llegan a tener algún requerimiento eh pues la idea es que por favor escriban, por ejemplo, si algo falló acá en la plataforma, yo que sé, el el cronograma no se ve,
+SERGIO ALEXANDER MORA NOVOA: profe, no aparece el cronograma, entonces me mandan un correo, pero lo que a veces sucede es que los estudiantes me envían un correo, "Profe, mira, es que el cronograma no aparece y no me dicen Yeah. Yo no sé ni de qué clase es ni qué número de fichas y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces es importante, pongamos el nombre, la asignatura y el número de ficha para que de esa manera yo pueda decir, "Ah, bueno, si hacen parte del grupo 55, yo ya sé a qué grupo remitirme y verificar si qué pasó con el cronograma,
+SERGIO ALEXANDER MORA NOVOA: se borró, se eliminó, qué sucedió." Entonces,
+SERGIO ALEXANDER MORA NOVOA: por eso es muy importante ese número o cualquier aspecto que sea relevante y que tenga que ver con la asignatura, es muy importante que que pues lo lo indiquemos por medio del número de ficha para que de esa manera pues yo pueda remitirme de manera directa y saber qué es lo que puede estar sucediendo en ese momento en
+SERGIO ALEXANDER MORA NOVOA: la plataforma.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, importantísimo ese número.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos eh el número de bloque.
+SERGIO ALEXANDER MORA NOVOA: Algunos que les va a aparecer primer bloque, otros les va a aparecer segundo bloque.
+SERGIO ALEXANDER MORA NOVOA: Aquí hace referencia ese segundo bloque o primer bloque, significa en este caso, si es si es segundo bloque, que ya estuvieron viendo algunas asignaturas anteriormente, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh vienen de justamente acaban de terminar un bloque de asignatura, ya las vieron y ahorita están continuando con su segunda tanda de materias.
+SERGIO ALEXANDER MORA NOVOA: por decirlo de alguna forma.
+SERGIO ALEXANDER MORA NOVOA: Hay otros que de pronto están en primer bloque, ¿por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque apenas están comenzando a ver algunas materias, entonces ahí les va a aparecer primer bloque.
+SERGIO ALEXANDER MORA NOVOA: Eso es la única diferencia que tiene primer y segundo bloque.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Y por último tenemos esto que está al final que es el periodo que es importantísimo.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, este que estoy mostrando acá que es 26p de papá hace parte de los que están inscritos en la modalidad 335, que acá todos tienen claro que es la modalidad 335, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno, mentiras, no, porque los que están llegando homologación, no, de pronto no tenemos edad.
+SERGIO ALEXANDER MORA NOVOA: No se preocupen, ahorita les voy a explicar, pero sí es importante que identifiquen si su periodo es P o por el contrario en euro otro por acá que sea diferente, este,
+JUAN DAVID CANGREJO QUINTERO: B.
+SERGIO ALEXANDER MORA NOVOA: o por el contrario este que sea V. Nos va a aparecer uno de esos dos periodos, o P o V. El P es modalidad 335 y estos tienen unas unas fechas diferentes, un poquito diferentes a los demás.
+00:20:00
+SERGIO ALEXANDER MORA NOVOA: Los que les aparece 26V son del periodo normal regular y se van a seguir, pues ya ahorita les voy a explicar el calendario académico.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Pero entonces sí es importante que identifiquemos cuáles tenemos P y cuáles tenemos v porque si hay una diferencia sobre todo en los entregables finales.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por favor, identifiquemos si somos P. Son 335. Ahorita les voy a indicar a que hace referencia ese aspecto.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Y esto es lo primero que debemos tener en cuenta en la plataforma.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ¿hay alguna pregunta por ahora o todo claro?
+JUAN DAVID CANGREJO QUINTERO: Por el momento yo estoy Yeah.
+SERGIO ALEXANDER MORA NOVOA: ¿Todo bien por ahora?
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Ahora, eh lo otro que nos vamos a encontrar y vamos a visualizar de primero al ingresar a mis clases es el calendario, el cronograma académico.
+SERGIO ALEXANDER MORA NOVOA: Acá vamos a encontrar las actividades y las fechas de cada una de las actividades.
+SERGIO ALEXANDER MORA NOVOA: Estas fechas.
+SERGIO ALEXANDER MORA NOVOA: Hm.
+SERGIO ALEXANDER MORA NOVOA: Son inamovibles.
+SERGIO ALEXANDER MORA NOVOA: Listo, esas no se pueden modificar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, es muy importante que tengamos en cuenta y estamos visualizando constantemente este calendario.
+SERGIO ALEXANDER MORA NOVOA: Entonces, se los voy a socializar más puntualmente.
+SERGIO ALEXANDER MORA NOVOA: Denme un momento, ya les comparto nuevamente pantalla y podemos ver el calendario de una mejor manera.
+SERGIO ALEXANDER MORA NOVOA: Listo, ya les comparto pantalla.
+SERGIO ALEXANDER MORA NOVOA: Stop.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá estamos viendo el cronograma académico, que es el mismo que está en la plataforma, solo que acá lo puedo le puedo hacer a su más fácil, lo podemos ver de primera mano.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en esta semana que está iniciando, primera semana, que va desde el 23 de noviembre hasta este domingo 29 de noviembre, vamos a tener tres actividades.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno, primero que todo, eh, nuestro periodo académico que consta de 8 semanas está dividido en tres cortes, primero, segundo y tercer corte.
+SERGIO ALEXANDER MORA NOVOA: El primer corte consta de tres semanas, semana uno, dos y tres.
+SERGIO ALEXANDER MORA NOVOA: Y esta semana que está transcurriendo es nuestra primer semana, dentro de la cual tenemos tres actividades.
+SERGIO ALEXANDER MORA NOVOA: La primera, eh, la presentación del foro te queremos conocer, que ahorita les voy a indicar dónde la encuentran.
+SERGIO ALEXANDER MORA NOVOA: La segunda, una prueba diagnóstica y la tercera, unas reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Esas son las tres actividades que deben realizar y desarrollar durante esta semana.
+SERGIO ALEXANDER MORA NOVOA: Van a estar habilitadas, de hecho se abrieron el día lunes 23 este lunes y van a estar disponibles hasta este domingo 29 de noviembre.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿qué es de particular en esas tres actividades?
+SERGIO ALEXANDER MORA NOVOA: que ninguna tiene algún tipo de peso en la nota final para que porfa lo tengamos muy presente.
+SERGIO ALEXANDER MORA NOVOA: Entonces eh no se preocupen y no se estresen si no las realizan de manera urgente, todavía tienen tiempo, tienen este fin de semana para poder realizarlas, pero sí es muy importante que la realicen.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, durante esta semana solo vamos a realizar estas tres actividades.
+SERGIO ALEXANDER MORA NOVOA: Ahora nos iríamos para nuestra semana número dos, la siguiente semana, que iniciaría el lunes 30 de noviembre y culmina el domingo 6 de diciembre.
+SERGIO ALEXANDER MORA NOVOA: Eh, todas mis actividades cierran el domingo 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Deben estar muy atentos a esas fechas y a los domingos.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: porque sobre todo mis asignaturas, porque se van a ir dando cuenta de pronto que hay algunos profes que ponen las actividades hasta el lunes, otros hasta el sábado.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por eso yo les coloco de primera mano el calendario para que ustedes tengan la oportunidad de estar visualizando justamente las fechas y que de pronto no se lleguen a confundir con alguna entrega de otro de otro docente.
+SERGIO ALEXANDER MORA NOVOA: Entonces, conmigo siempre vamos a ir hasta los domingos 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, tenemos dos actividades para la siguiente semana, la evaluación docente uno y el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces, lo primero que deben realizar es la evaluación docente número uno.
+SERGIO ALEXANDER MORA NOVOA: Eh, esta no tiene ningún tipo de calificación, no es evaluable, pero sí es importante que la realicen.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque la plataforma tiene una restricción y si no realizamos esa evaluación docente un no vamos a poder presentar el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces primero hacemos evaluación docente uno, después hacemos el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces al momento de que ustedes presenten el quiz número uno, ya comienzan a sumar nota.
+SERGIO ALEXANDER MORA NOVOA: Ese quiz número uno vale el 10% de la nota final y es la primera nota que vamos a tener.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Esa sería para la siguiente semana del 30 de noviembre al 6 de diciembre.
+SERGIO ALEXANDER MORA NOVOA: Ahora pasaríamos a la semana número tres, donde solo vamos a tener una actividad, el parcial número uno, que se va a habilitar el lunes 7 de diciembre y va a estar disponible hasta el domingo 13 de diciembre, 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Y ese parcial número uno vale el 20% de la nota.
+SERGIO ALEXANDER MORA NOVOA: Entonces, miren que es un porcentaje ya bastante importante y junto con el quiz número uno, ya tendríamos nuestro primer 30% de la calificación.
+00:25:00
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, con esto cerraríamos nuestro primer corte.
+SERGIO ALEXANDER MORA NOVOA: Nos vamos para el segundo corte.
+SERGIO ALEXANDER MORA NOVOA: Dos semanas.
+SERGIO ALEXANDER MORA NOVOA: Nuevamente tenemos dos actividades.
+SERGIO ALEXANDER MORA NOVOA: La evaluación docente do que debe realizarla primero para después presentar el quin número dos.
+SERGIO ALEXANDER MORA NOVOA: Estos se habilitan el día lunes 14 de diciembre y finaliza el domingo 20 de diciembre 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Entonces es muy muy importante que puedan presentar esas dos actividades.
+SERGIO ALEXANDER MORA NOVOA: Eh, la evaluación docente no tiene ningún tipo de porcentaje acámico.
+SERGIO ALEXANDER MORA NOVOA: El quiz 2, al igual que el quiz 1, vale el 10%.
+SERGIO ALEXANDER MORA NOVOA: Y con esto nos iríamos para cerrar nuestro nuestro segundo corte en la semana número cinco.
+SERGIO ALEXANDER MORA NOVOA: Acá tenemos dos actividades.
+SERGIO ALEXANDER MORA NOVOA: La primera es el parcial número dos.
+SERGIO ALEXANDER MORA NOVOA: que se habilita el 21 de diciembre y cierra el el domingo 27 de diciembre 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: El parcial 2 al igual que el parcial vale el 20%.
+SERGIO ALEXANDER MORA NOVOA: Y acá les dejo una notica que dice verificación de notas por parte de los estudiantes.
+SERGIO ALEXANDER MORA NOVOA: Eso como tal, pues si nos damos cuenta, no tiene ningún tipo de porcentaje o calificación, pero sí es importante que lo realicemos.
+SERGIO ALEXANDER MORA NOVOA: Y acá pues yo les voy a dar un consejo, ojalá lo tomen y les y les sirva en algún momento.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Bueno, aunque esto que les voy a comentar pues son casos muy fortuitos que pasan muy rara vez, pero que si han llegado ocurrir en acá en la en la institución, sobre todo en las plataformas, entonces es mejor curarnos en salud.
+SERGIO ALEXANDER MORA NOVOA: Por eso también les pongo ese mensaje ahí en la semana número cinco.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué sucede?
+SERGIO ALEXANDER MORA NOVOA: Digamos que yo soy estudiante y presenté mi quiz uno, mi parcial uno, mi quiz dos, mi parcial dos y llegué a la semana 5 y vi el mensaje que me dejó el profesor de revisar las notas.
+SERGIO ALEXANDER MORA NOVOA: Yo, ah, bueno, voy a revisar mis notas nuevamente.
+SERGIO ALEXANDER MORA NOVOA: Y me voy y ingreso a las calificaciones yo, sorpresa, el quiz número uno me aparece en ceros o como si no lo hubiera presentado.
+SERGIO ALEXANDER MORA NOVOA: Y yo, pero bueno, pero si yo lo presenté, obtuve buena nota.
+SERGIO ALEXANDER MORA NOVOA: y no me aparece.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué sucedió?
+SERGIO ALEXANDER MORA NOVOA: En ese caso, pues tenemos dos opciones.
+SERGIO ALEXANDER MORA NOVOA: La primera y es el consejo que yo les doy de todas estas actividades evaluativas, quises y parciales.
+SERGIO ALEXANDER MORA NOVOA: Acostúmbrense a tomar una captura de pantalla cuando finalicen esa actividad, que se vea la calificación, que sea que se vea día, fecha y hora en la cual presentaron la actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Esto para qué?
+SERGIO ALEXANDER MORA NOVOA: ¿O por qué más bien?
+SERGIO ALEXANDER MORA NOVOA: porque eventualmente la plataforma puede llegar a fallar, que lo que les digo, es muy raro que suceda, pero se han visto casos y de pronto no tomó la nota.
+SERGIO ALEXANDER MORA NOVOA: Tal vez eh la conexión a internet no estaba estable, no se cargó bien la bueno, tantas cosas que pueden llegar a ocurrir y que no nos damos cuenta y pensamos que sí se sube la calificación y después vamos
+SERGIO ALEXANDER MORA NOVOA: a revisar y no tenemos la nota.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en ese caso, pues si ustedes cuentan con un soporte, una captura de pantalla donde se pueda evidenciar y podamos ver que pues efectivamente tuvieron una nota y que presentaron la actividad, bueno, ya podemos e tomar alguna medida al respecto,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero caso contrario, en caso de que no tengamos ningún soporte, pues eh ya va a ser un poquito más difícil el proceso.
+SERGIO ALEXANDER MORA NOVOA: Ahí lo que deben hacer es colocar un cami ticket.
+SERGIO ALEXANDER MORA NOVOA: Eh, eso pues dirigido a la dirección del programa.
+SERGIO ALEXANDER MORA NOVOA: Dirección de programa evalúa el caso, luego se lo pasa al área de TI para que valide las plataformas, todo lo que lo que tiene que ver con con la plataforma C digital.
+SERGIO ALEXANDER MORA NOVOA: Después ellos dan una respuesta a la dirección y dirección nos da una respuesta a nosotros.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si se dan cuenta, todo ese proceso, primero tarda un montón y segundo, normalmente pues eh la solicitud no es no es no es favorable porque pues la plataforma regularmente está funcionando correctamente y
+SERGIO ALEXANDER MORA NOVOA: si no tenemos ningún soporte pues no podemos evidenciar que que pues hubo una falencia con con la plataforma o algo así y que se presentó la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pues para contrarrestar esto y que no tengamos de pronto esos dolores de cabeza más adelante, yo sí los invito y los aconsejo a que cualquier actividad que realicen cuiso parcial, tómenle una captura al final, lo guardan y ya cuando tengamos las notas al final,
+SERGIO ALEXANDER MORA NOVOA: que ya todo esté apruebado, pues borran esas capturas de pantalla y listo.
+SERGIO ALEXANDER MORA NOVOA: Y realmente pues una captura de pantalla tampoco es que pese mucho y nos nos gaste mucho almacenamiento de nuestros computadores y si nos puede dolor grande de cabeza.
+SERGIO ALEXANDER MORA NOVOA: ¿Y por qué también lo coloco en en la semana 5?
+SERGIO ALEXANDER MORA NOVOA: Porque ya estamos a puertas de terminar nuestro periodo acármico y normalmente ese proceso se hacía en la última semana, pero ¿qué pasaba?
+SERGIO ALEXANDER MORA NOVOA: Habían muchas solicitudes eh para el docente o para también la dirección y pues se tardaban un montón en dar respuesta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, para qué no se llenen de esos casos, pues los validamos en la semana 5 y si todo está okay, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Pero si llegan a presentar alguna dificultad en esa semana con las notas, pues la idea es que me puedan avisar con tiempo.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, en el chat dice Karen, "Buenas noches, profe. Pragnóstica ya solo.
+SERGIO ALEXANDER MORA NOVOA: Sale un mensaje de que ya no está disponible, ¿eh?
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: Es que todavía no está habilitada, Karen, la prueba diagnóstica.
+00:30:00
+SERGIO ALEXANDER MORA NOVOA: Esa la la vamos a hacer ahorita, todavía no está habilitada, entonces no te preocupes.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Y con eso terminamos nuestro segundo corte y nos vamos para nuestro tercer corte, donde tenemos tres semanas, 6, 7 y 8. En la semana seis, esta semana es importantísima, por favor, espero que no se nos olvide.
+SERGIO ALEXANDER MORA NOVOA: Primero tenemos la actividad de evaluación docente 3 y segundo el proyecto de aula entrega final o ACA.
+SERGIO ALEXANDER MORA NOVOA: Esas dos actividades se habilitan el día 28 de diciembre y se deben entregar fecha máxima de entrega, sobre todo el proyecto final el día 3 de enero, 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Por favor, esa fecha es inamovible, no se puede modificar, esa es la fecha límite de entrega ese proyecto final.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ahora, profe, ¿qué es el proyecto de aula entrega final?
+SERGIO ALEXANDER MORA NOVOA: Es un proyecto que en todas las clases nosotros los docentes les proponemos a ustedes para que realicen y lo presenten en torno a lo que tiene que ver con la asignatura.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ese proyecto eh lo entregan ahí en esa semana, yo lo califico y esa es eh su nota.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿por qué hago tanto énfasis acá en esta entrega?
+SERGIO ALEXANDER MORA NOVOA: Porque si nos vamos al final, bueno, la evaluación docente no tiene ningún tipo de porcentaje, pero el proyecto final tiene un porcentaje del 34% de la nota.
+SERGIO ALEXANDER MORA NOVOA: Si se dan cuenta, es la calificación más alta que nosotros tenemos dentro de dentro de las actividades evaluativas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh, ¿qué puede pasar si no entregamos esa actividad?
+SERGIO ALEXANDER MORA NOVOA: Dos cosas.
+SERGIO ALEXANDER MORA NOVOA: Si de pronto venimos por acá, tenemos buenas notas, nos relajamos y ay, bueno, yo no presento ese proyecto final, pues de pronto me baja mucho, mucho y termino pasando la materia en tres o en tres y me baja mucho
+SERGIO ALEXANDER MORA NOVOA: el porcentaje del promedio, pero eh se han dado casos desafortunados que son los peores y es que no entregan esa actividad y al final pierden la asignatura.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué deben hacer?
+SERGIO ALEXANDER MORA NOVOA: pues volver a presentar, a presentar, ¿no?, a cursar la asignatura, volver a pagar, volver a ver todo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pues esto es primero inversión económica por parte de ustedes y segundo tiempo que eh pues que se pierde ahí, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Porque tienen que volver a hacer todo el proceso.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la invitación es a que no dejemos esto para final, porque sí me he dado cuenta que hay compañeros que dejan esa actividad para realizar el mismo 3 de enero.
+SERGIO ALEXANDER MORA NOVOA: Entonces, no dejemos para el último día porque se se presentan dificultades, se nos va el internet ese día, se nos dañó el computador.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por fa dejemos todo para lo último, tratemos de presentar esa actividad con tiempo y que no perdamos esa nota porque es el porcentaje más alto que tenemos de en cuanto a calificaciones.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Con esoíamos nuestro nuestra semana número seis.
+SERGIO ALEXANDER MORA NOVOA: Luego pasamos a la semana número siete que tenemos nuestras tres últimas actividades evaluativas, el quiz 3, evaluación.
+SERGIO ALEXANDER MORA NOVOA: Y esas tres se habilitan el día lunes 4 de enero y finaliza el domingo 10 de enero 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Cada una de esas actividades corresponde al 2%.
+SERGIO ALEXANDER MORA NOVOA: 2% del quist es autoloación 2% y coloración 2%.
+SERGIO ALEXANDER MORA NOVOA: Con eso cerramos nuestra semana número siete y nos vamos para nuestra última semana, semana número 8o, que va del 11 al 17 de enero.
+SERGIO ALEXANDER MORA NOVOA: Acá no se no hay calificaciones, ya con eso acabaríamos todas las actividades evalutivas y la idea sería solo revisar calificaciones si hay alguna dificultad con alguna nota y demás y con eso acabaríamos nuestro periodo acico.
+SERGIO ALEXANDER MORA NOVOA: Miren que está sencillo.
+SERGIO ALEXANDER MORA NOVOA: Dice Valentina, "Profe, el proyecto de la es de manera individual." Ah,
+SERGIO ALEXANDER MORA NOVOA: ya te hablo al respecto, Valentina.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muy buena pregunta.
+SERGIO ALEXANDER MORA NOVOA: Eh, bueno, ¿está claro las actividades, fechas, porcentajes?
+SERGIO ALEXANDER MORA NOVOA: ¿O hay alguna pregunta?
+SERGIO ALEXANDER MORA NOVOA: Bueno, mientras tanto, si tienen alguna pregunta levanten la manito.
+SERGIO ALEXANDER MORA NOVOA: Voy a responder la de Valentina, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Valentina, ese proyecto final, la idea es que, bueno, desde la institución se está promoviendo y proponiendo que estas activas se realicen de manera grupal.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que pues por mi parte se conformen grupos de dos personas, mínimo parejas o máximo tres personas para que puedan realizar la entrega.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces eh también una pregunta que pueden tener es, "Bueno, profe, ¿y cómo se conforman los grupos?" También se estarán dando cuenta que pues los docentes cada uno tiene sus diferentes
+SERGIO ALEXANDER MORA NOVOA: estrategias.
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces hay algunos que los conforman de manera aleatoria, hay otros que les solicitan a ustedes que ustedes de manera autónoma conformen los grupos.
+SERGIO ALEXANDER MORA NOVOA: Por mi parte, pues yo sí les propongo a ustedes que los conformen ustedes mismos.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que ustedes, bueno, aquí tienen el chat de en la reunión, los que estamos ahorita.
+SERGIO ALEXANDER MORA NOVOA: Si quieren crear ustedes un chat grupal en WhatsApp y agregarse en ustedes mismos, bien lo pueden hacer y comunicarse por ese medio.
+SERGIO ALEXANDER MORA NOVOA: Yo el día mañana estaré creando un chat también grupal en Gmail para que tengan la posibilidad de también comunicarse por allí y de esa manera que tengan la posibilidad de crear los grupos de trabajo.
+00:35:00
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, dice Robinson, "¿Qué sucede si lo hacen individual?" Listo.
+SERGIO ALEXANDER MORA NOVOA: Esto también va a disc docente.
+SERGIO ALEXANDER MORA NOVOA: Cada profesor les va a decir algo diferente.
+SERGIO ALEXANDER MORA NOVOA: Incluso me han comentado algunos compañeros de ustedes que hay profesores que les dicen que no hay posibilidad de hacer la entrega individual y y no les aceptan el trabajo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, en mi caso yo sí les acepto el trabajo, eh, porque yo también entiendo que, bueno, hay diferentes circunstancias, motivos por los cuales no se logra conseguir un equipo o no se puede trabajar en equipo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, lo importante en este caso es que tengan en cuenta que se va a ver afectada la nota Robinson.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la nota final ya no va a ser el porcentaje completo, sino que se va va van a tener un porcentaje menos en la nota.
+SERGIO ALEXANDER MORA NOVOA: Puntualmente es el 20% de la de la de la nota.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Sí. llegan a presentar la actividad individual, que la idea es que pues ojalá la podamos presentar en grupo, pero si no logramos y la presentan indal individual, pues que tengan en cuenta que se pierde un porcentaje de la nota.
+SERGIO ALEXANDER MORA NOVOA: Listo, Valentina, crear un grupo de compañeros para ayudarnos a organizar los grupos.
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno, sí, ahí pueden, si ustedes quieren gestionarse, crear un grupo de WhatsApp y comunicarse por ahí, bien, lo pueden hacer.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Bueno, ¿alguna otra pregunta en cuanto a las actividades, fechas, porcentajes o todo claro por ahora?
+JUAN DAVID CANGREJO QUINTERO: Todo bien, todo bien.
+JUAN DAVID CANGREJO QUINTERO: Bien, claro.
+KEVIN GAVIRIA MARTINEZ: Bien,
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Uy,
+KEVIN GAVIRIA MARTINEZ: profe.
+SERGIO ALEXANDER MORA NOVOA: Kevin, hola.
+SERGIO ALEXANDER MORA NOVOA: No te había visto.
+SERGIO ALEXANDER MORA NOVOA: Te reconocí, te reconocí.
+SERGIO ALEXANDER MORA NOVOA: Bienvenido nuevamente por acá.
+KEVIN GAVIRIA MARTINEZ: Gracias, profe.
+KEVIN GAVIRIA MARTINEZ: Gracias.
+KEVIN GAVIRIA MARTINEZ: Igualmente, me alegra verlo nuevamente.
+SERGIO ALEXANDER MORA NOVOA: Sper s.
+SERGIO ALEXANDER MORA NOVOA: Bueno, en el chat nos dicen una duda, ¿se pueden crear los grupos con personas diferentes fichas?
+SERGIO ALEXANDER MORA NOVOA: Bueno, ley, qué buena pregunta.
+SERGIO ALEXANDER MORA NOVOA: Normalmente también la idea es que pueden buscar eh compañeros del mismo número de ficha, pero al final si no se logra ley, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Pueden conformar grupos con compañeros de otras fichas, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Eso sí, que cuando pues en la portada coloquen los integrantes enfrente le puedan colocar el número de ficha de cada compañero.
+SERGIO ALEXANDER MORA NOVOA: Kevin dice, "El compañero de la debe ser del mismo carrera o grupo." Bueno,
+SERGIO ALEXANDER MORA NOVOA: de la carrera sí, creo que acá todos somos de sistemas, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Hay alguien que no sea sistemas, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Acá todos somos de sistemas.
+SERGIO ALEXANDER MORA NOVOA: que del grupo, como les decía hace un momento, pues la idea es que puedan buscar compraros del mismo grupo.
+SERGIO ALEXANDER MORA NOVOA: Si no, bueno, no hay ningún problema, pero si es la idea que ojalá puedan encontrar compraros del mismo grupo.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Edison va a crear el grupo.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ¿alguna otra pregunta?
+SERGIO ALEXANDER MORA NOVOA: Todo claro con las fechas y demás.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Ahora, puntualmente, esto que que estamos viendo en blanco, este cronograma aplica para el calendario regular, el normal.
+SERGIO ALEXANDER MORA NOVOA: que cuál es el calendario normal o el regular, que ahorita les explicaba el periodo, el periodo regular, ¿cuál es?
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo lo identificamos?
+SERGIO ALEXANDER MORA NOVOA: ¿Quién recuerda?
+SERGIO ALEXANDER MORA NOVOA: No, José, ese no es el normal,
+AIMER JOSE MACIAS CAMPOS: El V es el normal, profe.
+SERGIO ALEXANDER MORA NOVOA: el V.
+AIMER JOSE MACIAS CAMPOS: El P es el del 335.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Ahí el V. Pilas con eso.
+SERGIO ALEXANDER MORA NOVOA: A los que tienen el periodo Varse en este calendario que está todo en blanco, así normalito hasta el tercer corte.
+SERGIO ALEXANDER MORA NOVOA: Ahora, a los que les aparece el periodo en P de papá, vamos a ir a la parte inferior y esa ese tercer corte va a ser un poquito más cortico.
+SERGIO ALEXANDER MORA NOVOA: Para los que les aparece P ya no va a ser de tres semanas, sino dos semanas.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque, bueno, puntualmente alguien decía por ahí que no conocía qué era la modalidad 335. La modalidad 335 es una modalidad en la cual los estudiantes pues e ven eh ven eh pues las el periodo acrámico Mucho.
+SERGIO ALEXANDER MORA NOVOA: más rápido.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué quiere decir esto?
+SERGIO ALEXANDER MORA NOVOA: Que la carrera no dura 5 años, sino para ellos dura 3 años.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque ellos no paran de estudiar los de esta modalidad 335. Ellos todo el año de enero a diciembre están estudiando sin vacaciones ni nada, sin interrupciones.
+SERGIO ALEXANDER MORA NOVOA: Entonces estos estudiantes, pues como terminan un periodo de una vez la otra semana están iniciando el otro periodo, se necesita tener las calificaciones una semana antes para saber si aprueban o no.
+SERGIO ALEXANDER MORA NOVOA: Entonces, estos estudiantes que les aparece el periodo en P, eh deben hacer, aparte de la entrega de la ACA en la semana 6, deben hacer el quisters autovaluación y coaluación, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: Que pues ya sabemos que son los que les aparece el periodo P allí.
+SERGIO ALEXANDER MORA NOVOA: Por eso aquí en el cronograma les aparece que la fecha límite de esas tres actividades es el 3 de enero.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Hay algunos compañeros que también pueden estar en el periodo V y que de pronto hacen la solicitud o están a la espera de que les aprueben si hacen parte de la molea 335 y que les aplicarían estas fechas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, ya cuando llegamos a esa semana seis, pues yo les estaré comentando acerca de de cómo vamos a manejar la la habilitación de esas actividades.
+00:40:00
+SERGIO ALEXANDER MORA NOVOA: Los que están en periodo P si les van a aparecer como fecha de cierre del 3 de enero, pero a los que son V, bueno, ya lo vamos a manejar de otra manera, pero por fa ténganlo en cuenta que si son de la modalidad 335,
+SERGIO ALEXANDER MORA NOVOA: se inscriben en esa modalidad, la fecha límite es el 3 de enero.
+SERGIO ALEXANDER MORA NOVOA: Y pues como les decía, estos estudiantes deben tener las notas una semana antes, no es del 11 al 17 de enero, sino del 4 al 10 de enero.
+SERGIO ALEXANDER MORA NOVOA: Y eso sería todo todo referente a lo que tiene que ver con el calendario.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: No sé si hay alguna pregunta.
+JUAN DAVID CANGREJO QUINTERO: Y nosotros que homologamos también podemos nosotros los que
+SERGIO ALEXANDER MORA NOVOA: Hola, Juan David.
+SERGIO ALEXANDER MORA NOVOA: Dime.
+JUAN DAVID CANGREJO QUINTERO: homologamos también podemos hacer ese 33.
+SERGIO ALEXANDER MORA NOVOA: E pues justamente el periodo pasado alguno de sus compañeros, porque realmente yo no conozco mucho esos procesos administrativos, estuvo averiguando y tengo entendido lo que le dijeron al compañera, que era que que por que que qué se me fue la paloma
+SERGIO ALEXANDER MORA NOVOA: que ah que semestres tan avanzados ya no podían hacer la inscripción a esa modalidad.
+SERGIO ALEXANDER MORA NOVOA: Sin embargo, Juan David, te invito a que coloques un cami ticket preguntando, igual no perdemos nada.
+SERGIO ALEXANDER MORA NOVOA: Pregunta si tú aplicarías para inscribirte a esa modalidad y yo ahorita eh te indico dónde puedes colocar el cambio ticket.
+SERGIO ALEXANDER MORA NOVOA: Y bueno, y para los que deseen tener información y así de primera mano les brindan esa información porque si realmente yo no conozco esos procesos administrativos y no sé bien el proceso, los requisitos.
+JUAN DAVID CANGREJO QUINTERO: Buena, Yeah.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Preguntas más con el cronograma.
+SERGIO ALEXANDER MORA NOVOA: Todo claro.
+JUAN DAVID CANGREJO QUINTERO: Bien, Yeah.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: No hay más preguntas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya quedó clarito lo que tiene que ver con nuestro calendario.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh recordarles a los que les aparece P nos vamos a fijar en el tercer corte, el que está en verde.
+SERGIO ALEXANDER MORA NOVOA: Y a los que les aparece V, que no se inscriban a la muela 135, pues todo lo que va en blanco.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Bueno, continuamos explorando la plataforma.
+SERGIO ALEXANDER MORA NOVOA: Ahora acá vamos a encontrar una opción que dice aceptación calificaciones.
+SERGIO ALEXANDER MORA NOVOA: Esto acá, si se dan cuenta, oculto a los estudiantes porque acá la idea es que cuando ya terminemos nuestro periodo, la última semana que es la la ocho, pues ustedes revisen sus notas y me digan si están de acuerdo o no con las notas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh esto es una pregunta que les va a aparecer acá y la idea es que la puedan responder, pero esto se los habilito la última semana.
+SERGIO ALEXANDER MORA NOVOA: Sé por qué está molestando acá esto.
+SERGIO ALEXANDER MORA NOVOA: Eh, luego e un foro de avisos, pero pues realmente no suelo utilizarlo mucho.
+SERGIO ALEXANDER MORA NOVOA: Normalmente todas mis comunicaciones se hacen por medio del correo electrónico, así como les llegó la invitación, pues por ahí eh les hago usar cualquier eh cualquier eh información que tenga que ver con la clase, ¿Lista?
+SERGIO ALEXANDER MORA NOVOA: Entonces deben estar super atentos al correo electrónico.
+SERGIO ALEXANDER MORA NOVOA: Acá pues la idea es que ustedes por este medio donde dice sesión sincrónica calidad de software pueden encontrar la sesión donde estamos en este momento conectados y también acá van a encontrar las grabaciones de las clases.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, todas las grabaciones.
+SERGIO ALEXANDER MORA NOVOA: Por ahí me preguntaban, "Profe, ¿la clase va a quedar grabada?" Sí,
+SERGIO ALEXANDER MORA NOVOA: va a quedar grabada.
+SERGIO ALEXANDER MORA NOVOA: Acaban de encontrar todas las grabaciones.
+SERGIO ALEXANDER MORA NOVOA: Esta grabación normalmente se mora un día en procesar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, no un día, sino como unas 10 horitas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, al otro día, en horas de la mañana aparece la grabación para que pues la puedan visualizar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, para que lo tengan muy en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Eh, ah, bueno, ¿alguna otra pregunta que puedan llegar a tener?
+SERGIO ALEXANDER MORA NOVOA: Me dicen de pronto, "Profe, eh, ahorita esta sesión se me cruza con otra. Ahorita alguno de ustedes se le está cruzando con otra clase o ahorita todos,
+SERGIO ALEXANDER MORA NOVOA: ninguno de ustedes está en otra clase, solo tenemos esta."
+JUAN DAVID CANGREJO QUINTERO: No, yo también tengo un inglés, pero pues inglés la pongo
+SERGIO ALEXANDER MORA NOVOA: Okay, con inglés.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Bueno, en caso tal de que se les llegue a cruzar con otra asignatura que solo se vea una vez a la semana, eh ahí sí eh la idea es que ustedes puedan pues elegir cuál de las dos eh asignaturas desean asistir o verla y la otra pues ver la grabación.
+SERGIO ALEXANDER MORA NOVOA: De esa manera, pues cuando vean la grabación, si tienen alguna duda o algo en particular, pues pues que puedan ponerse al día.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, ahorita lo vamos a ver un poco en el reglamento, en el reglamento, no, perdón, en las reglas de participación que como tal la asistencia a las sesiones sincrónicas no es obligatoria, ya que es una modalidad virtual, pero sí es importante que puedan ver la grabación.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Bueno, ahora nos vamos para la parte de bienvenidos.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué vamos a encontrar en bienvenidos?
+SERGIO ALEXANDER MORA NOVOA: Primero el modelo pedagógico, que la idea es que lo puedan ustedes verificar, luego que verifiquemos las normas SA APA, el ingreso a la biblioteca virtual.
+SERGIO ALEXANDER MORA NOVOA: Hay otra parte que es el coach learning, que es una pequeña presentación que yo hice para ustedes para que puedan conocer un poquito para eh de mí.
+SERGIO ALEXANDER MORA NOVOA: Y la otra parte es te queremos conocer, que esta es la primera actividad, si si recordamos ahorita la veíamos en el calendario, la primera actividad que está para esta semana.
+00:45:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que ingresemos acá eh y podamos responder acá estas preguntas, quiénes son, de dónde son, si están trabajando y demás.
+SERGIO ALEXANDER MORA NOVOA: Y esto, ¿cómo lo van a hacer?
+SERGIO ALEXANDER MORA NOVOA: Acá abajo le añadir nuevo tema de debate y respondemos esas preguntas.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Eso con qué sentido se hace?
+SERGIO ALEXANDER MORA NOVOA: pues para que yo pueda conocer un poquito acerca de ustedes, porque bueno, por las dinámicas de las sesiones y demás que son un poquito extensas, eh pues yo tampoco puedo conocerlos mucho.
+SERGIO ALEXANDER MORA NOVOA: Entonces acá tenemos este apartado en el cual pues yo puedo conocer un poquito acerca de ustedes.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces la idea e sería que ahorita iniciemos con esta con esta con esta parte, responder este foro te queremos conocer.
+SERGIO ALEXANDER MORA NOVOA: Entonces, vamos a dar 5 minuticos para que pues ingresen ahí a la plataforma y hagamos esta primera actividad que es la primera que tenemos para esta semana y ya continuamos con la siguiente actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, 5 minuticos ahí para que diligencien esta parte en la plataforma y ya
+JUAN DAVID CANGREJO QUINTERO: M.
+SERGIO ALEXANDER MORA NOVOA: continuamos.
+KEVIN GAVIRIA MARTINEZ: Muchacho, ¿qué pasó con el profesor?
+KEVIN GAVIRIA MARTINEZ: Se
+JUAN DAVID CANGREJO QUINTERO: No, no,
+KEVIN GAVIRIA MARTINEZ: desconectó.
+JUAN DAVID CANGREJO QUINTERO: es que vamos a hacer una activa e que mira
+SERGIO ALEXANDER MORA NOVOA: Acá estoy,
+DAYRON ALEXANDER NONTOA ESPINOSA: No, estamos haciendo la actividad.
+SERGIO ALEXANDER MORA NOVOA: acá estoy.
+DAYRON ALEXANDER NONTOA ESPINOSA: Estamos haciendo la actividad.
+SERGIO ALEXANDER MORA NOVOA: Les que hagan esa actividad, Kevin.
+KEVIN GAVIRIA MARTINEZ: Ah, okay, okay, profe.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí.
+SERGIO ALEXANDER MORA NOVOA: No, yo estoy por acá todavía.
+KEVIN GAVIRIA MARTINEZ: Esa de C digital, si no me equivoco,
+SERGIO ALEXANDER MORA NOVOA: Sí, te queremos
+KEVIN GAVIRIA MARTINEZ: ¿eh?
+SERGIO ALEXANDER MORA NOVOA: conocer
+KEVIN GAVIRIA MARTINEZ: Ah, profe, usted ya me conoce a mí.
+KEVIN GAVIRIA MARTINEZ: M.
+SERGIO ALEXANDER MORA NOVOA: para conocerte más.
+SERGIO ALEXANDER MORA NOVOA: Yeah.
+RAUL ALBERTO RIVERA DIAZ: Profesor, disculpe, ¿eso en qué semana está?
+SERGIO ALEXANDER MORA NOVOA: está en la parte de Bienvenido, Raúl.
+RAUL ALBERTO RIVERA DIAZ: Ah, listo.
+RAUL ALBERTO RIVERA DIAZ: Muchas gracias,
+00:50:00
+SERGIO ALEXANDER MORA NOVOA: Listos, listos.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo vamos?
+JUAN DAVID CANGREJO QUINTERO: Ya casi, ya casi.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Dos minuticos más y
+JUAN DAVID CANGREJO QUINTERO: Bueno,
+SERGIO ALEXANDER MORA NOVOA: continuamos.
+JUAN DAVID CANGREJO QUINTERO: ya.
+SERGIO ALEXANDER MORA NOVOA: Juan, tú me has enviado un correo, ¿cierto?
+JUAN DAVID CANGREJO QUINTERO: Sí, profe, pero ya usted me metió
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: Perfecto, perfecto.
+00:55:00
+SERGIO ALEXANDER MORA NOVOA: Listos, listos.
+JUAN DAVID CANGREJO QUINTERO: Sí, parte
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, no regresamos.
+JUAN DAVID CANGREJO QUINTERO: que va a hacer la regla de juego, pero no la hecho.
+SERGIO ALEXANDER MORA NOVOA: Ya les voy a explicar esa.
+JUAN DAVID CANGREJO QUINTERO: Bueno,
+SERGIO ALEXANDER MORA NOVOA: A ver acá, ¿qué pasó?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué pasó?
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya tenemos la primera actividad, que es queremos conocer.
+SERGIO ALEXANDER MORA NOVOA: Ahora vamos para la parte de reglas de juego, que acá pues también les va a explicar en qué consiste esas reglas de juego para los que tod no la conocen.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ingresamos a la parte dos, opción de las reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué vamos a encontrar acá?
+SERGIO ALEXANDER MORA NOVOA: todos los aspectos que tienen que ver con cómo se dan las sesiones, las normas de la institución, bueno, los canales de comunicación, todo lo que ustedes deben tener en cuenta y que pues hm la idea es que por este
+SERGIO ALEXANDER MORA NOVOA: medio se den por enterados de todos los diferentes mecanismos y todo lo que tiene que ver con con esta parte de la de las sesiones virtuales.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá lo primero que deben tener en cuenta es ingresar con el correo institucional.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Si de pronto no tienen el correo institucional, eh, acá lo cambiamos por el correo institucional.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Y luego acá registramos el correo institucional.
+SERGIO ALEXANDER MORA NOVOA: Luego nos vamos para el programa académico.
+SERGIO ALEXANDER MORA NOVOA: Entonces acá vamos a seleccionar ingeniería sistemas, la modalidad virtual, nombre del facilitador.
+SERGIO ALEXANDER MORA NOVOA: Acá colocan mi nombre, Sergio Alexander Moranovoa.
+SERGIO ALEXANDER MORA NOVOA: Y acá, bueno, la primera pregunta difícil, código de la asignatura.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es el código de la asignatura y cómo lo podemos saber?
+01:00:00
+SERGIO ALEXANDER MORA NOVOA: En este caso vamos a venir donde están las reglas de juego y vemos acá, miren este esta ruta, el primer número que aparece, bueno, el primer código que es dis, ese es el código de la asignatura.
+SERGIO ALEXANDER MORA NOVOA: Entonces, nos vamos a ir para acá y ponemos dis.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Ahora, nombre de la asignatura, pues acá colocamos calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Número de grupo.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es el número de grupo?
+SERGIO ALEXANDER MORA NOVOA: El mismo número de ficha que estábamos mencionando al inicio de la sesión, que si nos damos cuenta acá también después del código de la asignatura está un número, el número de grupo, el número de ficha.
+SERGIO ALEXANDER MORA NOVOA: Ese es el número que debemos colocar acá.
+SERGIO ALEXANDER MORA NOVOA: Para este ejemplo es 5525. Entonces es el que voy a colocar acá.
+SERGIO ALEXANDER MORA NOVOA: Pero ustedes coloquen el que les aparezca ya.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: No es el que no no pues si les aparece este mismo pues colocan este mismo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Después nombre completo pues de cada uno de ustedes y el número de identificación.
+SERGIO ALEXANDER MORA NOVOA: Ahora, e condiciones institucionales.
+SERGIO ALEXANDER MORA NOVOA: Acá tenemos los medios de comunicación, que esos son los oficiales que tenemos, página, correo electrónico o plataforma C digital.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esos son los eh los las herramientas tecnológicas o las plataformas por donde nos vamos a estar comunicando de manera oficial.
+SERGIO ALEXANDER MORA NOVOA: Como tal, el uso de WhatsApp para eh temas de las asignaturas, nosotros no utilizamos ningún tipo de esas de esas aplicaciones.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Para que lo tengan en cuenta.
+SERGIO ALEXANDER MORA NOVOA: O sea, ¿qué quiere decir eso?
+SERGIO ALEXANDER MORA NOVOA: Que yo no puedo crear ningún tipo de de grupo de WhatsApp para brindar información y demás.
+SERGIO ALEXANDER MORA NOVOA: Eh, todo pues lo hacen ustedes de manera personal.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos eh actividades institucionales del programa bienestar estudiantil o investigación.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá eventualmente la institución hace algún tipo de actividades justamente para el pues eh para el bienestar de ustedes y bueno, hacen diferentes eh actividades y les estarán haciendo llegar esa información vía correo electrónico.
+SERGIO ALEXANDER MORA NOVOA: Entonces, es importante también que estén atentos a todas esas comunicaciones que les va a estar llegando desde el programa del área de bienestar o desde el área de investigación.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos el reglamento estudiantil.
+SERGIO ALEXANDER MORA NOVOA: Este es importante también que lo consulten, que lo lean.
+SERGIO ALEXANDER MORA NOVOA: Allí están todos los derechos y deberes que ustedes tienen dentro de la institución.
+SERGIO ALEXANDER MORA NOVOA: Entonces es importante que que conozcan al respecto.
+SERGIO ALEXANDER MORA NOVOA: Acá algunas recomendaciones sobre el comportamiento.
+SERGIO ALEXANDER MORA NOVOA: Entonces, vamos a resumirlas.
+SERGIO ALEXANDER MORA NOVOA: La asistencia puntualmente al inicio de la clase.
+SERGIO ALEXANDER MORA NOVOA: Bueno, en este caso es en el ámbito presencial.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Eh, acá en virtual pues como tal sí es importante que que pues si vamos a asistir a la sesión sea puntual, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero que que si no podemos asistir, pues ya ahorita vamos a estar hablando de ello.
+SERGIO ALEXANDER MORA NOVOA: Luego utilizar obligatoriamente el correo electrónico para comunicaciones académicas y demás.
+SERGIO ALEXANDER MORA NOVOA: David, ¿cuál era el código de la asignatura?
+SERGIO ALEXANDER MORA NOVOA: Eh, el código es el que te aparece en la parte superior.
+SERGIO ALEXANDER MORA NOVOA: Ah, el código de la asignatura, perdón, dis.
+SERGIO ALEXANDER MORA NOVOA: El de la asignaturas dis.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh todas las comunicaciones oficiales se hacen por medio del correo institucional, como ya lo hemos dicho hace un momento, por WhatsApp y otras aplicaciones eh de mensagera, no son eh plataformas de comunicación oficial.
+SERGIO ALEXANDER MORA NOVOA: E también cualquier solicitud que ustedes quieran hacer, pues se hace por el correo, por Google Chat, por Cam Ticket o las plataformas como también C digital.
+SERGIO ALEXANDER MORA NOVOA: eh tramitar las solicitudes acar con revisión de actividades.
+SERGIO ALEXANDER MORA NOVOA: Entonces, cualquier inquietud que puedan llegar a a tener sobre alguna calificación y demás, pues me envían un correo, me envían un mensaje y yo la reviso o pueden colocar también un cami ticket, presentar e y entregar todas las actividades a través del aula virtual C digital dentro de las fechas establecidas.
+SERGIO ALEXANDER MORA NOVOA: Esto es importantísimo y por eso se coloca el cronograma al inicio para que ustedes tengan en cuenta esas fechas de inicio y cierre y cuándo pueden presentar las actividades.
+SERGIO ALEXANDER MORA NOVOA: Luego mantener toda la comunicación con el facilitador, eh toda comunicación con el a través de ese digital o el correo institucional.
+SERGIO ALEXANDER MORA NOVOA: Entonces también como ya lo viamos diciendo desde antes, todas las comunicaciones, correo o C digital.
+SERGIO ALEXANDER MORA NOVOA: Presentar la actividad dentro de los plazos establecidos.
+SERGIO ALEXANDER MORA NOVOA: Únicamente se aceptarán justificaciones por situaciones de fuerza mayor debidamente acreditadas mediante soportes verificables como incapacidad médica, licencia, certificado laboral u otro documento válido.
+SERGIO ALEXANDER MORA NOVOA: Esto deberán remitirse dentro los tres días hábiles siguientes a su expedición.
+SERGIO ALEXANDER MORA NOVOA: Esto es un elemento importantísimo.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, si yo tenía una actividad esta semana y hoy me enviaron la incapacidad, yo les recomiendo de una vez adjúntenla, envíenla al docente, envíenla a por medio un cami ticket para que sepa validar, porque a veces de pronto decimos para mañana y para mañana y se nos olvida,
+01:05:00
+SERGIO ALEXANDER MORA NOVOA: pasan 3 días hábiles y después de esos 3 días ya no es válida esa excusa o esa incapacidad o bueno, lo que la la excusa que puedan llegar a tener.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si es importante tan pronto se emita esa excusa, envíenla para tenerla en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Cumplir las reglas de convivencia y desarrollo durante la primera sesión de clase.
+SERGIO ALEXANDER MORA NOVOA: En este caso, pues bueno, ya todos sabemos acá el comportamiento que debemos tener, que ser respetuosos, levantar la mano si queremos hablar, no utilizar palabras oes o groseras.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pues eso ya también lo conocemos, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: mantener el trato respetuoso, como les decía hace un momento.
+SERGIO ALEXANDER MORA NOVOA: Eh, y por último, reportar cualquier inconveniente eh técnico de la plataforma por medio de un cami ticket eh y tener el número del caso como soporte.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esas son algunas recomendaciones sobre todo lo que tiene que ver con la plataforma.
+SERGIO ALEXANDER MORA NOVOA: Luego socialización de contenido temático de la clase.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ahorita finalizando esta parte les voy a presentar e les voy a a presentar el silabus, que pues es el que tiene eh los temas que vamos a estar abordando durante estas 8 semanas.
+SERGIO ALEXANDER MORA NOVOA: Estrategias didácticas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿cómo se van a estar brindando las sesiones?
+SERGIO ALEXANDER MORA NOVOA: En este caso, todas se van a estar desarrollando vía Google Meet.
+SERGIO ALEXANDER MORA NOVOA: Importante esta parte, usando la cuenta del correo electrónico, cuando vayan a ingresar a la sesión deben tener en cuenta que que deben ingresar con el correo institucional.
+SERGIO ALEXANDER MORA NOVOA: De pronto a veces se nos olvida, tratamos de ingresar con el personal y eh acá la plataforma no deja ingresar si tenemos el correo personal, debe ser el institucional.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, acá dice lo mismo, consultar material de la biblioteca.
+SERGIO ALEXANDER MORA NOVOA: importante el desarrollo de en el marco de trabajo autónomo de lectura adicionales del curso, los cuales pueden ser en inglés, consultar la plataforma C digital como repositorio.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ya hay unos elementos en torno a lo que tiene que ver con las temáticas de la clase para que también las estén consultando.
+SERGIO ALEXANDER MORA NOVOA: Las actividades deben cumplir con las características instrucciones dadas por el facilitador.
+SERGIO ALEXANDER MORA NOVOA: Entonces, e sobre todo hace referencia más a la actividad de Laca que pues se brinda una unas pautas y un instructivo estricto, entonces seguirlo y tener muy en cuenta las fechas, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Todo presunto plagio detectado será remitido al comité curricular curricular, perdón, del programa eh para el procedimiento disciplinario correspondiente y será calificado con 0.1.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh acá en ese tema también es muy importante que tengamos en cuenta pues e los derechos de autor, que si vamos a tomar fuentes externas los citemos y demás.
+SERGIO ALEXANDER MORA NOVOA: Recordar normas para el buen trato en el aula virtual y con los compañeros.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, esto acá ya también lo tenemos muy claro.
+SERGIO ALEXANDER MORA NOVOA: Hace parte integral del presente reglamento, el contenido temático y el plan de aula.
+SERGIO ALEXANDER MORA NOVOA: Las salidas pedagógicas, bueno, usted no aplica.
+SERGIO ALEXANDER MORA NOVOA: Todo lo demás que el facilitador establezca será parte del cumplimiento.
+SERGIO ALEXANDER MORA NOVOA: Entonces,
+JUAN DAVID CANGREJO QUINTERO: Vamos.
+SERGIO ALEXANDER MORA NOVOA: pues no, por el momento no hay ninguna pauta adicional y el no registro de las reglas de juegos no eximen el cumplimiento del acordado.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todo lo que dice acá, si ustedes dicen, "Profe, yo no lo leí, no lo conocía, pues no lo exime de cumplir todas estas normas." Listo.
+SERGIO ALEXANDER MORA NOVOA: Otro apartado, asistencias, inicio y finalización de clases.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo recuperación de clases?
+SERGIO ALEXANDER MORA NOVOA: Bueno, primero se informó sobre la responsabilidad de la asistencia a clases de acuerdo al reglamento estudiantil.
+SERGIO ALEXANDER MORA NOVOA: Bueno, según el reglamento estudiantil, pues ustedes como son de modalidad virtual, pues no tienen la obligación de asistir a las sesiones.
+SERGIO ALEXANDER MORA NOVOA: Acá no se marcalista ni asistencia, ni hay una nota por ello.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si no pueden asistir a alguna sesión, pues no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Lo que sí es muy importante es lo que dice acá en esta parte, que si no pueden asistir a la sesión, pues eh sí es muy importante que puedan revisar e la grabación, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque bueno, allí se habla acerca de la temática que se va a hablar durante esa semana y segundo también se pueden brindar algún tipo de indicaciones sobre las actividades.
+SERGIO ALEXANDER MORA NOVOA: a desfechas y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si no no pues no vemos la grabación, nos vamos a perder esa información y quedamos super perdidos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si por algún motivo no pueden asistir, no hay ningún problema, no deben enviar excusas ni nada, pero sí es importante que puedan revisar la grabación de la sesión.
+SERGIO ALEXANDER MORA NOVOA: En situaciones de alteración del orden público se hará la clase de manera remota.
+SERGIO ALEXANDER MORA NOVOA: Bueno, nosotros tenemos todas las clases remotas, eh, pero que sí es importante que también tengan en cuenta que de pronto pues yo no estoy exento de de nada.
+SERGIO ALEXANDER MORA NOVOA: puede suceder algún accidente, alguna incapacidad o algo.
+SERGIO ALEXANDER MORA NOVOA: En caso tal de que yo no pueda asistir a la a la sesión, pues eh yo trato de avisarles con el mayor tiempo posible, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Si es de días, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Pero también pues si llega a suceder algo, yo que sé, una horita antes, media horita antes, les envío el correo y les digo, "Miren, el día de hoy no puedo asistir a la sesión o se realiza un poquito más tarde por estos y estos motivos." Y
+SERGIO ALEXANDER MORA NOVOA: eh pues la idea es que ustedes estén atentos al correo electrónico sobre esas comunicaciones.
+01:10:00
+SERGIO ALEXANDER MORA NOVOA: De igual manera, si yo no puedo realizar la sesión por algún motivo, eh la idea es que podamos recuperar esa sesión en algún otro espacio.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pues yo evalúo también con dirección, miramos el día, la fecha y la hora y les indico, miren, eh en el caso tal del día de hoy no podemos asistir a la sesión por esto y esto, esto, entonces se realizará en el siguiente espacio para que pues también quede ahí de una vez esa recuperación de la
+SERGIO ALEXANDER MORA NOVOA: clase.
+SERGIO ALEXANDER MORA NOVOA: Pero realmente es muy muy raro que yo no pueda asistir a una sesión o que o que surja algún inconveniente, pero bueno, pues como les decía hace un momento, no estoy exento de nada y bueno, puede pasar muchas cosas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en caso tal, estar muy atentos al correo.
+SERGIO ALEXANDER MORA NOVOA: Se informó sobre la autonomía del facilitador para validar excusas.
+SERGIO ALEXANDER MORA NOVOA: Esto también es muy importante y lo que les decía ahorita, tan pronto tengan alguna excusa, envíenla y la bailido yo acá internamente.
+SERGIO ALEXANDER MORA NOVOA: Si de pronto veo algo que no concuerde, que no que no de pronto pueda verificar yo, pues ya lo escalamos con dirección para que ellos puedan variar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh importante también ello.
+SERGIO ALEXANDER MORA NOVOA: Luego vamos a la parte evaluación y y calendario académico, que pues ya lo acabamos de ver.
+SERGIO ALEXANDER MORA NOVOA: El primer corte vale el 30%, el segundo 30%, el tercero el 40%.
+SERGIO ALEXANDER MORA NOVOA: Eh, aceptación de los lineamientos para el AK y pitch.
+SERGIO ALEXANDER MORA NOVOA: Lo que yo les decía ahorita, los ACA se realizarán en grupo bajo los criterios definidos por el facilitador.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya como les decía hace un momento cuando estábamos viendo el calendario, la idea es que puedan hacer la actividad de la de manera grupal, de aparejas mínimo, máximo tres personas.
+SERGIO ALEXANDER MORA NOVOA: Eh, y los criterios míos son, bueno, eso de aparejas máximo tres personas y que si realizan la entrega de manera individual pues se va a ver un poquito afectada la calificación.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, para esta parte también ustedes deben realizar un pequeño video de máximo 5 minutos explicando la actividad que van a realizar.
+SERGIO ALEXANDER MORA NOVOA: Pero bueno, ya cuando yo les tenga el instructivo de de lo que van a hacer para la clase, pues también les explico cómo van a hacer esa entrega al video, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: para que también lo tengamos presente.
+SERGIO ALEXANDER MORA NOVOA: Tenemos varios compromisos con el proceso de aprendizaje, evaluación formativa y retroalimentación continua, ABP, prevención del presunto plagio y ética académica, que como les decía hace un momento también es muy importante que pues eh no incurramos en estas prácticas,
+SERGIO ALEXANDER MORA NOVOA: ya que pues esto también incluso eh desde la ley es algo complejo, entonces no incurramos en estas acciones.
+SERGIO ALEXANDER MORA NOVOA: y el fomento y y e incentivación, uy, no sé si esa palabra, bueno, el incentivo del uso responsable de la inteligencia artificial.
+SERGIO ALEXANDER MORA NOVOA: Entonces, como sabemos, pues hoy en día contamos con estas herramientas, son muy buenas, pero que las dejemos como tal, como herramientas de apoyo, no como para decirles, "Ey, háganme todo el trabajo y listo y y ya no aprendí nada,
+SERGIO ALEXANDER MORA NOVOA: ¿no?
+SERGIO ALEXANDER MORA NOVOA: La idea es que pues si ustedes están acá en este espacio es para aprender, entonces que sea más una herramienta de ayuda y no de que nos haga todo.
+SERGIO ALEXANDER MORA NOVOA: Luego si tienen algún tipo de observación se aceptan todo lo que está aquí y finalmente diamesian.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, este es el acuerdo pedagógico.
+SERGIO ALEXANDER MORA NOVOA: ¿Listos?
+SERGIO ALEXANDER MORA NOVOA: Entonces, este está más cortico de realizar.
+SERGIO ALEXANDER MORA NOVOA: Yo creo que lo podemos realizar de una vez.
+SERGIO ALEXANDER MORA NOVOA: 5 minuticos para realizar esto.
+SERGIO ALEXANDER MORA NOVOA: Simplemente es diligenciar lo que está arriba.
+SERGIO ALEXANDER MORA NOVOA: Creo que ya leímos todos los apartados, eh, y para que quede esto de una vez y es importante que quede listo.
+SERGIO ALEXANDER MORA NOVOA: Ya les digo por qué.
+SERGIO ALEXANDER MORA NOVOA: Entonces, culminen esta acción y ya les digo por qué.
+SERGIO ALEXANDER MORA NOVOA: Hola, Roberto, ¿cómo estás?
+SERGIO ALEXANDER MORA NOVOA: ¿Tienes alguna pregunta?
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: Roberto.
+SERGIO ALEXANDER MORA NOVOA: José Antonio,
+JOSE ANTONIO GOMEZ: Profe,
+SERGIO ALEXANDER MORA NOVOA: cuéntame.
+JOSE ANTONIO GOMEZ: es que en las observaciones de estudiante aparece como obligatorio el campo y si uno no tiene ninguna le pongo ninguna,
+SERGIO ALEXANDER MORA NOVOA: Le dices, "No, ninguna o no."
+JOSE ANTONIO GOMEZ: pero hice mínimo 10 minimo 10 caracteres.
+LEIDY ALEJANDRA RODRIGUEZ PEÑA: Yeah.
+DAYRON ALEXANDER NONTOA ESPINOSA: No tengo ninguna observación al respecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eso iba a decir, no tengo ninguna observación y ya.
+JOSE ANTONIO GOMEZ: Esí.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí, porque ves, le ponen ninguna esta pregunta es obligatorias, ¿no?
+SERGIO ALEXANDER MORA NOVOA: No, pero sí, si tienen que escribir algo amplio, pues escriben si eh no tengo ninguna observación y listo.
+SERGIO ALEXANDER MORA NOVOA: Y enviamos esto de una vez porque eh es muy importante.
+SERGIO ALEXANDER MORA NOVOA: Esta sí es casi, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Esta casi no, esta es obligatoria que la realicen.
+SERGIO ALEXANDER MORA NOVOA: Eh, Roberto, este enlace lo vas a encontrar en la plataforma en la parte bienvenidos donde dice reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: Ahí vas a encontrar enlace.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, 5 minuticos para acabar esta partecita y ya continuamos explorando la plataforma.
+01:15:00
+SERGIO ALEXANDER MORA NOVOA: Okay, Roberto S. Sí, sí, creo que te recuerdo de ingeniería web.
+SERGIO ALEXANDER MORA NOVOA: Sí,
+OMAR DAVID CUELLO CASTRO: Yeah.
+SERGIO ALEXANDER MORA NOVOA: la metodología en general es la misma.
+SERGIO ALEXANDER MORA NOVOA: Eh, la actividad de la ACA es de manera grupal.
+SERGIO ALEXANDER MORA NOVOA: Yeah.
+SERGIO ALEXANDER MORA NOVOA: dos personas, máximo tres personas.
+SERGIO ALEXANDER MORA NOVOA: Si se presenta en Dividual, pues se tiene una calificación un poquito más baja.
+SERGIO ALEXANDER MORA NOVOA: Sí, son los mismos lineamientos, Roberto.
+SERGIO ALEXANDER MORA NOVOA: Listos, listos, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Luis, profe, en caso tal que iniciamos conectarnos con set, ¿qué medio puede ser?
+SERGIO ALEXANDER MORA NOVOA: Correo electrónico.
+SERGIO ALEXANDER MORA NOVOA: Correo, Luis, que ya te digo dónde lo encuentras.
+SERGIO ALEXANDER MORA NOVOA: Ah, de hecho, pues ya lo vimos.
+SERGIO ALEXANDER MORA NOVOA: está en la parte te queremos conocer, ahí en la parte final, mira, acá está mi correo electrónico y por ese correo pues me pueden buscar en el chat de de Gmail o enviar un correo electrónico.
+01:20:00
+SERGIO ALEXANDER MORA NOVOA: Yo estoy super atento a cualquier necesidad que puedan llegar a tener.
+SERGIO ALEXANDER MORA NOVOA: Con mucho gusto.
+SERGIO ALEXANDER MORA NOVOA: Listo, yo creo que ya vamos terminando porque este no era tan extenso, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿por qué les estaba diciendo que este reglamento, estas reglas de participación o de juegos son importantes?
+SERGIO ALEXANDER MORA NOVOA: Ay, se me fue porque eh ahora nos vamos a ir a explorar los otros los otras los las temáticas, pero bueno, ahorita acá en la prueba diagnóstica si ustedes ingresan no está disponible porque se va a habilitar ahorita.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, la vamos a hacer ahorita en vivo, en directo los que estamos conectados.
+SERGIO ALEXANDER MORA NOVOA: Los que no se pudieron conectar, la idea es que lo puedan hacer por medio de ese enlace.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por eso todavía no les aparece disponible.
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces nos vamos para el tema uno acá que vamos a encontrar dos PDFs, un video.
+SERGIO ALEXANDER MORA NOVOA: Esta temática que se aborda acá se va a evaluar en el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Para que repasen eso que está en el tema número uno.
+SERGIO ALEXANDER MORA NOVOA: Nos vamos para el tema número dos.
+SERGIO ALEXANDER MORA NOVOA: dos PDFs un video repasaar Eso se va a hablar acá en el quiz número uno también.
+SERGIO ALEXANDER MORA NOVOA: Listo, lo del tema uno y tema dos.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿por qué les decía que era importante dejar de una vez las reglas de juego?
+SERGIO ALEXANDER MORA NOVOA: Porque si nos damos cuenta, para hacer la evaluación docente, primero debemos haber terminado las reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si no hemos hecho las reglas de juego, yo no voy a tener la posibilidad de hacer la evaluación docente.
+SERGIO ALEXANDER MORA NOVOA: ¿Y qué pasa si no hago la evaluación docente?
+SERGIO ALEXANDER MORA NOVOA: Miren la otra restricción que me aparece abajo.
+SERGIO ALEXANDER MORA NOVOA: No disponible hasta que pueda hacer la evaluación docente.
+SERGIO ALEXANDER MORA NOVOA: Entonces, es una cadena.
+SERGIO ALEXANDER MORA NOVOA: Primero debo hacer las reglas de juego, después la evaluación docente para hacer el quiz número uno, recordándoles que este quiz se habilita el próximo lunes.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si dejamos de una vez ya las reglas de juego, apenas se habiliten estas actividades, la siguiente semana ya las van a poder realizar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por eso les está diciendo que era muy importante, es obligatorio literalmente hacer las reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si las dejamos de una vez hechas, pues no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ahora vamos a entrar al quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué encontramos acá?
+SERGIO ALEXANDER MORA NOVOA: Lo primero que vamos a encontrar es la fecha de apertura, que va a ser el lunes 30 de noviembre y la fecha de cierre que va a ser el domingo 6 de diciembre, 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esto es lo primero que ustedes deben tener en cuenta.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué otros aspectos a tener en cuenta en el quiz?
+SERGIO ALEXANDER MORA NOVOA: Vamos a tener dos intentos para poder hacer la actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué quiere decir eso?
+SERGIO ALEXANDER MORA NOVOA: Porque si yo hago el primer intento y saqué, por ejemplo, una nota de cuatro y yo quiero obviamente sacar cinco, tengo la posibilidad de volver a hacer el segundo intento.
+SERGIO ALEXANDER MORA NOVOA: Eh, y en el segundo intento si saco cinco, la plataforma me deja la calificación más alta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, me deja el cinco si saco en el segundo intento.
+SERGIO ALEXANDER MORA NOVOA: Dayano, buenas noches, profe.
+SERGIO ALEXANDER MORA NOVOA: Que se coloca el observador en observación, eh, si no tienes ninguna observación, Dayanada dice, "No cuento con ninguna observación por el momento." Algo así y ya.
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces nos deja la calificación más alta o viceversa.
+SERGIO ALEXANDER MORA NOVOA: De pronto en la primera en el primer intento saqué cinco y yo quiero un cinco y la el segundo intento saqué tres, me va a dejar la el primer intento que fue la nota más alta que es de 45.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuánto tiempo tenemos para realizar el quiz o los quizes?
+SERGIO ALEXANDER MORA NOVOA: 45 minutos.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, para que tengamos en cuenta, si es importante, bueno, si sacan cinco en el primer intento, pues bueno, el segundo intento de pronto lo pueden hacer como para volver a repasar.
+SERGIO ALEXANDER MORA NOVOA: eh la temática.
+SERGIO ALEXANDER MORA NOVOA: Eh, pero sí importante tengan en cuenta que tienen dos intentos, porque que también qué me ha pasado caso curioso, que a veces hacen un intento y sacan por ahí tres o cuatro y dejan así y por allá ya en la semana 8o me
+SERGIO ALEXANDER MORA NOVOA: escriben, "Profe, es que yo solo hice un intento y quiero subir la nota para que me quede más alta la calificación, pero pues eso fue la semana dos, vamos a la semana 8 a ver si se puede habilitar." No,
+SERGIO ALEXANDER MORA NOVOA: ya no es posible.
+SERGIO ALEXANDER MORA NOVOA: Los intentos son durante la misma semana.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: En este caso, la semana número dos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, importante, hagan los dos intentos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esto es el tema dos para la semana número dos.
+SERGIO ALEXANDER MORA NOVOA: Semana número tres, tema 3. Dos PDFs, un video y tenemos nuestro parcial.
+SERGIO ALEXANDER MORA NOVOA: Acá lo mismo, fecha de apertura, lunes 7 de diciembre, fecha de cierre domingo 13 de diciembre 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: También tenemos dos intentos, también nos va a dejar la calificación más alta, solo que acá pues el tiempo límite de hacer el parcial es de 1 hora y 30 minutos.
+SERGIO ALEXANDER MORA NOVOA: El resto es igual que el quiz.
+SERGIO ALEXANDER MORA NOVOA: Nos vamos para el tema número cuatro, dos PDFs, un video, evaluación docente, que es importante realizarla antes de hacer el quiz y quiz número dos.
+SERGIO ALEXANDER MORA NOVOA: El quiz número dos exactamente igual al quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Tema 5, se trabó.
+SERGIO ALEXANDER MORA NOVOA: Tema 5, dos PF un video y el parcial número dos, que es igual, las mismas características del parcial número uno.
+SERGIO ALEXANDER MORA NOVOA: Tema 6, semana 6, dos pfs, un video, evaluación 2 3 y el ACA Peach.
+01:25:00
+SERGIO ALEXANDER MORA NOVOA: En este espacio es donde ustedes van a encontrar acá el instructivo que les voy a dejar, eh, donde se indica el paso a paso de lo que deben realizar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Y acá mismo es donde ustedes lo van a cargar.
+SERGIO ALEXANDER MORA NOVOA: Acá pues me aparece diferente porque pues mi rol está como docente, no como estudiante, pero acá a ustedes les va a aparecer la opción para que puedan cargar la actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, Julián David, cuéntanos.
+JUAN DAVID CANGREJO QUINTERO: Una pregunta, el acá más o menos, ¿de qué trata?
+JUAN DAVID CANGREJO QUINTERO: ¿Es un video o algo
+SERGIO ALEXANDER MORA NOVOA: Son dos cosas para esta asignatura, Juan David.
+JUAN DAVID CANGREJO QUINTERO: así?
+SERGIO ALEXANDER MORA NOVOA: Eh, va a ser un documento formal donde deben especificar algunos elementos en torno a la calidad del software, que ya más adelante les estaré explicando y un video explicando justamente eso que van a plasmar en el documento.
+JUAN DAVID CANGREJO QUINTERO: Buenas, señor.
+JUAN DAVID CANGREJO QUINTERO: Gracias.
+JUAN DAVID CANGREJO QUINTERO: Yeah.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Con mucho gusto.
+SERGIO ALEXANDER MORA NOVOA: Y nos vamos para la semana siete últimas actividades, la autoevaluación, que es una nota que ustedes se colocan de manera particular de acuerdo a su proceso acá en la institución.
+SERGIO ALEXANDER MORA NOVOA: eh la coevaluación, que es una pregunta que yo les dejo acá en la plataforma y ustedes la pueden responder, y el quid número tres.
+SERGIO ALEXANDER MORA NOVOA: Entonces, con esas tres actividades culminaríamos eh las actividades evaluativas.
+SERGIO ALEXANDER MORA NOVOA: Esas son las últimas que se evalúan acá.
+SERGIO ALEXANDER MORA NOVOA: Valentina, profe, ¿dónde podemos encontrar el documento de acá?
+SERGIO ALEXANDER MORA NOVOA: En el tema seis, pero todavía no está, Valentina, eso lo estaré habilitando más adelante.
+EDGAR JOSE SALAS SUAREZ: Oit.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo?
+SERGIO ALEXANDER MORA NOVOA: ¿Alguien habló por ahí?
+SERGIO ALEXANDER MORA NOVOA: Creo que no.
+SERGIO ALEXANDER MORA NOVOA: O bueno, creo que sí, pero de pronto se le habilitó el micrófono.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en el tema sí es donde lo van a encontrar, Valentina, pero todavía no está habilitado.
+SERGIO ALEXANDER MORA NOVOA: Eh, Roberto, no entendí bien que era lo que se tenía que hacer en el ACA.
+SERGIO ALEXANDER MORA NOVOA: Es que no expliqué qué tienen que hacer, Roberto.
+SERGIO ALEXANDER MORA NOVOA: Eh, puntualmente e son algunas pruebas para determinar si un software es de calidad o no, pero ya más adelante le invierto bien el tiempo y les explico puntualmente qué es lo que tienen que hacer.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Так.
+SERGIO ALEXANDER MORA NOVOA: Pero sí, lo que tienen que hacer es un documento y un video, básicamente, pero más adelante les estaré explicando ya más al detalle.
+SERGIO ALEXANDER MORA NOVOA: Eh, tema siete, ya lo vimos.
+SERGIO ALEXANDER MORA NOVOA: Tema 8o, dos PDFs, un video.
+SERGIO ALEXANDER MORA NOVOA: Este, en este última semana, como nosotros no tenemos actividades evalutativas, pues estos temas se van a evaluar en el quiz número tres.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: para que también lo tengan en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Eh, Edison acerca del trabajo de la calema la dado durante la semana que toca desarrollar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Profe Edison, según lo que nos indica la institución y el cronograma, así debería ser, que sería en esa semana del 28 de diciembre.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿qué pasa?
+SERGIO ALEXANDER MORA NOVOA: Yo también tengo en cuenta que, bueno, ustedes tienen otras asignaturas, el tiempo y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces, normalmente yo suelo habilitar ese instructivo durante la semana cuatro para que tengan un poquito más de 2 semanas, casi 3 semanas para realizar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces les estaría habilitando ese instructivo durante la semana cuatro más o menos
+EDISSON SABOGAL CESPEDES: Ah, listo, profe, muchas gracias ahí por la aclaración.
+EDISSON SABOGAL CESPEDES: O sea,
+SERGIO ALEXANDER MORA NOVOA: vale comenzar a a
+EDISSON SABOGAL CESPEDES: a partir de la semana cuarta ya podemos tener los grupos y empezar a hacer la el desarrollo de la
+SERGIO ALEXANDER MORA NOVOA: trabajar.
+EDISSON SABOGAL CESPEDES: misma.
+SERGIO ALEXANDER MORA NOVOA: Efectivamente,
+JUAN DAVID CANGREJO QUINTERO: Eso iba a decir porque las demás
+SERGIO ALEXANDER MORA NOVOA: así es.
+EDISSON SABOGAL CESPEDES: Listo,
+JUAN DAVID CANGREJO QUINTERO: clases,
+EDISSON SABOGAL CESPEDES: profe.
+EDISSON SABOGAL CESPEDES: Gracias.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué pasó, Juan David?
+JUAN DAVID CANGREJO QUINTERO: no, eso mismo iba a decir porque pues las demás clases no también tienen lo mismo, entonces lo pone una semana y muy poquito tiempo.
+SERGIO ALEXANDER MORA NOVOA: Sí, claro, sí.
+SERGIO ALEXANDER MORA NOVOA: No ser todo en una semana imposible.
+SERGIO ALEXANDER MORA NOVOA: Mire, y en la última semana del año más difícil todavía.
+SERGIO ALEXANDER MORA NOVOA: Entonces,
+JUAN DAVID CANGREJO QUINTERO: Так.
+SERGIO ALEXANDER MORA NOVOA: no se preocupen que yo lo habilito con tiempo.
+SERGIO ALEXANDER MORA NOVOA: Eh, José Antonio, la prueba agnóstica, ¿cuándo la habilita?
+SERGIO ALEXANDER MORA NOVOA: Ahorita la vamos a hacer aquí en vivo, en directo los que estamos acá conectados, ¿no?
+SERGIO ALEXANDER MORA NOVOA: El enlace que está acá en bienvenidos es para que lo hagan lo los que no la hacen ahorita.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eso es para los que no están conectados o de pronto ahorita no la puedan hacer, entonces para que lo tengan presente.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, bueno, y nos faltaría eh canales de soporte.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué tenemos en los canales de soporte?
+SERGIO ALEXANDER MORA NOVOA: El Cami Ticket.
+SERGIO ALEXANDER MORA NOVOA: Como yo les decía hace un momento, ahí en el cami ticket es donde ustedes pueden escalar cualquier duda, inquietud que puedan llegar a tener en torno a la plataforma, a las sesiones, bueno, algún tema en particular que tengan,
+SERGIO ALEXANDER MORA NOVOA: por ejemplo, el que preguntaban ahorita de la modalidad 335, acá es donde ustedes pueden escalar esa inquietud y pues allá ya les dan una respuesta más oportuna de de acuerdo a la duda que puedan llegar a tener.
+SERGIO ALEXANDER MORA NOVOA: Y listo, con esto se acaba la esta exploración a la plataforma.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo nos fue?
+SERGIO ALEXANDER MORA NOVOA: ¿Tienen alguna duda?
+SERGIO ALEXANDER MORA NOVOA: ¿Todo bien?
+SERGIO ALEXANDER MORA NOVOA: José bien Luis también.
+SERGIO ALEXANDER MORA NOVOA: Car, todo bien, todo bien.
+SANTIAGO DAVID CASTRO MEDINA: momento, profesor.
+SERGIO ALEXANDER MORA NOVOA: Todo bien por ahora.
+SERGIO ALEXANDER MORA NOVOA: Santiago, perfecto.
+01:30:00
+KEVIN GAVIRIA MARTINEZ: Profe, escuché que va a activar nuevamente la la prueba de diagnóstico.
+SERGIO ALEXANDER MORA NOVOA: Eh,
+KEVIN GAVIRIA MARTINEZ: nuevamente que no.
+SERGIO ALEXANDER MORA NOVOA: Kevin, ahorita la vamos a hacer en vivo y en directo.
+SERGIO ALEXANDER MORA NOVOA: Eh,
+KEVIN GAVIRIA MARTINEZ: Ah,
+SERGIO ALEXANDER MORA NOVOA: si si no la logras hacer,
+KEVIN GAVIRIA MARTINEZ: okay.
+SERGIO ALEXANDER MORA NOVOA: les dejo un enlace en la parte de
+KEVIN GAVIRIA MARTINEZ: Ah, okay.
+KEVIN GAVIRIA MARTINEZ: Porque la abrí,
+SERGIO ALEXANDER MORA NOVOA: bienvenidos
+KEVIN GAVIRIA MARTINEZ: profe, y ya había como nombre ahí calificados como si la hubieran
+SERGIO ALEXANDER MORA NOVOA: en la prueba agnóstica.
+KEVIN GAVIRIA MARTINEZ: hecho.
+SERGIO ALEXANDER MORA NOVOA: Qué raro, pero sí, esa que está ahí no es, no te preocupes.
+KEVIN GAVIRIA MARTINEZ: Okay, bro.
+KEVIN GAVIRIA MARTINEZ: Ah.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, por ahora preguntas, todo clarito por el momento.
+JUAN DAVID CANGREJO QUINTERO: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, vamos a hacer ya nuestra última actividad que está para esta semana, que es nuestra prueba diagnóstica.
+SERGIO ALEXANDER MORA NOVOA: Eh, en las otras asignaturas, ¿cómo les hacen normalmente la prueba diagnóstica?
+JUAN DAVID CANGREJO QUINTERO: unas preguntas ya de matemática.
+LEIDY ALEJANDRA RODRIGUEZ PEÑA: de no porque
+SERGIO ALEXANDER MORA NOVOA: No les han
+JUAN DAVID CANGREJO QUINTERO: Yeah.
+SANTIAGO DAVID CASTRO MEDINA: ¿Cómo los?
+SERGIO ALEXANDER MORA NOVOA: hecho.
+KEVIN GAVIRIA MARTINEZ: La coloca.
+SERGIO ALEXANDER MORA NOVOA: Bueno, acá yo normalmente lo hago de la siguiente manera utilizando esta plataforma que yo creo que la conocen todos, ¿cierto?
+JUAN DAVID CANGREJO QUINTERO: Sí, ya parece que haya gente hecho como cuatro personas.
+JUAN DAVID CANGREJO QUINTERO: aparece ahí que le hayan hecho.
+SERGIO ALEXANDER MORA NOVOA: Pero esa esa que está en el chat no es en el bienvenido, no es.
+JUAN DAVID CANGREJO QUINTERO: Ah, bueno, bueno,
+SERGIO ALEXANDER MORA NOVOA: Listo.
+JUAN DAVID CANGREJO QUINTERO: bueno.
+SERGIO ALEXANDER MORA NOVOA: Esas est es otro.
+JUAN DAVID CANGREJO QUINTERO: Sí, porque yo fui fu yo abrí fue
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: No es esta.
+SERGIO ALEXANDER MORA NOVOA: Ahí está el QR para que lo puedan leer o en el chat les dejé un enlace donde les va a pedir un pin.
+SERGIO ALEXANDER MORA NOVOA: Ahí deben deben colocar el pin.
+JEAN PAUL ANDRES CORREA MONTOYA: Buenas noches, profe.
+JEAN PAUL ANDRES CORREA MONTOYA: En este caso, que yo no la pueda hacer ahorita mismo, la puedo hacer después.
+SERGIO ALEXANDER MORA NOVOA: Sí, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Jumple.
+SERGIO ALEXANDER MORA NOVOA: E en la plataforma, en la parte bienvenido, les voy a dejar un enlace.
+SERGIO ALEXANDER MORA NOVOA: Listo, el día de mañana lo habilito para que la puedan realizar por ahí.
+JEAN PAUL ANDRES CORREA MONTOYA: Vale, profe, gracias.
+JEAN PAUL ANDRES CORREA MONTOYA: M.
+SERGIO ALEXANDER MORA NOVOA: Con gusto, Omar.
+SERGIO ALEXANDER MORA NOVOA: El pin es 351 653. 351 653. Y sí les agradezco por favor pongan su nombre porque a veces ponen iniciales,
+SERGIO ALEXANDER MORA NOVOA: ponen números y yo quedo super crazy porque no sé quién es quién y no sé quién la presentó.
+SERGIO ALEXANDER MORA NOVOA: Entonces por pongan su nombre, su nombre de apellido, porque a veces tenemos nombres similares, homónimos.
+SERGIO ALEXANDER MORA NOVOA: Con gusto, Omar.
+JUAN CAMILO ROCHA MARTINEZ: Pero solo sería primer nombre y primer apellido porque no deja mucho.
+SERGIO ALEXANDER MORA NOVOA: Así es.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí, sí.
+SERGIO ALEXANDER MORA NOVOA: Primer nombre, pero apellido, gracias por la aclaración.
+SERGIO ALEXANDER MORA NOVOA: Sí, porque tampoco ponemos todo el todo el nombre.
+SERGIO ALEXANDER MORA NOVOA: Bueno, u, ya casi ya casi llenamos el tope.
+SERGIO ALEXANDER MORA NOVOA: Acá en la sesión estamos 47 personas.
+SERGIO ALEXANDER MORA NOVOA: Creo que el tope que me deja a mí, porque es gratuito, es de 40. Van 35 36 personas.
+SERGIO ALEXANDER MORA NOVOA: M. Vamos a ver un minutico más y y damos inicio.
+SERGIO ALEXANDER MORA NOVOA: 38 personas.
+SERGIO ALEXANDER MORA NOVOA: Bueno, eh como decíamos ahorita, es una prueba diagnóstica.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: No se vayan a preocupar si esto tiene calificación.
+SERGIO ALEXANDER MORA NOVOA: No, no tiene ningún tipo de calificación.
+SERGIO ALEXANDER MORA NOVOA: Simplemente es para conocer eh, valga la redundancia, los conocimientos previos que tienen eh en torno a la asignatura.
+SERGIO ALEXANDER MORA NOVOA: Entonces, no pasa nada si nos equivocamos, si nos quedan mal, si no sabemos, no pasa nada.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: La idea es solo pues saber qué conocimientos tienen respecto a la asignatura.
+SERGIO ALEXANDER MORA NOVOA: Bueno, creo que no ingresó nadie más.
+SERGIO ALEXANDER MORA NOVOA: Nadie más, nadie más.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Los que no puedan presentarlo ahorita, entonces les voy a dejar el enlace en la parte de bienvenidos para que después la puedan hacer en otro momento.
+SERGIO ALEXANDER MORA NOVOA: Listo, iniciemos.
+SERGIO ALEXANDER MORA NOVOA: Nos fuimos.
+SERGIO ALEXANDER MORA NOVOA: Calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Pregunta número uno, ¿qué evalúa la calidad de proceso?
+SERGIO ALEXANDER MORA NOVOA: Uy, ¿cómo se desarrolla el software?
+SERGIO ALEXANDER MORA NOVOA: ¿El diseño y la interfaz?
+SERGIO ALEXANDER MORA NOVOA: ¿El precio del producto?
+SERGIO ALEXANDER MORA NOVOA: o la cantidad de usuarios.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué evalúa la calidad del proceso, cómo se desarrolla el software, el diseño de la interfaz, el precio del producto o la cantidad de usuarios?
+SERGIO ALEXANDER MORA NOVOA: Uy, ¿a qué hará referencia a esa calidad de proceso?
+SERGIO ALEXANDER MORA NOVOA: La respuesta es muy bien.
+SERGIO ALEXANDER MORA NOVOA: La mayoría, ¿cómo se desarrolla el software?
+SERGIO ALEXANDER MORA NOVOA: Eh, de pronto si no teníamos en cuenta, acá en la parte izquierda hay un tiempo, entonces que no se nos pase el tiempo.
+SERGIO ALEXANDER MORA NOVOA: Vamos a ver.
+SERGIO ALEXANDER MORA NOVOA: Acá les va a aparecer un podio, pero acá no hay nota ni nada, entonces no se preocupen, simplemente es como para un poquito competitividad ahí.
+SERGIO ALEXANDER MORA NOVOA: Lady va de primera, Kevin segundo y William tercero.
+01:35:00
+SERGIO ALEXANDER MORA NOVOA: Segunda pregunta, un método de 200 líneas que hace de todo, ¿qué principio de clean code incumple?
+SERGIO ALEXANDER MORA NOVOA: Uso de constante, responsabilidad única, sangría del código o nombres en inglés.
+SERGIO ALEXANDER MORA NOVOA: Si tenemos un mérito de 200 líneas que hace de todo, ¿cuál es el principio de Clean Code que incumple?
+SERGIO ALEXANDER MORA NOVOA: Y la respuesta es muy bien.
+SERGIO ALEXANDER MORA NOVOA: La mayoría responsabilidad única.
+SERGIO ALEXANDER MORA NOVOA: Podio, podio.
+SERGIO ALEXANDER MORA NOVOA: Uy, se modificó Juan Primero, José Segundo y William tercero.
+SERGIO ALEXANDER MORA NOVOA: Tercera pregunta.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué hace Sonar Cube?
+SERGIO ALEXANDER MORA NOVOA: Si lo han oído.
+SERGIO ALEXANDER MORA NOVOA: Despliega en producción, ejecuta pruebas de carga, analiza el código sin ejecutarlo o diseña la base de datos.
+SERGIO ALEXANDER MORA NOVOA: Uy, uy, uy.
+SERGIO ALEXANDER MORA NOVOA: Si lo han escuchado, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Si no lo han escuchado, bueno, la que crean que es la correcta.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué hace Sonar que acá sí responder bastantes y la
+JUAN DAVID CANGREJO QUINTERO: Ni idea.
+JUAN DAVID CANGREJO QUINTERO: Yeah.
+SERGIO ALEXANDER MORA NOVOA: respuesta es muy bien la mayoría, analizar el código sin ejecutarlo.
+SERGIO ALEXANDER MORA NOVOA: Pero si varios La conocen.
+SERGIO ALEXANDER MORA NOVOA: Podio cambió un montón.
+SERGIO ALEXANDER MORA NOVOA: Edgar primero, Kevy segundo.
+SERGIO ALEXANDER MORA NOVOA: William se mantiene tercero.
+SERGIO ALEXANDER MORA NOVOA: No se mueve ese tercer lugar.
+SERGIO ALEXANDER MORA NOVOA: William.
+SERGIO ALEXANDER MORA NOVOA: Cuarta pregunta.
+SERGIO ALEXANDER MORA NOVOA: En PO, programación orientada objetos, ¿qué reduce el encapsulamiento?
+SERGIO ALEXANDER MORA NOVOA: ¿El número de usuarios, el tamaño del archivo, la velocidad del equipo o el acoplamiento entre clases?
+SERGIO ALEXANDER MORA NOVOA: En la programación orientada objeto.
+SERGIO ALEXANDER MORA NOVOA: ¿A qué nos ayuda el encapsulamiento?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué si a qué nos ayuda a reducir el encapsulamiento?
+SERGIO ALEXANDER MORA NOVOA: Y la respuesta correcta es muy bien la mayoría el acoplamiento entre clases.
+SERGIO ALEXANDER MORA NOVOA: Podio, podio.
+SERGIO ALEXANDER MORA NOVOA: Se mantiene Edgar, William se huyó en segundo lugar y José tercero.
+SERGIO ALEXANDER MORA NOVOA: Quinta pregunta.
+SERGIO ALEXANDER MORA NOVOA: Vamos en la mitad.
+SERGIO ALEXANDER MORA NOVOA: Tiempo promedio de corrección de efectos.
+SERGIO ALEXANDER MORA NOVOA: ¿Es una métrica de proceso, producto, interfaz o hardware?
+SERGIO ALEXANDER MORA NOVOA: El tiempo de promedio de de corrección en defectos es una métrica de ¿cuál?
+SERGIO ALEXANDER MORA NOVOA: ¿De proceso de producto de interfaz o de hardware?
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Proceso la mayoría.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Podio.
+SERGIO ALEXANDER MORA NOVOA: Uy, William ya subió el primer lugar.
+SERGIO ALEXANDER MORA NOVOA: Edgar Segundo y José Tercero.
+SERGIO ALEXANDER MORA NOVOA: Sexta pregunta.
+SERGIO ALEXANDER MORA NOVOA: Un método con tres if y un while, ¿cuál es su complejidad ciclomática?
+SERGIO ALEXANDER MORA NOVOA: 3 5 4 u 8. Si nosotros tenemos un método con tres if y un while, ¿cuál es su complejidad ciclomática?
+SERGIO ALEXANDER MORA NOVOA: Uy, acá sí no han respondido todavía.
+SERGIO ALEXANDER MORA NOVOA: Están pensando mucho.
+SERGIO ALEXANDER MORA NOVOA: Tiempo 2 1 y la respuesta correcta es cinco.
+SERGIO ALEXANDER MORA NOVOA: Casi muy poquitos.
+SERGIO ALEXANDER MORA NOVOA: Podio.
+SERGIO ALEXANDER MORA NOVOA: Yo creo que Uy, cambió.
+SERGIO ALEXANDER MORA NOVOA: Kevin primero, William segundo, Edgar tercero.
+SERGIO ALEXANDER MORA NOVOA: Séptima pregunta.
+SERGIO ALEXANDER MORA NOVOA: Una app tarda 30 segundos con 500 usuarios.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué prueba podemos aplicar ahí?
+SERGIO ALEXANDER MORA NOVOA: Es era una, se me me comió la uno.
+SERGIO ALEXANDER MORA NOVOA: Unitaria de humo, rendimiento de regresión.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué tipo de prueba aplicaríamos ahí?
+SERGIO ALEXANDER MORA NOVOA: Si una aplicación tarda 30 segundos con 500 usuarios.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: La mayoría de rendimiento.
+SERGIO ALEXANDER MORA NOVOA: Podio.
+SERGIO ALEXANDER MORA NOVOA: Podio.
+SERGIO ALEXANDER MORA NOVOA: Edgar primero.
+SERGIO ALEXANDER MORA NOVOA: William segundo.
+SERGIO ALEXANDER MORA NOVOA: Kevin tercero.
+SERGIO ALEXANDER MORA NOVOA: Octava pregunta.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué herramienta prueba Apres sin interfaz gráfica?
+SERGIO ALEXANDER MORA NOVOA: Selenium, Son, Jenkins o Posma.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál de esas herramientas nos ayuda a probar a Pis Rest sin ningún tipo de interfaz gráfica?
+SERGIO ALEXANDER MORA NOVOA: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, la mayoría Postman nos ayuda a probar Appir rest sin interfaz gráfica.
+SERGIO ALEXANDER MORA NOVOA: Edgar primero, William segundo y Juan tercero.
+SERGIO ALEXANDER MORA NOVOA: Novena pregunta.
+SERGIO ALEXANDER MORA NOVOA: En CCD, ¿qué logra ejecutar las pruebas en cada comit?
+SERGIO ALEXANDER MORA NOVOA: De detectar defectos tempranos, eliminar el testing, reducir el costo del servicio del servidor, perdón, y aumentar los usuarios.
+SERGIO ALEXANDER MORA NOVOA: Integración continua y desarrollo continuo.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué nos ayuda cada com?
+SERGIO ALEXANDER MORA NOVOA: Y la respuesta correcta es, muy bien.
+SERGIO ALEXANDER MORA NOVOA: La mayoría detectar defectos tempranos.
+SERGIO ALEXANDER MORA NOVOA: Podio, podio.
+SERGIO ALEXANDER MORA NOVOA: Se mantiene Edgar primero, William segundo y Juan tercero.
+SERGIO ALEXANDER MORA NOVOA: Ahí está pegadito William.
+SERGIO ALEXANDER MORA NOVOA: Vamos a ver si le quita el podio a Edgar.
+SERGIO ALEXANDER MORA NOVOA: Última pregunta.
+SERGIO ALEXANDER MORA NOVOA: En microservicios, las pruebas de contrato verifican el diseño visual, las interfaces entre servicios, el costo de la nube o la ortografía del código.
+01:40:00
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál qué es lo que nos ayudan esas pruebas de contrato en los microservicios?
+SERGIO ALEXANDER MORA NOVOA: La respuesta correcta es las interfaces entre servicios.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: La mayoría saben bastante.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Vamos a ver cómo quedó ese podio.
+SERGIO ALEXANDER MORA NOVOA: Juan tercero, William.
+SERGIO ALEXANDER MORA NOVOA: Uy, quedaste segundo y primero Edgar.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muy bien.
+SERGIO ALEXANDER MORA NOVOA: Felicitaciones.
+SERGIO ALEXANDER MORA NOVOA: Excelente, excelente.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ¿cómo nos fue con esa prediastica?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué tal les pareció?
+JUAN DAVID CANGREJO QUINTERO: Bueno, bueno.
+SERGIO ALEXANDER MORA NOVOA: Bien, bien.
+JUAN ESTEBAN FEIJOO MORALES: Bien, bien.
+SERGIO ALEXANDER MORA NOVOA: Excelente, excelente.
+SERGIO ALEXANDER MORA NOVOA: S. Bueno, eso es un poco de todo lo que estaremos hablando aquí en las diferentes sesiones durante estas próximas, perdón, 8 semanas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, nada, con esto pues ya la idea era terminar.
+SERGIO ALEXANDER MORA NOVOA: Ahorita les voy a dejar habilitada entonces la eh el el enlace para los que no pudieron presentar la prueba agnóstica, que la puedan hacer en otro momento.
+SERGIO ALEXANDER MORA NOVOA: E y ya no sé si hay alguna pregunta.
+SERGIO ALEXANDER MORA NOVOA: ¿Está ya todo claro?
+SERGIO ALEXANDER MORA NOVOA: Cuéntenme, cuéntenme.
+JUAN ESTEBAN FEIJOO MORALES: Profe, para los que hicimos la prueba diagnóstica en este momento, no tenemos que hacer nada en la plataforma para que aparezca como marcada, como hecha.
+SERGIO ALEXANDER MORA NOVOA: No, no, no.
+JUAN DAVID CANGREJO QUINTERO: No sale.
+SERGIO ALEXANDER MORA NOVOA: Esa no tiene que estar marcada como hecha.
+SERGIO ALEXANDER MORA NOVOA: No hay ningún problema,
+JUAN DAVID CANGREJO QUINTERO: Sí,
+SERGIO ALEXANDER MORA NOVOA: Juan Esteban.
+JUAN DAVID CANGREJO QUINTERO: no aparece.
+JUAN ESTEBAN FEIJOO MORALES: Ah, gracias, profe.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí, no te preocupes que esa no es no se tiene ahí en cuenta para ese porcentaje, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Entonces, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: ¿Listos?
+SERGIO ALEXANDER MORA NOVOA: Los grupos solo se pueden con fichas diferentes.
+SERGIO ALEXANDER MORA NOVOA: Eh, pueden ser con fichas.
+SERGIO ALEXANDER MORA NOVOA: La idea es que traten de buscar con compañeros del mismo número de ficha.
+SERGIO ALEXANDER MORA NOVOA: Ojalá, ojalá pueden ser, pero si no compraros del mismo número de ficha, pues podemos e trabajar con compras de otra ficha, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Excelente, Elian Rodolfo.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, yo creo que con esto terminamos esta primera sesión.
+SERGIO ALEXANDER MORA NOVOA: Eh, agradecerles la participación, la asistencia.
+SERGIO ALEXANDER MORA NOVOA: Veo que fue una excelente asistencia.
+SERGIO ALEXANDER MORA NOVOA: Ojalá sí nos mantengamos durante todo el periodo, eh, y nos estaremos viendo entonces dentro de 8 días, ahora sí, para iniciar a hablar acerca de lo que es la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Eh, un gustazo por mi parte estar acompañándolos en esta sesión con los que ya nos hemos visto también muy contento de de volverlos a encontrar en otra asignatura y nada, nos estaremos viendo la próxima semana, que por esta noche descansen,
+SERGIO ALEXANDER MORA NOVOA: eh, y nos vemos dentro de 8 días.
+SERGIO ALEXANDER MORA NOVOA: Cuídense mucho.
+DAYRON ALEXANDER NONTOA ESPINOSA: Buenas noches, profe.
+ANDRES SEBASTIAN TARAZONA RIVERA: Saludos,
+SERGIO ALEXANDER MORA NOVOA: Buenas noches.
+JOSE ANTONIO GOMEZ: Buenas noches,
+ANDRES SEBASTIAN TARAZONA RIVERA: profe.
+LOUIS ALBERTO MOSQUERA AUDOR: Hasta luego.
+JOSE ANTONIO GOMEZ: profe.
+JOSE ANTONIO GOMEZ: Gracias.
+SERGIO ALEXANDER MORA NOVOA: Hasta luego.
+DAYANA MORENO GONZALEZ: Gracias,
+AIMER JOSE MACIAS CAMPOS: No cre.
+DAYANA MORENO GONZALEZ: profe.
+LAURA SOFIA GASCA TORRES: M.
+DAYANA MORENO GONZALEZ: Feliz no.
+LOUIS ALBERTO MOSQUERA AUDOR: Luego.
+SERGIO ALEXANDER MORA NOVOA: Hasta luego.
+SERGIO ALEXANDER MORA NOVOA: Buenas noches.
+ROBERTO JOSE LOPEZ MARQUEZ: Listo, profe.
+SERGIO ALEXANDER MORA NOVOA: Que descansen.
+ROBERTO JOSE LOPEZ MARQUEZ: Muchísimas gracias.
+ROBERTO JOSE LOPEZ MARQUEZ: Bueno,
+SERGIO ALEXANDER MORA NOVOA: Con gusto.
+ROBERTO JOSE LOPEZ MARQUEZ: pues
+SERGIO ALEXANDER MORA NOVOA: Chao,
+ARLEY MONROY ORTEGA: Buenas noches,
+SERGIO ALEXANDER MORA NOVOA: Roberto.
+CRISTIAN CAMILO PARRA GARAVITO: Solo, prof.
+KEINER HUGO BERTEL SANJUAN: Luo, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Buenas noches.
+RAUL ALBERTO RIVERA DIAZ: Gracias.
+RAUL ALBERTO RIVERA DIAZ: Buenas noches.
+SERGIO ALEXANDER MORA NOVOA: Que descansen.
+SERGIO ALEXANDER MORA NOVOA: Hasta luego.
+SERGIO ALEXANDER MORA NOVOA: Con gusto.
+SERGIO ALEXANDER MORA NOVOA: Buenas
+SERGIO ALEXANDER MORA NOVOA: noches,
+La reunión finalizó después de 01:44:26 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

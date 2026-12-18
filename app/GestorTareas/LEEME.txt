@@ -1,0 +1,30 @@
+APLICACION DE GESTION DE TAREAS
+ACA - Calidad de Software - CUN
+
+Esta es la aplicacion que el docente asigna como objeto de prueba.
+NO debe modificarse: todas las pruebas se ejecutan sobre esta version.
+
+REQUISITOS
+  Java 11 o superior (verificar con: java -version)
+
+COMPILAR
+  javac *.java
+
+EJECUTAR
+  java App
+
+MENU
+  1. Crear tarea
+  2. Consultar tarea por id
+  3. Listar todas las tareas
+  4. Actualizar tarea
+  5. Completar tarea
+  6. Eliminar tarea
+  0. Salir
+
+NOTAS
+  - Las tareas se guardan en memoria: al cerrar la aplicacion se pierden.
+    Para repetir una prueba desde cero, basta con reiniciar el programa.
+  - Los identificadores se asignan automaticamente empezando en 1.
+  - Para capturar evidencias, tomar la captura de pantalla de la consola
+    en el momento de ejecutar cada caso.

@@ -1,0 +1,1153 @@
+﻿Sesión sincrónica Calidad de software-bxa-mofn-jmg
+Asistentes
+AIMER JOSE MACIAS CAMPOS, ANDRES FELIPE MENA ROJAS, ANDRES SEBASTIAN TARAZONA RIVERA, ANGELA MARITZA ACOSTA RAMIREZ, ARLEY MONROY ORTEGA, BREINER JOSE LLANOS LOPEZ, CRISTIAN CAMILO PARRA GARAVITO, DAILY LUZ RODRÍGUEZ ARRIETA, DIANA CAROLINA MORA CALDERON, DIDIER CHÁVEZ GONZÁLEZ, DUVAN FELIPE AYALA MENDEZ, EDGAR JOSE SALAS SUAREZ, ELIAN RODOLFO CASALLAS QUINTERO, GEORGE DAN CALDERON MORALES, HECTOR ADOLFO HERNANDEZ PRIETO, HENRY ARLEY MENDEZ ORTIZ, JOHAN ANDRES FLOREZ FALLA, JONATHAN STEVEN HERRERA ROMERO, JORGE FERNANDO HIOS, JOSE ANGEL BARRAGAN VARGAS, JOSÉ DAVID CORTES FAJARDO, JUAN CAMILO MESA RODRÍGUEZ, JUAN CAMILO ROCHA MARTINEZ, JUAN DAVID CAPERA CASTRILLON, JUAN ESTEBAN FEIJOO MORALES, JUAN MANUEL DIMAS CUCHIMBO, JULIETH ALEJANDRA BACCA CHAZATAR, JULIO MARIO RAMOS BROCHERO, KAREN ANDREA CULMAN TACUMA, KEINER HUGO BERTEL SANJUAN, KEVIN CAMILO GELVEZ LEON, KEVIN GAVIRIA MARTINEZ, LAURA SOFIA GASCA TORRES, LEIDY ALEJANDRA RODRIGUEZ PEÑA, LOUIS ALBERTO MOSQUERA AUDOR, OMAR DAVID CUELLO CASTRO, RAUL ALBERTO RIVERA DIAZ, SAMUEL RODRIGUEZ QUITIAN, SANTIAGO DAVID CASTRO MEDINA, SARAI JOHANNA GONZALEZ VARGAS, SERGIO ALEXANDER MORA NOVOA, VALENTINA SUÁREZ GARCÍA, WILLIAM HUMBERTO ESPINEL CORREDOR, YEIMY CAROLINA GOMEZ ESCOBAR, YOHN ESTIVEN PEREZ MATALLANA, YULIANA LORENA VELASQUEZ RODRIGUEZ
+Transcripción
+00:10:00
+SERGIO ALEXANDER MORA NOVOA: Hola, hola, muy buenas tardes, noches para todos y todas.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo están?
+SERGIO ALEXANDER MORA NOVOA: Bien, bien, todo bien, todo bien.
+SERGIO ALEXANDER MORA NOVOA: S super excelente.
+SERGIO ALEXANDER MORA NOVOA: Eso me alegra mucho.
+SERGIO ALEXANDER MORA NOVOA: Bueno, sean bienvenidos, bienvenidas a esta sesión número dos de calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Buenas, buenas tardes, Elián.
+SERGIO ALEXANDER MORA NOVOA: Bueno, para iniciar quisiera preguntarles cómo les fue con las actividades que tenemos para la semana pasada, que era la presentación del foro de Queremos Conocer, eh diligenciar las reglas de juego y la presentación de la prueba diagnóstica.
+SERGIO ALEXANDER MORA NOVOA: ¿La pudieron hacer sin ningún contratiempo?
+SERGIO ALEXANDER MORA NOVOA: ¿Alguna novedad o todo bien?
+SERGIO ALEXANDER MORA NOVOA: Los demás, pues bueno, espero que también lo hayan podido diligenciar sin ningún contratiempo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, de esa manera eh quisiera eh comentarles que el día lunes les envió un correo eh quisiera saber si lo recibieron, pudieron observarlo.
+SERGIO ALEXANDER MORA NOVOA: Sí, gracias Raúl.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, eh, ¿qué qué información se detallaba en ese correo?
+SERGIO ALEXANDER MORA NOVOA: Sobre todo recordándoles la temática que se va a abordar durante la semana.
+SERGIO ALEXANDER MORA NOVOA: Más importante recordándoles las actividades.
+SERGIO ALEXANDER MORA NOVOA: Excelente, Santiago, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: las actividades que tenemos para esta semana, que son dos puntualmente, que ya voy a hablar acerca de esas dos actividades, que es el la evaluación docente uno y el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Y además e también recordándoles la sesión sincrónica, ¿verdad?
+SERGIO ALEXANDER MORA NOVOA: Entonces, los días lunes les estaré enviando esa información como recordatorio para sobre todo tener en cuenta las actividades que tenemos en el transcurso de la semana.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Acá les estoy compartiendo pantalla y bueno, estado haciendo algunas modificaciones en la plataforma, entonces eh ahora va a aparecer así.
+SERGIO ALEXANDER MORA NOVOA: Y bueno, teniendo en cuenta el cronograma que estamos observando en este momento para la semana pasada, presentación del forote, queremos conocer, pragnóstica y reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: De esas tres actividades, por favor, si no han hecho las reglas de juego, esas sí son superimportantes que las realicen.
+SERGIO ALEXANDER MORA NOVOA: Ya ahorita vamos a ver por qué, pero esta es eh una de las actividades fundamentales dentro de las cuales pues es importante que que realicemos esa esa actividad.
+SERGIO ALEXANDER MORA NOVOA: listo, que pues todas finalizaron el domingo anterior, pero todas están abiertas al tener en cuenta que estas tres activas pues no tienen ningún tipo de calificación.
+SERGIO ALEXANDER MORA NOVOA: Entrando en nuestra semana número dos, que es esta semana, que ya estamos a mediados de esta semana, tenemos dos actividades, como les recordé en el correo, las cuales son la evaluación docente número uno y el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Ya tenemos nuestra primera actividad evaluativa.
+SERGIO ALEXANDER MORA NOVOA: La evaluación docente no tiene ningún tipo de calificación o porcentaje o peso académico, pero si es importante que la realicemos, ya que aquí en la plataforma, como les comentaba en la sesión anterior, hay una restricción que si no hacemos la evaluación docente,
+SERGIO ALEXANDER MORA NOVOA: no vamos a poder presentar el quin número uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces, primero hacemos la evaluación docente uno y pasamos al quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Estos se habilitaron el día lunes 30 de noviembre y van a estar disponibles hasta este domingo 6 de diciembre 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Entonces es muy importante que tengamos en cuenta la presentación de estas actividades.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: E y recordarles pues que el quiz corresponde al 10% de la nota.
+SERGIO ALEXANDER MORA NOVOA: Recordarles también que acá vamos a encontrar la sesión sincrónica ingresando a este enlace.
+SERGIO ALEXANDER MORA NOVOA: acá entrar a sala y van a ingresar acá justamente en donde estamos conectados en este momento.
+SERGIO ALEXANDER MORA NOVOA: Y si en algún momento por algún motivo no pueden asistir a la sesión, yo sé que de pronto ahorita se les cruza la clase o están en otras actividades laborales y pueden revisar aquí mismo.
+SERGIO ALEXANDER MORA NOVOA: Miren, acá está la grabación de la sesión del de la semana pasada.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá tienen la posibilidad de ver la grabación y asimismo y de manera sucesiva van a ir apareciendo las diferentes grabaciones de cada sesión que vayamos realizando.
+SERGIO ALEXANDER MORA NOVOA: O sea, aquí va a aparecer la sesión de hoy.
+SERGIO ALEXANDER MORA NOVOA: H como les comentaba también la la semana pasada, pues se tarda un poquito en en procesar esa grabación.
+SERGIO ALEXANDER MORA NOVOA: Normalmente se carga al otro día en horas de la mañana, quiere decir que los días jueves en horas de la mañana ya va a estar disponible la grabación acá en la plataforma para que la puedan visualizar.
+SERGIO ALEXANDER MORA NOVOA: Bueno, acá como les decía, han estado modificando un poco el curso.
+00:15:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, estos son unos elementos nuevos que, bueno, ya los estaré modificando para para el grupo para que quede bien bien planteada la información.
+SERGIO ALEXANDER MORA NOVOA: Y luego vamos a la parte del tema número dos, que ahí es donde vamos a encontrar el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Como les decía hace un momento, fundamental realizar las reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque miren que hay una restricción.
+SERGIO ALEXANDER MORA NOVOA: Yo primero debo hacer las reglas de juego para poder presentar la evaluación docente número uno.
+SERGIO ALEXANDER MORA NOVOA: Si no sé dónde están, venimos a la parte de bienvenidos y ahí van a encontrar las reglas de juego.
+SERGIO ALEXANDER MORA NOVOA: Eh, hay algunas preguntas que de pronto no sabemos.
+SERGIO ALEXANDER MORA NOVOA: En la sesión de hace 8 días, pues expliqué muy al detalle eh cada una de las respuestas para que las pudiesen brindar o diligenciar.
+SERGIO ALEXANDER MORA NOVOA: Entonces es importante que si tal vez vemos alguna información que no sabemos, nos remitamos a la grabación de la sesión de hace 8 días y allí pues eh se pueden poner al corriente eh sobre lo sobre la duda que puedan llegar a tener.
+SERGIO ALEXANDER MORA NOVOA: Una vez realicen esas reglas de juego, presentan la evaluación docente número uno y una vez realicen la evaluación docente uno, hacen el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Recordándoles que acá también hay otra restricción que indica que pues no se puede realizar el CUI número uno hasta presentar la evaluación docente número uno.
+SERGIO ALEXANDER MORA NOVOA: Por eso les decía que primero hay que hacer las reglas de juego si no las han hecho.
+SERGIO ALEXANDER MORA NOVOA: Después la evaluación docente número uno y por último el quiz número uno que está durante toda esta semana hasta el domingo.
+SERGIO ALEXANDER MORA NOVOA: Acá sí ingresamos dice domingo 6 de diciembre 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: porfa, que no se nos pase esa hora y esa fecha, ya que después no vamos a tener esa actividad habilitada.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, e quería hacer este recorder y sobre todo en cuanto a las actividades y fechas.
+SERGIO ALEXANDER MORA NOVOA: No sé si hay alguna pregunta puntual.
+SERGIO ALEXANDER MORA NOVOA: ¿Está todo claro?
+SERGIO ALEXANDER MORA NOVOA: Cuéntenme.
+ELIAN RODOLFO CASALLAS QUINTERO: Eh, buenas noches, profe.
+ELIAN RODOLFO CASALLAS QUINTERO: No, todo para mí está todo está claro.
+ELIAN RODOLFO CASALLAS QUINTERO: Eh, en mi caso, sí,
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+ELIAN RODOLFO CASALLAS QUINTERO: yo solo he hecho las cinco actividades, o sea, los lo principal,
+SERGIO ALEXANDER MORA NOVOA: Ah,
+ELIAN RODOLFO CASALLAS QUINTERO: la presentación,
+SERGIO ALEXANDER MORA NOVOA: ya presentaste todo.
+ELIAN RODOLFO CASALLAS QUINTERO: el foro.
+ELIAN RODOLFO CASALLAS QUINTERO: Sí. Y y no no,
+SERGIO ALEXANDER MORA NOVOA: Ah,
+ELIAN RODOLFO CASALLAS QUINTERO: ya me falta la evaluación docente y el quiz.
+SERGIO ALEXANDER MORA NOVOA: okay.
+ELIAN RODOLFO CASALLAS QUINTERO: Entonces,
+SERGIO ALEXANDER MORA NOVOA: Ah, perfecto.
+ELIAN RODOLFO CASALLAS QUINTERO: ya lo desarrollo en el transcurso de la semana.
+SERGIO ALEXANDER MORA NOVOA: Excelente, Leon.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Eh,
+ELIAN RODOLFO CASALLAS QUINTERO: Listo.
+SERGIO ALEXANDER MORA NOVOA: Didier, tienes la manito levantada.
+SERGIO ALEXANDER MORA NOVOA: Hola,
+DIDIER CHÁVEZ GONZÁLEZ: Eh, profe,
+SERGIO ALEXANDER MORA NOVOA: Didier.
+DIDIER CHÁVEZ GONZÁLEZ: profe, buenas tardes.
+DIDIER CHÁVEZ GONZÁLEZ: Eh, eh, profe, eh, lo que pasa es que soy nuevo, entonces no entiendo muy bien cómo funciona, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Saludos.
+DIDIER CHÁVEZ GONZÁLEZ: Entonces tengo el tema número dos, digamos, ¿cierto?
+DIDIER CHÁVEZ GONZÁLEZ: Tengo un PDF que dice G2, leo el documento, luego veo el video, luego leo el recurso número dos y presento las evaluaciones.
+DIDIER CHÁVEZ GONZÁLEZ: Y el quiz es es basado al al G2, el video 2 y el recurso
+SERGIO ALEXANDER MORA NOVOA: Okay, Der.
+SERGIO ALEXANDER MORA NOVOA: Qué buena pregunta.
+SERGIO ALEXANDER MORA NOVOA: E en este caso, este quiz número uno de manera particular va a abordar dos temas, el tema uno y el tema dos.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque en el tema uno, que pues lo teníamos eh bueno, justamente para esta semana, esta semana de hecho combino el tema uno y el tema dos porque la sesión anterior fue más para la parte de la presentación de estos de estas actividades,
+SERGIO ALEXANDER MORA NOVOA: explicar un poco la plataforma y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces, el quiz número uno,
+DIDIER CHÁVEZ GONZÁLEZ: Ah.
+SERGIO ALEXANDER MORA NOVOA: que evalúa todo lo que encuentras en el tema uno, estos dos recursos PDF y el video, y lo que encuentras en el tema dos, dos PDFs y el video.
+SERGIO ALEXANDER MORA NOVOA: Y adicionalmente pues también eh yo voy a estar hablando de esas temáticas acá en la sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todo eso se va a evaluar ahí en el quin número uno,
+DIDIER CHÁVEZ GONZÁLEZ: Okay, profe, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: con mucho gusto.
+SERGIO ALEXANDER MORA NOVOA: Eh, Lois, no entiendo tu pregunta, profe.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo evalúa con inteligencia artificial?
+SERGIO ALEXANDER MORA NOVOA: No, no entiendo tu pregunta.
+SERGIO ALEXANDER MORA NOVOA: O sea, ¿cómo se califica el
+LOUIS ALBERTO MOSQUERA AUDOR: Sí, profe.
+LOUIS ALBERTO MOSQUERA AUDOR: O sea,
+SERGIO ALEXANDER MORA NOVOA: quiz?
+LOUIS ALBERTO MOSQUERA AUDOR: la evaluación final con el parcial, cómo si es con inteligencia artificial, o sea, si si me van a
+SERGIO ALEXANDER MORA NOVOA: La verdad no mucho,
+LOUIS ALBERTO MOSQUERA AUDOR: entender.
+SERGIO ALEXANDER MORA NOVOA: pero eh si te entiendo, por ejemplo, presentas el quiz y la nota que obtengas, si esa nota te da alguna inteligencia artificial, algo así.
+LOUIS ALBERTO MOSQUERA AUDOR: No, profe, es que por ejemplo en inglés, en el curso de inglés uno no puede mirar para un lado, para otro porque es con
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+LOUIS ALBERTO MOSQUERA AUDOR: inteligencia.
+SERGIO ALEXANDER MORA NOVOA: En la presentación de la actividad sí tienen que tener cámara encendida o algunos elementos adicionales para, no sé, evitar de pronto algún algún algún tipo de plagio, algo así.
+LOUIS ALBERTO MOSQUERA AUDOR: Sí, sí, señor.
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: No, en este caso estas actividades son totalmente autónomas.
+SERGIO ALEXANDER MORA NOVOA: Ustedes no tienen que tener eh ni cámara prendida, no nada.
+SERGIO ALEXANDER MORA NOVOA: ustedes simplemente lo presentan.
+SERGIO ALEXANDER MORA NOVOA: Eso sí, pues claramente pues sabemos acá que todos somos responsables y vemos eh de manera honesta presentar las actividades.
+SERGIO ALEXANDER MORA NOVOA: Entonces, no no hay ningún tipo de de elemento que que pues por ejemplo que tenga cámara encendida además.
+LOUIS ALBERTO MOSQUERA AUDOR: Gracias, profe.
+LOUIS ALBERTO MOSQUERA AUDOR: Ah.
+SERGIO ALEXANDER MORA NOVOA: Vale, lo con mucho gusto.
+00:20:00
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: No sé si hay alguna otra pregunta o todo claro.
+SERGIO ALEXANDER MORA NOVOA: Todo clarito.
+SERGIO ALEXANDER MORA NOVOA: Todo clarito.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: S. S. Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ahora sí, a lo que venimos el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Vamos a iniciar con nuestra primera temática.
+SERGIO ALEXANDER MORA NOVOA: Ya les voy a compartir pantalla.
+SERGIO ALEXANDER MORA NOVOA: por favor, cuando ya puedan ver la pantalla compartida.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces eh para el día de hoy la idea es comenzar a hablar y hacer una breve introducción, bueno, no tan breve, pero sí hacer una introducción acerca de lo que es la calidad del software y básicamente lo que vamos
+SERGIO ALEXANDER MORA NOVOA: a estar hablando durante estas ya quitándole de hoy seis semanitas que nos quedan de de sesiones sincrónicas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, haciendo una pequeña fundamentación, acerca de lo que vamos a estar hablando ya puntualmente el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: dentro de la era digital que vivimos actualmente, pues el software dejó de ser esa simple herramienta operativa que se utilizaba simplemente como lo acabo de decir, operativa que era para ciertos funcionamientos y ya,
+SERGIO ALEXANDER MORA NOVOA: sino que hoy en día se convirtió en la columna vertebral de las diferentes organizaciones, teniendo en cuenta desde las empresas, microempresas, incluso las tiendas de barrio, las las los negocios más pequeños hasta pues estas grandes empresas multinacionales, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, el software es el pilar fundamental que mantiene a flote cualquier tipo de negocio.
+SERGIO ALEXANDER MORA NOVOA: Sin embargo, pues teniendo en cuenta esta creciente complejidad de los sistemas informáticos, pues se ha logrado evidenciar algo fundamental que si nosotros llegamos a a programar o a crear un un o desarrollar un programa sin tener un
+SERGIO ALEXANDER MORA NOVOA: diseño previo, eh pues vamos a llegar a fallar en algún punto, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Eh, de esa manera, eh, pues haciendo la analogía es como si dijéramos, "Vamos a construir una casa, pero no tenemos planos." Seguramente
+SERGIO ALEXANDER MORA NOVOA: ese ese qué, ese edificio, esa casa se va a caer.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en este caso, pues es importante tener en cuenta los diferentes aspectos que nos traza el diseño del software y que posteriormente de acuerdo a ese diseño, como se propuso, como se pensó, como se planteó, que ya como sabemos es la parte previa de la codificación,
+SERGIO ALEXANDER MORA NOVOA: pues ahí está inmiscuido la parte también de de las pruebas.
+SERGIO ALEXANDER MORA NOVOA: Ya cuando, bueno, tenemos un buen diseño, tenemos un buen desarrollo, pasamos a la etapa de pruebas y de esa manera podemos establecer finalmente si nuestro software es de calidad.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo lo hacemos?
+SERGIO ALEXANDER MORA NOVOA: Bueno, eh yo creo que acá varios de ustedes tendrán algún tipo de experiencia con algún tipo de pruebas.
+SERGIO ALEXANDER MORA NOVOA: tenemos diferentes tipos de pruebas de las cuales vamos a estar hablando en el transcurso de este prueba académico.
+SERGIO ALEXANDER MORA NOVOA: Y gracias a esas pruebas y también a unos a unas normativas internacionales eh que son guías que también vamos a estar hablando en el transcurso de este periodo, pues nosotros podemos determinar si un software es de calidad o no.
+SERGIO ALEXANDER MORA NOVOA: Entonces, básicamente de esto es lo que vamos a estar hablando el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Bien, les comento que durante las diferentes sesiones que vamos a estar teniendo, les voy a ir proponiendo algún tipo de enunciados problemas.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: La idea es que pues ustedes traten de responder o traten de brindar una respuesta correcta a ese enunciado porque pues allí mismo se va a plantear una pregunta.
+SERGIO ALEXANDER MORA NOVOA: E entonces el enfoque es que ustedes puedan participar, no importa si Si nos equivocamos, lo importante es que puedan participar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Yo creo que si hay un un lugar donde nos podemos equivocar, pues justamente es aquí en esta sesión, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: O en las sesiones que tenemos acá, pues no pasa nada.
+SERGIO ALEXANDER MORA NOVOA: De hecho, yo soy partidario y creo que siempre que que tengo clases acá en en la institución digo que uno aprende más cuando se equivoca que cuando acierta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, no importa si creemos una una respuesta, pues digámosla, no pasa nada.
+SERGIO ALEXANDER MORA NOVOA: Si nos equivocamos, bueno, ya aprendimos que esa no era.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la el incentivo es que pues tratemos de participar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo lo van a hacer?
+SERGIO ALEXANDER MORA NOVOA: Levantan, porfa la manito de manera ordenada.
+SERGIO ALEXANDER MORA NOVOA: No activemos micrófono sin sin levantar la manito porque normalmente genera un poco desorden y no se entiende cuando muchas personas hablan al tiempo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, levantamos la manito, yo les doy la palabra y participamos.
+SERGIO ALEXANDER MORA NOVOA: Esto lo digo por qué, porque justamente a continuación viene uno de esos enunciados.
+SERGIO ALEXANDER MORA NOVOA: Entonces, vamos con el primer enunciado.
+SERGIO ALEXANDER MORA NOVOA: Una empresa entrega un sistema que cumple exactamente con todas las funciones solicitadas por el cliente en el documento de requisitos.
+00:25:00
+SERGIO ALEXANDER MORA NOVOA: Sin embargo, los usuarios reportan que resulta lento, bajo carga, difícil de operar y que cada corrección eh introduce nuevos fallos en módulos no relacionados.
+SERGIO ALEXANDER MORA NOVOA: Uy, la pregunta puntual es, ¿qué comprensión de la calidad del software eh explicaría esta situación?
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿cuál podría ser la respuesta a esa pregunta?
+SERGIO ALEXANDER MORA NOVOA: Analicemos un momento, pensemos.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ya Aimer tiene una respuesta.
+AIMER JOSE MACIAS CAMPOS: Eh,
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos.
+AIMER JOSE MACIAS CAMPOS: profe, respecto a lo que se menciona de que resulta lento, bajo carga y difícil de operar, es porque hicieron falta pruebas de rendimiento, que es lo que se asegura que el software eh bajo una alta carga funcione o siga funcionando de manera
+AIMER JOSE MACIAS CAMPOS: adecuada.
+SERGIO ALEXANDER MORA NOVOA: Okay, en ese caso hizo falta un tipo de pro específico, en este caso de rendimiento.
+AIMER JOSE MACIAS CAMPOS: M.
+SERGIO ALEXANDER MORA NOVOA: Bien, Aimer, bien, muchas gracias por tu aporte.
+SERGIO ALEXANDER MORA NOVOA: Bueno, veo que Didier también tiene un aporte.
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos, Didier.
+DIDIER CHÁVEZ GONZÁLEZ: No, profe, discúlpeme.
+DIDIER CHÁVEZ GONZÁLEZ: Era exactamente lo que dijo el compañero.
+DIDIER CHÁVEZ GONZÁLEZ: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: Ibas a responder lo mismo.
+DIDIER CHÁVEZ GONZÁLEZ: Correcto.
+SERGIO ALEXANDER MORA NOVOA: Vale, vale.
+SERGIO ALEXANDER MORA NOVOA: Del, bueno, no sé, ¿alguien tiene alguna otra posible respuesta?
+SERGIO ALEXANDER MORA NOVOA: Ah, mira, Kevin, Kevin, cuéntanos,
+KEVIN CAMILO GELVEZ LEON: Profe,
+SERGIO ALEXANDER MORA NOVOA: señor.
+KEVIN CAMILO GELVEZ LEON: ¿me escuchas bien?
+KEVIN CAMILO GELVEZ LEON: ¿No me escuchas?
+KEVIN CAMILO GELVEZ LEON: Sí.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí, sí.
+SERGIO ALEXANDER MORA NOVOA: Ya te escuchamos.
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos,
+KEVIN CAMILO GELVEZ LEON: Eh, con respecto a la pregunta que fue más o menos al inicio de la toma de decisión
+SERGIO ALEXANDER MORA NOVOA: Kevin.
+KEVIN CAMILO GELVEZ LEON: sobre qué arquitectura se iba a manejar para desarrollar el sistema, porque al desarrollar arquitectura de pronto no pensaron bien en la lógica o cómo se iba a distribuir la carga y pues a no pensar bien la estructura, pues ya cuando es en funcionamiento cualquier Yeah.
+KEVIN CAMILO GELVEZ LEON: de pronto por nivel de las peticiones tiende aar o más lento por decirlo asíino yo que es
+SERGIO ALEXANDER MORA NOVOA: Okay, que se te entrecortó un poquito, pero te logré entender la idea.
+SERGIO ALEXANDER MORA NOVOA: No sé si alguien tiene alguna otra posible respuesta.
+SERGIO ALEXANDER MORA NOVOA: ¿Nadie más?
+SERGIO ALEXANDER MORA NOVOA: Nadie más.
+SERGIO ALEXANDER MORA NOVOA: Edgar, cuéntanos cuál es tu opinión.
+EDGAR JOSE SALAS SUAREZ: ¿Cómo profe?
+EDGAR JOSE SALAS SUAREZ: ¿Todo bien?
+SERGIO ALEXANDER MORA NOVOA: Todo bien, todo bien.
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos.
+EDGAR JOSE SALAS SUAREZ: Ah, vale.
+EDGAR JOSE SALAS SUAREZ: Yo añadiría eh a las valios esas aportaciones de los compañeros que hizo
+SERGIO ALEXANDER MORA NOVOA: Ok.
+EDGAR JOSE SALAS SUAREZ: falta de pronto pruebas de regresión.
+EDGAR JOSE SALAS SUAREZ: Sí. O o pruebas que llaman podrían decirse integración porque estamos afectando móvules que están relacionadas.
+EDGAR JOSE SALAS SUAREZ: Entonces es porque pues hizo falta ver a ver cómo qué era lo que de lo que estaba desarrollando y se desplegó que se cómo se integraba con el ecosistema que se está viendo afectado, que también se tocó.
+EDGAR JOSE SALAS SUAREZ: A veces de pronto pues se p un requerimiento eh una
+SERGIO ALEXANDER MORA NOVOA: Sí.
+EDGAR JOSE SALAS SUAREZ: codificación, un despliegue de algo muy específico, falla otra cosa es porque puede ser como una dependencia bloqueante.
+EDGAR JOSE SALAS SUAREZ: Entonces, pues puede ser eso en temas de integración principalmente.
+EDGAR JOSE SALAS SUAREZ: Ok.
+SERGIO ALEXANDER MORA NOVOA: Okay, Edgar también excelente por tu aporte, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Bueno, veo que qué interesante que están, yo creo que hablando también desde su perspectiva profesional porque ya están nombrando términos muy puntuales y específicos en torno a lo que son pruebas y que nos ayudan a la calidad del sofón.
+SERGIO ALEXANDER MORA NOVOA: Entonces, excelente.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Ah.
+AIMER JOSE MACIAS CAMPOS: Eh, sí, sí, señor.
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos.
+AIMER JOSE MACIAS CAMPOS: Es que estaba revisando respecto a lo último, lo de la que se estaba corrigiendo fallos y aparecían nuevos.
+AIMER JOSE MACIAS CAMPOS: Eso tiene algo que ya ver con el desarrollo como tal y es algo del alto acoplamiento.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+AIMER JOSE MACIAS CAMPOS: Entonces que muchas clases o mucha parte del desarrollo está dependiendo de una sola cosa no
+SERGIO ALEXANDER MORA NOVOA: Okay.
+AIMER JOSE MACIAS CAMPOS: más y eso hace que se dañe.
+SERGIO ALEXANDER MORA NOVOA: Mhm.
+AIMER JOSE MACIAS CAMPOS: Pero digamos que para las pruebas en cuestión de caja blanca, que son las pruebas que se hacen desde la parte de interfaz, eso ya no es algo tan notorio.
+AIMER JOSE MACIAS CAMPOS: tocan tocarían pruebas muy específicas y conocer la parte del backend del desarrollo para poder ayudar con esa
+SERGIO ALEXANDER MORA NOVOA: Excelente,
+AIMER JOSE MACIAS CAMPOS: parte.
+SERGIO ALEXANDER MORA NOVOA: excelente también.
+SERGIO ALEXANDER MORA NOVOA: Qué buen aporte, que que lo logras identificar ahí, sobre todo en la parte final.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muy bien.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias por los que participaron.
+SERGIO ALEXANDER MORA NOVOA: Eh, como les estaba diciendo, qué bueno que que pues ya están nombrando también diferentes aspectos puntuales en torno a lo que es la parte de pruebas, ¿no?
+00:30:00
+SERGIO ALEXANDER MORA NOVOA: Eh, bueno, en este caso la respuesta un poco más general, ustedes eh lo dijeron muy bien de manera muy específica, pero de manera general, pues cuando nosotros estamos hablando de calidad eh hace referencia a el cumplimiento de eh de los requerimientos que nosotros tenemos,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: tanto funcionales, que es lo que vemos en la primera parte, que nos dice que los requerimientos funcionales están excelentes, pero ¿qué está fallando?
+SERGIO ALEXANDER MORA NOVOA: Lo que está fallando es todo lo que tiene que ver con los requerimientos no funcionales, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, ahí es donde se está comenzando a presentar algunas pequeñas fallas que ya de acuerdo a de pronto la identificación que cada uno de ustedes le dio y la posible solución también que que se plantea, pues podemos llegar a solucionar este problema.
+SERGIO ALEXANDER MORA NOVOA: Pero en este caso específico es tener en cuenta siempre tanto los requerimientos funcionales como los no funcionales, ya que si analizamos y leemos al detalle el enunciado, es como si el desarrollador solo tuvo en cuenta lo funcional, que para el usuario fuera bien,
+SERGIO ALEXANDER MORA NOVOA: pero lo no funcional como que no se tuvo muy en cuenta y estaba presentando muchas fallas en diferentes e partes del código, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh puntualmente esa sería la respuesta.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias para los que participaron.
+SERGIO ALEXANDER MORA NOVOA: Excelente complemento.
+SERGIO ALEXANDER MORA NOVOA: Bueno, vamos con otro enunciado.
+SERGIO ALEXANDER MORA NOVOA: Un consultor evalúa dos aspectos en una organización.
+SERGIO ALEXANDER MORA NOVOA: Por un lado, la eficacia, eficiencia y madurez de las metodologías con las que se construye su software.
+SERGIO ALEXANDER MORA NOVOA: ¿Okay?
+SERGIO ALEXANDER MORA NOVOA: Por otro lado, los atributos observables del producto ya terminado.
+SERGIO ALEXANDER MORA NOVOA: En este eh contexto, la pregunta es, ¿cuál es esa distinción conceptual que se estaría aplicando dentro de estos dos elementos que se están evaluando?
+SERGIO ALEXANDER MORA NOVOA: Características que se evalúan en dentro de la primera y la segunda parte.
+SERGIO ALEXANDER MORA NOVOA: Analicemos un momento esa partecita, el enunciado y tratemos de dar una respuesta.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿por qué, Edgar?
+EDGAR JOSE SALAS SUAREZ: Todo es la verdad todo lo que es cua y pruebas no es muy fuerte,
+SERGIO ALEXANDER MORA NOVOA: Ah, okay, okay,
+EDGAR JOSE SALAS SUAREZ: no me queda muy claro cómo responderle.
+SERGIO ALEXANDER MORA NOVOA: okay.
+SERGIO ALEXANDER MORA NOVOA: No, no hay problema, no te preocupes.
+SERGIO ALEXANDER MORA NOVOA: Como les decía al inicio, no se preocupen que acá estamos justamente para eso, para aprender.
+SERGIO ALEXANDER MORA NOVOA: No te preocupes, no te preocupes.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ¿alguien de pronto tiene alguna posible respuesta, alguna pequeña idea o nada?
+SERGIO ALEXANDER MORA NOVOA: Muy muy perdidos, o sea, no perdidos.
+SERGIO ALEXANDER MORA NOVOA: Aer,
+AIMER JOSE MACIAS CAMPOS: Eh, bueno, profe, qué pena.
+AIMER JOSE MACIAS CAMPOS: Yo otra vez.
+AIMER JOSE MACIAS CAMPOS: La cuestión es que yo sí trabajo desde la parte de análisis de calidad.
+AIMER JOSE MACIAS CAMPOS: Entonces, hay una que otra cosa que sí sé eh respecto
+SERGIO ALEXANDER MORA NOVOA: excelente acá.
+SERGIO ALEXANDER MORA NOVOA: Bienvenido.
+SERGIO ALEXANDER MORA NOVOA: Dale,
+AIMER JOSE MACIAS CAMPOS: Gracias, profe.
+AIMER JOSE MACIAS CAMPOS: Respecto a lo que hice la pregunta,
+SERGIO ALEXANDER MORA NOVOA: dale.
+AIMER JOSE MACIAS CAMPOS: eh tengo mi duda entre dos respuestas o puede ser lo que mencioné respecto a las pruebas de caja blanca y caja negra,
+SERGIO ALEXANDER MORA NOVOA: Ok.
+AIMER JOSE MACIAS CAMPOS: que hace referencia a la parte de la interfaz o de la GUI y de la parte del back,
+SERGIO ALEXANDER MORA NOVOA: Mhm.
+AIMER JOSE MACIAS CAMPOS: ya teniendo en cuenta pues el desarrollo o si no podría ser o podría aplicarse más o menos como una auditoría del software que evalúan pues diferentes aspectos desde la parte de la interfaz y desde la parte funcional y el
+AIMER JOSE MACIAS CAMPOS: desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Bueno, lo que lo que dice es eh sí va de la mano con con lo que se está planteando acá en el enunciado.
+SERGIO ALEXANDER MORA NOVOA: Puntualmente esa no es la respuesta, pero sí va muy de la mano.
+SERGIO ALEXANDER MORA NOVOA: Entonces sí, excelente.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias por tu aporte.
+SERGIO ALEXANDER MORA NOVOA: Santiago, cuéntanos.
+SANTIAGO DAVID CASTRO MEDINA: Eh, hola, ¿se me escucha?
+SERGIO ALEXANDER MORA NOVOA: Se te escucha bajito, pero sí.
+SERGIO ALEXANDER MORA NOVOA: Vamos a ver.
+SANTIAGO DAVID CASTRO MEDINA: Okay.
+SANTIAGO DAVID CASTRO MEDINA: Este, pues bueno, según lo que entiendo,
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos.
+SANTIAGO DAVID CASTRO MEDINA: aquí se está hablando de dos procesos o conceptos de calidad, que sería la calidad del proceso, la redundancia y la calidad del producto.
+SERGIO ALEXANDER MORA NOVOA: Mm.
+SANTIAGO DAVID CASTRO MEDINA: Y si no estoy mal, ambas se rigen por la ISO 25000. M.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Santiago.
+SERGIO ALEXANDER MORA NOVOA: Puntualmente e esa sí es la respuesta correcta.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque pues acá nos está haciendo una pregunta de en el ámbito conceptual, ¿cuáles son esos conceptos dentro de los cuales se aplica por una parte la eficacia, la eficiencia y madurez eh de las metodologías?
+00:35:00
+SERGIO ALEXANDER MORA NOVOA: Y por otro lado, pues todo lo que tiene que ver con de con los atributos del producto ya terminado, que ahí tenemos, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Pero 20 y 30, no, están cerquita, están cerquita.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh ahí tenemos calidad del proceso y calidad del producto.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es calidad del proceso?
+SERGIO ALEXANDER MORA NOVOA: La calidad del proceso es cuando nosotros evaluamos cómo se construyó el software, que es lo que nos indica ahí en la primera parte, eh las metodologías implementadas, las prácticas de desarrollo, la parte de la eficiencia del software,
+SERGIO ALEXANDER MORA NOVOA: la eficacia si hace realmente lo que debe hacer.
+SERGIO ALEXANDER MORA NOVOA: Eh, incluso también está la madurez de las metodologías dentro de la organización, cómo se están eh aplicando.
+SERGIO ALEXANDER MORA NOVOA: De esa manera pues se impacta directamente en la capacidad de la producción del software.
+SERGIO ALEXANDER MORA NOVOA: Y por medio de de pues de este de este concepto que es la calidad del proceso, nosotros podemos determinar si efectivamente se está realizando un proceso de manera correcta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esta haría referencia a la primera parte.
+SERGIO ALEXANDER MORA NOVOA: Y por otro lado tenemos la calidad del producto, que ahí es cuando se refiere a esos atributos directamente cuando nosotros ya tenemos el software terminado o finalizado.
+SERGIO ALEXANDER MORA NOVOA: ¿A qué se refiere esto?
+SERGIO ALEXANDER MORA NOVOA: A todo lo que tiene que ver con el rendimiento, con la usabilidad, con la parte de también de seguridad e la parte de mantenibilidad.
+SERGIO ALEXANDER MORA NOVOA: Entonces esta última parte que es la calidad del producto, pues va a impactar directamente la experiencia del usuario, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y de esa manera, pues si nosotros también tenemos una buena calidad del producto, va a haber una mejor aceptación de ese desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí son dos elementos que debemos tener en cuenta, la calidad del proceso y la calidad del producto, que de pronto podemos pensar que son dos elementos aislados, pero no son un complemento, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Porque si yo tengo un buen proceso, pero un mal producto, fallamos.
+SERGIO ALEXANDER MORA NOVOA: Si yo tengo un mal proceso, pero un buen producto, fallamos.
+SERGIO ALEXANDER MORA NOVOA: Lo ideal siempre es tratar, porque yo sé que es muy complicado, pero lo máximo que lleguemos, el 100% de una calidad del proceso y el 100% de una calidad del producto.
+SERGIO ALEXANDER MORA NOVOA: Listo, continuando a uno.
+SERGIO ALEXANDER MORA NOVOA: Omar, cuéntanos.
+OMAR DAVID CUELLO CASTRO: O sea, profe, eh se escucha se escucha bien, disculpe.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí, señor.
+OMAR DAVID CUELLO CASTRO: Okay.
+OMAR DAVID CUELLO CASTRO: O sea, que eh ya en resumen ya la calidad del proceso sería como ya la parte la parte de de código como tal,
+SERGIO ALEXANDER MORA NOVOA: Adelante.
+OMAR DAVID CUELLO CASTRO: ¿no?
+OMAR DAVID CUELLO CASTRO: y la parte ya del producto ya ser ya ya el software ya eh ya ya ya como terminado y pues si eh si ya le eh cómo explicarle si ya le rinde ya como como está
+OMAR DAVID CUELLO CASTRO: lo quiere el cliente o como por decirlo
+SERGIO ALEXANDER MORA NOVOA: Efectivamente, sí.
+SERGIO ALEXANDER MORA NOVOA: Sí,
+OMAR DAVID CUELLO CASTRO: Sí.
+SERGIO ALEXANDER MORA NOVOA: lo dijiste bien yo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, yo te entendí.
+SERGIO ALEXANDER MORA NOVOA: En la primera parte, la calidad del proceso es el proceso que yo hago dentro del desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todo lo que tiene que ver, por ejemplo, con qué metodología ágil eh aplico, por ejemplo, Scrom, eh si realizo diferentes tipos de pruebas, si tengo un control de versionamiento, entonces que sea un buen proceso dentro del desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Esa es la calidad del proceso dentro de la etapa de desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Y ya la calidad del producto es cuando ya está finiquitado, finalizado y que yo puedo asegurar que cuenta con un buen rendimiento, que la seguridad es óptima, que que pues el desarrollo fue modular y la mantenibilidad la puedo realizar de manera muy buena.
+SERGIO ALEXANDER MORA NOVOA: Entonces, efectivamente, como tú lo tú lo planteaste, está bien.
+OMAR DAVID CUELLO CASTRO: Listo, profe.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces continuando, ahora sí vamos a entrarnos dentro de lo que es la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es la calidad del software?
+SERGIO ALEXANDER MORA NOVOA: Entonces nosotros decimos que un software cuenta o tiene calidad cuando hace correctamente lo que el usuario necesita.
+SERGIO ALEXANDER MORA NOVOA: No es más, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y esto que lo haga claramente de forma rápida, de manera segura y que sea fácil de mantener o actualizar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si me piden un un software eh para para una tienda de productos de manera online, pues que para el usuario sea muy fácil, muy sencillo hacer una compra y ya.
+SERGIO ALEXANDER MORA NOVOA: Eso es todo lo que tiene que hacer el software, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero bueno, hay diferentes elementos que se deben tener en cuenta, que ahí es donde viene eh todo lo que tiene que ver con el ciclo de vida al desarrollo del software, que son esas diferentes etapas que nosotros debemos tener en cuenta también para
+00:40:00
+SERGIO ALEXANDER MORA NOVOA: aplicar la calidad del software, que bueno, más adelante las estaremos recordando.
+SERGIO ALEXANDER MORA NOVOA: Y aquí entran unas normativas que son importantes tener en cuenta para determinar la calidad del software y también unas instituciones que nos dicen cómo podemos decir, oiga, ese software tiene calidad o no.
+SERGIO ALEXANDER MORA NOVOA: Porque pues eventualmente si nosotros lo vemos y lo hacemos a ojo, pues podemos decir, "Ah, bueno, ese software si funciona es porque es de calidad, ¿cierto?" Pero de pronto hay elementos que que internos que tal vez no
+SERGIO ALEXANDER MORA NOVOA: veamos y que no podemos percibir y tal vez no nos estén dando la mejor calidad de ese producto.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí es donde entra la Ile que nos dice lo que es la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Para la ILE, la calidad del software es el grado en el que un software cumple los requisitos establecidos y las expectativas del usuario.
+SERGIO ALEXANDER MORA NOVOA: Eso es lo que nos dice la IE.
+SERGIO ALEXANDER MORA NOVOA: Y luego entra también la ISO IS 2501, que acá nos indica que la calidad es la capacidad del software para satisfacer las necesidades del usuario, tanto que las expresa como las espera.
+SERGIO ALEXANDER MORA NOVOA: Entonces, de esa manera, e si nos damos cuenta en las tres definiciones que que estamos viendo en pantalla, todas se van centradas en lo que necesita el usuario.
+SERGIO ALEXANDER MORA NOVOA: Entonces eso es lo principal.
+SERGIO ALEXANDER MORA NOVOA: que debemos tener en cuenta cuando nosotros vamos a desarrollar, perdón, un software de calidad.
+SERGIO ALEXANDER MORA NOVOA: Y tenemos un ejemplo de una aplicación, por ejemplo, PSE.
+SERGIO ALEXANDER MORA NOVOA: El dinero se descuenta de forma exacta, el comprobante se genera en menos de 3 segundos y la transacción queda registrada.
+SERGIO ALEXANDER MORA NOVOA: Eso sería un ejemplo puntual de un sistema de calidad.
+SERGIO ALEXANDER MORA NOVOA: cierto, hace lo que tiene que hacer de manera concreta, rápida, ágil y listo.
+SERGIO ALEXANDER MORA NOVOA: No hay de pronto más demoras, más trabas, más procesos extensos, porque pues esto puede llegar a afectar mucho la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá hay una pequeña idea puntual que dice, "La calidad es conformidad medible, no un adorno final." ¿Qué qué quiere decir eso?
+SERGIO ALEXANDER MORA NOVOA: que nosotros debemos tener también eh una unos elementos de medida para decir, bueno, si es de calidad o no, no un adorno final.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque pues si de pronto vemos un programa que es bien bonito, agradable para el usuario, hasta didáctico, pero yo no tengo forma de medir si de verdad se está aplicando la calidad.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ahí está en duda esa calidad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Porque una cosa es, bueno, si lo vemos bonito, pero otra cosa es ya con datos decir si realmente estamos cumpliendo con calidad o no.
+SERGIO ALEXANDER MORA NOVOA: Bueno, continuando, ¿qué es qué no es calidad?
+SERGIO ALEXANDER MORA NOVOA: Entonces, no es una fase que se agrega al final del desarrollo, lo que yo les mencionado ahorita, el ciclo de vida al desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Eh, ustedes recuerdan todas las etapas del ciclo del desarrollo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: ¿Cuáles son las etapas del ciclo del desarrollo del survival?
+SERGIO ALEXANDER MORA NOVOA: Didier, recuérdanos,
+DIDIER CHÁVEZ GONZÁLEZ: ¿Me
+SERGIO ALEXANDER MORA NOVOA: se nos olvidó, se nos olvidó.
+SERGIO ALEXANDER MORA NOVOA: Der, tienes el microendido.
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno,
+SARAI JOHANNA GONZALEZ VARGAS: Ok.
+SERGIO ALEXANDER MORA NOVOA: creo que ya.
+DIDIER CHÁVEZ GONZÁLEZ: escuchan?
+DIDIER CHÁVEZ GONZÁLEZ: Perdón.
+SERGIO ALEXANDER MORA NOVOA: Ahora sí, ahora sí.
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos.
+DIDIER CHÁVEZ GONZÁLEZ: Eh eh creo que es el análisis,
+SERGIO ALEXANDER MORA NOVOA: Okay.
+DIDIER CHÁVEZ GONZÁLEZ: planificación, el desarrollo,
+SERGIO ALEXANDER MORA NOVOA: Ajá.
+DIDIER CHÁVEZ GONZÁLEZ: pruebas
+SERGIO ALEXANDER MORA NOVOA: Mm.
+DIDIER CHÁVEZ GONZÁLEZ: y mantenimiento, creo que es.
+JUAN ESTEBAN FEIJOO MORALES: Diseño.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+JUAN ESTEBAN FEIJOO MORALES: Me falto el diseño,
+SERGIO ALEXANDER MORA NOVOA: Dier.
+JUAN ESTEBAN FEIJOO MORALES: el despliegue y el mantenimiento.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Juan Estebán.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: E recordemos por levantar la manito cuando vayamos a participar.
+DIDIER CHÁVEZ GONZÁLEZ: Sí,
+SERGIO ALEXANDER MORA NOVOA: Edgar dice, "Desplegar a toda velocidad sin pasar por eso es lo mejor de
+DIDIER CHÁVEZ GONZÁLEZ: gracias.
+SERGIO ALEXANDER MORA NOVOA: de del ciclo de vida por cierto, Karen, implementación y mantenimiento." Excelente.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces ahí entre Dier y Juan Esteban nos dijeron, "El primero es el análisis de requerimientos o la etapa de planificación, ¿cierto? Determinar qué es lo que vamos a hacer recordando esa pregunta eh que yo les hacía por allá al inicio,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Si nosotros tenemos claros cuáles son los requerimientos funcionales y no funcionales, de ahí para allá vamos a hacer un buen trabajo.
+SERGIO ALEXANDER MORA NOVOA: Si yo no tengo claro ese aspecto, seguramente vamos a fallar en algo.
+SERGIO ALEXANDER MORA NOVOA: Entonces esa primera etapa es fundamental para poder ofrecer un sistema de calidad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Después tenemos la parte del diseño, que también es muy importante y muchas veces no la saltamos.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+00:45:00
+SERGIO ALEXANDER MORA NOVOA: Porque el diseño es esa guía que nosotros vamos a tener y realmente nos facilita un montón el trabajo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en la parte de diseño tenemos toda la parte de diagramación, de modelado, eh, y y bueno, esto nos ayuda sobre todo ya la parte de codificación.
+SERGIO ALEXANDER MORA NOVOA: Eh, y si también nosotros hacemos una buena etapa de diseño, la parte de codificación va a ser muy sencilla.
+SERGIO ALEXANDER MORA NOVOA: Entonces, luego eh el segú la segunda fase sería la etapa de diseño.
+SERGIO ALEXANDER MORA NOVOA: Pasamos a la de desarrollo, sea codificar.
+SERGIO ALEXANDER MORA NOVOA: Teniendo en cuenta todos esos diseños que hicimos en base a los requerimientos que e analizamos inicialmente, pues ya ahí sí pasamos al desarrollo y codificación.
+SERGIO ALEXANDER MORA NOVOA: Una vez terminamos esa codificación, pasamos a una etapa de pruebas.
+SERGIO ALEXANDER MORA NOVOA: que que bueno, esta también es fundamentalísima porque como lo hablaban ustedes hace un momento, si nosotros de pronto nos saltamos algunas etapas de esas pruebas, seguramente nos van a quedar errores o bugs en la en la ejecución del programa o del
+SERGIO ALEXANDER MORA NOVOA: software y bueno, más adelante vamos a tener unos dolores de cabeza horribles.
+SERGIO ALEXANDER MORA NOVOA: Entonces, no saltarnos también esa etapa de pruebas.
+SERGIO ALEXANDER MORA NOVOA: Una vez pasamos a esa etapa de pruebas, vamos a a la implementación, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Ahí ya el software, la idea es que lo pueda utilizar el usuario final y ya comenzar a trabajar con él.
+SERGIO ALEXANDER MORA NOVOA: La idea es que sea sin ningún contratiempo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y finalmente hay otra etapa que normalmente eh y de hecho desde hace hace muchos años no se utilizaba o no se tenía más bien en cuenta que era la etapa de mantenimiento.
+SERGIO ALEXANDER MORA NOVOA: Antes nos decían, "Desarrolle un software, entrégérgalo y desaparézcase." Hoy en día no se puede.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque bueno, son varios factores, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Uno porque eventualmente pueden suceder e dificultades con el software, algún book que aparezca y se deba solucionar o también de pronto la tecnología cómo va evolucionando, hay que ir modificando ciertos elementos,
+SERGIO ALEXANDER MORA NOVOA: de pronto también se hace necesario ir eh haciendo crecer ese ese software.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ahí viene la última etapa que sería la de mantenimiento.
+SERGIO ALEXANDER MORA NOVOA: Entonces, de acuerdo a estos elementos e y a estas a estas fases del ciclo de vida del desarrollo del software es importante y a cada una de las fases nosotros es donde nosotros vamos a asegurar la calidad.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí a eso se refiere esa primera eh frase que tenemos ahí que dice que no es una única fase que solo se desarrolla al final, como que yo al final digo, desarrollé todo, funciona.
+SERGIO ALEXANDER MORA NOVOA: Ah, listo, ya es de calidad.
+SERGIO ALEXANDER MORA NOVOA: No, nosotros debemos asegurar la calidad desde el primer momento, desde el análisis de requerimientos por cada una de las etapas, ir determinando si nuestro software es de calidad o no.
+SERGIO ALEXANDER MORA NOVOA: Luego no es agregar funciones avanzadas que el cliente no solicitó.
+SERGIO ALEXANDER MORA NOVOA: Por supuesto, si lo que veíamos con PC que que pues es una pasarela si se pone a hacer otras cosas que de pronto desea agregar otros elementos al carrito, ir sumándolo, pues se va volviendo mucho más complejo.
+SERGIO ALEXANDER MORA NOVOA: Y tal vez eh no es lo que necesita el usuario, el usuario que necesita cuando pasa por PC, pagar, no necesita nada más.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si nosotros nos ponemos a agregarle más cosas a un programa pensando que eso lo va a hacer de calidad, créanme que no va a ser así y seguramente vamos a tener terminar en en un problema un poco más
+SERGIO ALEXANDER MORA NOVOA: grande.
+SERGIO ALEXANDER MORA NOVOA: Entonces, tampoco es agregar funciones más avanzadas que no se han solicitado.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué sí es la calidad?
+SERGIO ALEXANDER MORA NOVOA: es asegurar desde la definición de requisitos, o sea, lo que yo les decía eh hace un momento, la primera etapa del análisis de requerimientos, determinar bien los eh requerimientos funcionales y los no funcionales y de ahí para abajo todo nos va a ir
+SERGIO ALEXANDER MORA NOVOA: bien.
+SERGIO ALEXANDER MORA NOVOA: Entonces e ahí nosotros podemos asegurar la calidad de ahí en cuanto al diseño, desarrollo y las demás etapas y que también es cumplir y valiar los criterios de aceptación acordados por el usuario, ya que pues si nosotros eh agregamos elementos que de pronto el usuario no solicitó
+SERGIO ALEXANDER MORA NOVOA: o no necesita, pues bueno,
+SARAI JOHANNA GONZALEZ VARGAS: ¿Qué me está?
+SARAI JOHANNA GONZALEZ VARGAS: O sea,
+SERGIO ALEXANDER MORA NOVOA: no estamos cumpliendo realmente con la calidad.
+SARAI JOHANNA GONZALEZ VARGAS: yo en las noches le presto a Dios.
+SERGIO ALEXANDER MORA NOVOA: Saray, disculpa, tienes el micro encendido, te voy a apagar el micrófono.
+SERGIO ALEXANDER MORA NOVOA: Entonces, e hablando de calidad, puntualmente, la calidad nosotros la vamos a construir y la vamos a ir desarrollando desde el inicio de del ciclo de vida del software.
+SERGIO ALEXANDER MORA NOVOA: No es algo que únicamente vamos a ver al final y ahí decimos si es de calidad o no.
+SERGIO ALEXANDER MORA NOVOA: No, durante todo el ciclo de vida nosotros vamos a ir trabajando con la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Bueno, vamos con otro.
+SERGIO ALEXANDER MORA NOVOA: enunciador.
+SERGIO ALEXANDER MORA NOVOA: Un equipo debate en qué momento del proyecto debe comenzar a atenderse la calidad.
+SERGIO ALEXANDER MORA NOVOA: Una postura sostiene que corresponde abordarla al final durante las pruebas.
+00:50:00
+SERGIO ALEXANDER MORA NOVOA: Otra que debe intervenir desde la definición misma de lo que el sistema debe hacer.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es el planteamiento que corresponde a la concepción del ciclo de vida analizado?
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál podría ser esa esa planteamiento que nosotros podamos decir, bueno, es uno u otro?
+SERGIO ALEXANDER MORA NOVOA: Juan Esteban,
+JUAN ESTEBAN FEIJOO MORALES: Profe,
+SERGIO ALEXANDER MORA NOVOA: cuéntanos.
+JUAN ESTEBAN FEIJOO MORALES: yo creo que el planteamiento correcto es el segundo por la que acabamos de hablar.
+JUAN ESTEBAN FEIJOO MORALES: Pues yo enté tarde la clase, pero por lo que acabo de entender y por experiencia, pues la calidad debe garantizarse desde el principio, porque un correcto planteamiento eh evita muchas cosas en el camino y yo creo que hay que atacar los errores y y lo que se presente a medida que se va
+JUAN ESTEBAN FEIJOO MORALES: avanzando porque al final puede ser más difícil, más costoso, más tiempo.
+JUAN ESTEBAN FEIJOO MORALES: Yeah.
+JUAN ESTEBAN FEIJOO MORALES: más traumatismo.
+JUAN ESTEBAN FEIJOO MORALES: Entonces, yo creo que el segundo planteamiento es el correcto.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, Juan Están, muy bien.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias por tu respuesta y argumento.
+SERGIO ALEXANDER MORA NOVOA: No sé si alguien más tiene alguna otra posible respuesta.
+SERGIO ALEXANDER MORA NOVOA: Aer, adelante.
+AIMER JOSE MACIAS CAMPOS: Profe, pues depende también del modelo o metodología que llegue a utilizar una empresa, porque digamos si se manejara una metodología ágil, después del desarrollo irían unas pruebas para una posterior devolución en caso de
+SERGIO ALEXANDER MORA NOVOA: Ok.
+AIMER JOSE MACIAS CAMPOS: errores.
+AIMER JOSE MACIAS CAMPOS: Entonces, ya creo que depende más como de la metodología que se use.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Aimer.
+SERGIO ALEXANDER MORA NOVOA: Bien, bien.
+SERGIO ALEXANDER MORA NOVOA: Muy bien por tu aporte.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Der.
+SERGIO ALEXANDER MORA NOVOA: Cuéntanos.
+DIDIER CHÁVEZ GONZÁLEZ: Eh, okay, profe, según la metodología, sí, porque eh eh según mi experiencia que manejamos Scrom, estamos atacando esto de inmediato.
+DIDIER CHÁVEZ GONZÁLEZ: Eh, cada 8 días estamos haciendo como pruebas unitarias y y haciendo como, perdón, enredé.
+DIDIER CHÁVEZ GONZÁLEZ: Bueno, en fin, según la metodología que nosotros hacemos cada 8 días de las pruebas y y ahí vamos dando lo que es
+SERGIO ALEXANDER MORA NOVOA: Dale, dale.
+DIDIER CHÁVEZ GONZÁLEZ: la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, Dier.
+SERGIO ALEXANDER MORA NOVOA: Bien, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Juan Están, ¿Ibas a dar algún otro porterito monito
+JUAN ESTEBAN FEIJOO MORALES: Profe, sí, es que con lo que acaban de decir los compañeros,
+SERGIO ALEXANDER MORA NOVOA: levantado?
+JUAN ESTEBAN FEIJOO MORALES: pues desde mi experiencia, yo creo que hay un, ¿cómo decirlo?
+JUAN ESTEBAN FEIJOO MORALES: como, no sé, como un enredo con lo que acaban de decir, porque si bien trabajar con Scrom implica analizar eh los scrom que se entregan, ¿cierto?
+JUAN ESTEBAN FEIJOO MORALES: Hacer como esta reunión de de C review Review, eh pues igual está intrínseco en el proceso del desarrollo porque los desarrollos se hacen en varios sprints, entonces no es al final final del desarrollo, sino que es a mediada del ciclo de vida del desarrollo con unos cortes específicos.
+SERGIO ALEXANDER MORA NOVOA: Mhm.
+JUAN ESTEBAN FEIJOO MORALES: Entonces sí puede ser según el el criterio que se esté usando, pero sigue siendo el proceso, o sea, se evalúa al final de una parte o una funcionalidad o según la definición que se haya hecho para para ese scrom,
+JUAN ESTEBAN FEIJOO MORALES: pero sigue siendo como intrínseco en el proceso.
+JUAN ESTEBAN FEIJOO MORALES: No sé si estoy equivocado y si usted de pronto nos puede aclarar ahí.
+JUAN ESTEBAN FEIJOO MORALES: M.
+SERGIO ALEXANDER MORA NOVOA: Okay, Juan Estebán, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: lo que lo que tú dices y yo sí también opino que de pronto hubo una pequeña confusión ahí, eh, cuando dice que se aborda al final es ya el final de todo el desarrollo, entonces yo llegar a evaluar y hacer todas las pruas al final ya cuando tengo todo el código completo y ya
+SERGIO ALEXANDER MORA NOVOA: no voy a hacer nada más, que es a lo que se refiere este planteamiento y no eh lo que ustedes dicen aer Yeah.
+SERGIO ALEXANDER MORA NOVOA: Está bien, pero justamente hace parte más bien de la segunda definición, que todos la calidad inicia desde el análisis de los requerimientos y que paulatinamente nosotros vamos a estar revisando si el software va quedando de calidad o no.
+SERGIO ALEXANDER MORA NOVOA: Como muy bien dio el ejemplo también Der.
+SERGIO ALEXANDER MORA NOVOA: Eh, se hacen los sprints y se evalúa, bueno, esta parte, ah, bueno, mira, acá hay algún tipo de error.
+SERGIO ALEXANDER MORA NOVOA: De una vez lo atacan y lo solucionamos de una vez.
+SERGIO ALEXANDER MORA NOVOA: No esperamos a que ya esté todo el desarrollo completo y al final nos ponemos a ver si sirve o no.
+SERGIO ALEXANDER MORA NOVOA: No. Durante toda el el la etapa del desarrollo, que muy bien ustedes lo dijeron, por una metodología Scrom que es una muy buena y y es de las que más se utilizan en el desarrollo del software, pues nosotros podemos ir eh evaluando justamente esa calidad que va teniendo el software y si
+SERGIO ALEXANDER MORA NOVOA: vemos que hay algo que falla, lo podemos corregir de una vez y no al final.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque e bueno, en ese caso, de esa manera, pues se puede ir e se puede ir qué hm ir impactando el desarrollo de manera eh positiva, ¿cierto?
+00:55:00
+SERGIO ALEXANDER MORA NOVOA: Vemos algo que que no funciona, lo corregimos de una vez y ya, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero también si nosotros no hacemos esas revisiones, pasamos algunos elementos por altos, todo lo contrario, nos va a ir deteriorando el software y un elemento puede llegar a afectar a otro, hay otro y otro, otro y al final llegar a tener eh pues un muchos bugs
+SERGIO ALEXANDER MORA NOVOA: y solucionar eso al final es muy muy complejo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por eso eh vuelvo y reitero, es muy importante e pues brindar y pensar en la calidad del software desde el inicio, desde el análisis de los requerimientos.
+SERGIO ALEXANDER MORA NOVOA: Eh, dice Santiago, "¿Sería un tipo de metodología de cascada o parecida?" Pues eso sí ya depende del tipo de metodología
+SERGIO ALEXANDER MORA NOVOA: que se utilice, Santiago.
+SERGIO ALEXANDER MORA NOVOA: Ahí no en este caso pues no iría tan especificado un tipo de metodología, ya que pues la que se implemente, ya sea Canban, ya sea eh cascada, ya sea Scrom, eh siempre pues la idea que que se tiene es ir brindando un software de calidad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en este caso, no depende el tipo de metodología, sino más eh ser rigurosos en cada eh aspecto, ir evaluándolo y determinar si está funcional o no.
+SERGIO ALEXANDER MORA NOVOA: Pero eh justamente, ¿cómo lo podría decir?
+SERGIO ALEXANDER MORA NOVOA: Digamos que tenemos el software por módulo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, determinar cada módulo que funciona correctamente antes de integrarlo completo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh va más a esa parte, Santiago.
+SERGIO ALEXANDER MORA NOVOA: Pero perfecto, muchas gracias por su participación.
+SERGIO ALEXANDER MORA NOVOA: Y continuamos con otro contexto.
+SERGIO ALEXANDER MORA NOVOA: Durante la fase de diseño de un sistema hospitalario, el arquitecto debe garantizar que la estructura propuesta permita alcanzar los atributos de calidad comprometida.
+SERGIO ALEXANDER MORA NOVOA: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Y durante la implementación, el equipo debe seguir estándares y buenas prácticas de programación.
+SERGIO ALEXANDER MORA NOVOA: Listo, ahí todo bien.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué relación entre fases y calidad describe correctamente esta situación?
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿cuáles son esos elementos y esa relación entre eh las fases y la calidad?
+SERGIO ALEXANDER MORA NOVOA: que en este caso pues nos estaría escribiendo la situación que está ocurriendo.
+SERGIO ALEXANDER MORA NOVOA: Juan está tienes el micro
+JUAN ESTEBAN FEIJOO MORALES: Pita
+SERGIO ALEXANDER MORA NOVOA: encendido.
+SERGIO ALEXANDER MORA NOVOA: Adelante, Juan Esteban.
+JUAN ESTEBAN FEIJOO MORALES: profe, sión entendí.
+JUAN ESTEBAN FEIJOO MORALES: Estamos hablando sobre las etapas del ciclo de del software, ¿cierto?
+JUAN ESTEBAN FEIJOO MORALES: Entonces,
+SERGIO ALEXANDER MORA NOVOA: Sí,
+JUAN ESTEBAN FEIJOO MORALES: yo diría que las primeras cuatro de planificación hasta desarrollo,
+SERGIO ALEXANDER MORA NOVOA: señor.
+JUAN ESTEBAN FEIJOO MORALES: según lo que dice el
+SERGIO ALEXANDER MORA NOVOA: Okay,
+JUAN ESTEBAN FEIJOO MORALES: enunciado.
+SERGIO ALEXANDER MORA NOVOA: muy bien.
+SERGIO ALEXANDER MORA NOVOA: Sí, claramente están e especificadas todas las fases de del ciclo y del software.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+JUAN ESTEBAN FEIJOO MORALES: ¿Será que la cambio ya?
+JUAN ESTEBAN FEIJOO MORALES: Yeah.
+SERGIO ALEXANDER MORA NOVOA: ¿Algún otro aporte?
+SERGIO ALEXANDER MORA NOVOA: ¿Nadie
+SERGIO ALEXANDER MORA NOVOA: más tiene algún otro porte?
+SERGIO ALEXANDER MORA NOVOA: pensando, pensando.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, bueno, eh, así como lo comentó el compañero Juan Esteban, efectivamente, pues lo venimos diciendo desde hace un momento, pues acá van e van o se tienen en cuenta más bien cada una de las fases del ciclo dial,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y de esa manera, pues para cada fase se debe tener algún tipo de actividades específicas para pues finalmente eh poder evaluarlas y determinar si es de calidad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, el análisis de requerimientos, que es la primera fase, se debe hacer eh pues de la manera correcta con los estándares que se proponen, teniendo en cuenta requerimientos funcionales y no funcionales, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Una vez nosotros los tenemos, ya viene en este caso el arquitecto que e en este caso es el que debe garantizar que esa estructura que va a proponer pues permita alcanzar esos atributos de calidad que se están determinando desde ese análisis de requerimientos.
+01:00:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, en este caso, él se va a enfocar un poco más hacia la parte de los requerimientos no funcionales como rendimiento, seguridad y mantenibilidad.
+SERGIO ALEXANDER MORA NOVOA: Ahora, teniendo en cuenta esto que lo define el arquitecto, viene eh el equipo del desarrollo, que ya pasa la parte de implementación, que es la otra parte que se eh que vemos en el enunciado.
+SERGIO ALEXANDER MORA NOVOA: Y en este caso, el equipo va a aplicar todos los estándares que se conocen e y las buenas prácticas de desarrollo para poder asegurar que ese código sobre todo sea confiable, eh sea legible y sobre todo pues eh fácil de mantener,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y de esa manera pues eh cuando nosotros tenemos esos dos elementos, lo que hace el arquitecto y el equipo de desarrollo, ya va a ser mucho más sencillo pasar a la a la parte de pruebas, ya que allí es donde nosotros vamos a a validar que esos requerimientos que se analizaron al
+SERGIO ALEXANDER MORA NOVOA: inicio, que se obtuvieron tanto los funcionales y no funcionales, pues e podamos determinar si realmente el producto está eh cumpliendo con lo esperado, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y ya por último, pues en la última fase, que es el de mantenimiento, pues e la calidad nos va a determinar, bueno, si no hay muchas modificaciones y si no hay nuevos fallos, es porque el software realmente sí estaba cumpliendo con lo que esperábamos.
+SERGIO ALEXANDER MORA NOVOA: Si de pronto empiezan a aparecer algunos errores y no, bueno, hay ya algún temita de calidad que que llegó a fallar.
+SERGIO ALEXANDER MORA NOVOA: De esa manera, pues esa es la relación entre las fases y la calidad, que de acuerdo a cada fase, pues nosotros tenemos unos elementos de calidad que también eh debemos tener en cuenta para evaluarlos.
+SERGIO ALEXANDER MORA NOVOA: Bien, muchas gracias por la participación.
+SERGIO ALEXANDER MORA NOVOA: Continuamos.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces hace un momento hablábamos acerca de dos elementos de la calidad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: que son la calidad del proceso y la calidad del producto o QA y QC.
+SERGIO ALEXANDER MORA NOVOA: De esa manera, el KA habla eh acerca de la calidad del proceso.
+SERGIO ALEXANDER MORA NOVOA: En este caso, pues se enfoca en sobre todo en la prevención de errores durante el desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Entonces aquí es donde nosotros vamos a definir los diferentes procesos del desarrollo, las revisiones que se van a ir realizando periódicamente y las buenas prácticas de programación.
+SERGIO ALEXANDER MORA NOVOA: De esa manera, pues la idea es que se pueda evitar que esos errores o book lleguen finalmente al producto.
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces en este caso, pues eh tenemos un ejemplo, que nadie suba el código sin revisión de un compañero o de otro desarrollador.
+SERGIO ALEXANDER MORA NOVOA: Esa podría ser una calidad del proceso.
+SERGIO ALEXANDER MORA NOVOA: De esa manera, pues bueno, yo codifiqué, si mi compañero revisa, ah, bueno, mira, tal vez esto no iba así o lo podemos optimizar, bueno, algún elemento, pues estamos optimizando el proceso y Estamos también e brindando un software de
+SERGIO ALEXANDER MORA NOVOA: calidad.
+SERGIO ALEXANDER MORA NOVOA: A eso se refiere la calidad del proceso que hablábamos hace unos momentos.
+SERGIO ALEXANDER MORA NOVOA: Y luego tenemos la calidad del producto.
+SERGIO ALEXANDER MORA NOVOA: En este caso, este se enfoca en encontrar ya puntualmente los errores dentro del software construido.
+SERGIO ALEXANDER MORA NOVOA: De esa manera aquí se realizan pruebas, se realizan mediciones y se trata de identificar o buscar eh fallos que hayan dentro del desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Acá tenemos un ejemplo, pruebas de de estrés con 50,000 usuarios de manera simultánea.
+SERGIO ALEXANDER MORA NOVOA: si lo soporta, entonces vamos bien.
+SERGIO ALEXANDER MORA NOVOA: Si no, bueno, hay algo que de pronto no se tuvo en cuenta dentro del desarrollo y ya hay que llegar a ajustarlo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ahí es donde les comentaba que la calidad del proceso y calidad del producto van muy de la mano, no son dos elementos aislados y siempre se deben tener en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Y acá tenemos e algunos elementos que nos ayudan a determinar lo que tiene que ver con la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Entonces tenemos lo que es e los estándares que nos dictan el la ISO 29110 y el CMMI que me disculpan en este momento se me olvidan esas siglas, pero bueno,
+SERGIO ALEXANDER MORA NOVOA: son estándares que nos ayudan a determinar e cuando un software es de calidad.
+SERGIO ALEXANDER MORA NOVOA: Cuando hablamos de estándares, no estamos hablando algo de obligatorio cumplimiento, hay que tenerlo en cuenta.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Son e como pautas a tener en cuenta para poder decir que si es de de calidad de un software.
+SERGIO ALEXANDER MORA NOVOA: Der,
+DIDIER CHÁVEZ GONZÁLEZ: No, profe,
+SERGIO ALEXANDER MORA NOVOA: cuéntanos.
+01:05:00
+DIDIER CHÁVEZ GONZÁLEZ: solo eran las son capability, maturity, model integration.
+SERGIO ALEXANDER MORA NOVOA: Ah, okay, Dier, perfecto, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Se me estaban escapando esas siglas.
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces eh recordando, recapitulando, más bien, cuando hablamos de estándares, estamos hablando de algo que h una guía, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Cuando nos dan una guía es cómo deberíamos hacer algo, si nosotros la seguimos o no, pues ya va en cada uno, pero pues es de acuerdo a esa guía, pues nos pueden decir si si vamos bien o no,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh como les digo, no son de obligatorio cumplimiento, pero por ejemplo conocemos muy bien las certificaciones de ISO, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Si hay algún tipo de empresa que cuente con un estándar, con una normativa, con una certificación ISO, por ejemplo, IS29110, significa que en cuanto a calidad las cosas se están haciendo bien porque se están teniendo en cuenta esos
+SERGIO ALEXANDER MORA NOVOA: estándares.
+SERGIO ALEXANDER MORA NOVOA: De esa manera eh son esas guías que nos van a ayudar a realizar un buen proceso.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos nuevamente diciendo proceso Qway, que es el que nos ayuda a prevenir errores durante la etapa del desarrollo.
+SERGIO ALEXANDER MORA NOVOA: También otro elemento dentro de dentro de la construcción del software, que es el que nos ayuda a comprender cada una de las etapas y de esa manera, teniendo en cuenta cada proceso que se va a realizar en cada una de las etapas,
+SERGIO ALEXANDER MORA NOVOA: nosotros podemos e crear un software de calidad y finalmente poderlo mantener.
+SERGIO ALEXANDER MORA NOVOA: E también contamos con la calidad del producto QC, que acá se aplica la normativa ISO 25,000.
+SERGIO ALEXANDER MORA NOVOA: 10, que es el que pues nos ayuda a evaluar finalmente si el software cumple con lo que debe debe realizar y pues detectar si de pronto algo no funcionó de manera correcta, sobre todo, sí, books o errores.
+SERGIO ALEXANDER MORA NOVOA: Y finalmente pues está la parte de satisfacción y sostenibilidad.
+SERGIO ALEXANDER MORA NOVOA: En este caso, pues la satisfacción es que el programa haga lo que tiene que hacer y y que el usuario finalmente quede satisfecho con el desarrollo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y la sostenibilidad que tengamos tengamos la posibilidad de mantener ese software y que con el tiempo se pueda ir evolucionando.
+SERGIO ALEXANDER MORA NOVOA: Entonces, estos son elementos que se deben tener en cuenta siempre en la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Bueno, vamos con otro.
+SERGIO ALEXANDER MORA NOVOA: e enunciado.
+SERGIO ALEXANDER MORA NOVOA: Un equipo audita un sistema de gestión académico y evalúa, entre otros aspectos, la capacidad del software para proporcionar funciones que satisfagan las necesidades declaradas e implícitas de sus usuarios.
+SERGIO ALEXANDER MORA NOVOA: La pregunta puntual es, ¿qué característica del modelo de calidad de producto se estaría evaluando en este contexto?
+SERGIO ALEXANDER MORA NOVOA: Que lo estábamos hablando hace un momentico por ahí.
+SERGIO ALEXANDER MORA NOVOA: Historias de usuario dice John.
+SERGIO ALEXANDER MORA NOVOA: Bueno, sí, sí tiene que ver con las historias de usuario.
+SERGIO ALEXANDER MORA NOVOA: Adecuación funcional también.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Kevin.
+SERGIO ALEXANDER MORA NOVOA: También aplica ahí la la adecuación.
+SERGIO ALEXANDER MORA NOVOA: De hecho, va un poquito más arriado la Ah, se me trabó la lengua.
+SERGIO ALEXANDER MORA NOVOA: Es como tr lenguas.
+SERGIO ALEXANDER MORA NOVOA: Adecuación funcional.
+SERGIO ALEXANDER MORA NOVOA: ¿Alguien más tiene alguna otra posible respuesta?
+SERGIO ALEXANDER MORA NOVOA: Dice Andrés, la funcionalidad, que el software cumpla con todas las funciones que se plantearon.
+SERGIO ALEXANDER MORA NOVOA: Excelente también, Andrés.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Entonces, efectivamente, como acaban de comentar los compañeros, en este caso e la idea eh puntual es las funcionalidades, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Porque pues acá mismo nos indican, pues la idea es que se pueda proponer las funciones que satisfagan las necesidades de los usuarios.
+SERGIO ALEXANDER MORA NOVOA: Entonces, cuando nosotros hablamos de funcionalidad, hacemos referencia a esa capacidad que debe tener el software justamente para proporcionar esas funciones que satisfagan las necesidades eh de los usuarios, ya sean eh requerimientos explícitos, que el usuario diga,
+SERGIO ALEXANDER MORA NOVOA: "Necesito esto." O que de pronto eh estén declaradas de manera implícita.
+SERGIO ALEXANDER MORA NOVOA: tal vez una expectativa de uso que pueda llegar a tener el usuario.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá pues hay diferentes elementos que se tienen en cuenta como la seguridad eh como lo dijo por ahí, ¿quién fue?
+01:10:00
+SERGIO ALEXANDER MORA NOVOA: Kevin, la adecuación que que esas funciones respondan realmente a lo que el usuario necesita, que los resultados que genere sean correctos y confiables.
+SERGIO ALEXANDER MORA NOVOA: De esa manera, pues e la idea es tener en cuenta todas las funcionalidades y que se cumplan de acuerdo a lo que necesita el usuario.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Vamos con otra otro enunciado problema.
+SERGIO ALEXANDER MORA NOVOA: Una plataforma de comercio electrónico opera correctamente durante las jornadas de tráfico habitual, pero presente interrupciones cuando debe sostener la operación de forma continua durante los periodos promocionales.
+SERGIO ALEXANDER MORA NOVOA: Esto pasó mucho hace unos años, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Bajo las condiciones y el lapso previstos en su especificación, ¿qué característica de calidad se vería comprometida bajo este contexto?
+SERGIO ALEXANDER MORA NOVOA: Juan Esteban,
+JUAN ESTEBAN FEIJOO MORALES: la eficiencia y el desempeño.
+SERGIO ALEXANDER MORA NOVOA: tienes el Okay,
+JUAN ESTEBAN FEIJOO MORALES: No,
+SERGIO ALEXANDER MORA NOVOA: bien.
+SERGIO ALEXANDER MORA NOVOA: Eficiencia y desempeño.
+SERGIO ALEXANDER MORA NOVOA: M, bueno, eficiencia, no lo sé.
+SERGIO ALEXANDER MORA NOVOA: De pronto sí desempeño, Juan Esteban, pero perfecto, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Gracias, Juan Esteban.
+SERGIO ALEXANDER MORA NOVOA: Santiago dice la fiabilidad.
+SERGIO ALEXANDER MORA NOVOA: Okay, Brainer.
+SERGIO ALEXANDER MORA NOVOA: que sea fiable.
+SERGIO ALEXANDER MORA NOVOA: Okay, ya tenemos dos fiables.
+SERGIO ALEXANDER MORA NOVOA: Okay, ¿alguien tiene alguna otra posible respuesta?
+SERGIO ALEXANDER MORA NOVOA: Dice, "La sostenibilidad. Sin sostenibilidad no hay satisfacción.
+SERGIO ALEXANDER MORA NOVOA: Amplíame un poco el concepto de sostenibilidad, no sé si de pronto tenemos el mismo concepto.
+JUAN ESTEBAN FEIJOO MORALES: cosas.
+SERGIO ALEXANDER MORA NOVOA: Keiner tiene la manita
+JUAN ESTEBAN FEIJOO MORALES: M.
+SERGIO ALEXANDER MORA NOVOA: levantada.
+KEINER HUGO BERTEL SANJUAN: Buenas noches.
+KEINER HUGO BERTEL SANJUAN: Yo diría más que la continuidad, continuinidad, perdón, la palabra operativa,
+SERGIO ALEXANDER MORA NOVOA: Continuidad.
+KEINER HUGO BERTEL SANJUAN: exactamente más que todo porque digamos cuando en estos casos previstos,
+SERGIO ALEXANDER MORA NOVOA: Ok.
+KEINER HUGO BERTEL SANJUAN: cuando un software vemos y se vemos que se va a tratar para una empresa grande y va a tener muchos consumos que podría bien llevarse muchos recursos de una máquina y demás, siempre se debe tener como puede decir un plan B,
+KEINER HUGO BERTEL SANJUAN: ya sea un respaldo, un backup y demás que nos pueda cubrir esas necesidades cuando llega a ocurrir eso para pues hacer eh que la operación y demás eh continúe elaborando sin ningún problema.
+KEINER HUGO BERTEL SANJUAN: No, es que to paraelo.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, Keiner.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias, Omar.
+OMAR DAVID CUELLO CASTRO: Profe, yo diría que puede ser mantenibilidad, ¿no?
+OMAR DAVID CUELLO CASTRO: En dado caso, si si en este caso que eh hubo hubo un colapso pues pueda de que haya la facilidad de eh de de corregir de corregir de manera de manera inmediata.
+OMAR DAVID CUELLO CASTRO: M.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, Omar, muy bien también, gracias por tu participación.
+SERGIO ALEXANDER MORA NOVOA: Vamos al chat.
+SERGIO ALEXANDER MORA NOVOA: E disponibilidad dice Elian Juan dice la disponibilidad Santiago.
+SERGIO ALEXANDER MORA NOVOA: Otra también puede ser la disponibilidad ya que no es fiable en mantenerse estable para el usuario.
+SERGIO ALEXANDER MORA NOVOA: Eer dice la sosten porque errores así presentes pueden empezar a hacerse más recurrentes en cualquier periodo, perdiendo la satisfacción del cliente.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: O sea, como sostener el servicio 247, por ejemplo.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: No, muy bien, muchas gracias por los aportes.
+SERGIO ALEXANDER MORA NOVOA: Bueno, hay diferentes elementos y contextos dentro de los cuales esos términos que ustedes acaban de de mencionar pues aplicarían para lo que nos están planteando acá en el enunciado.
+SERGIO ALEXANDER MORA NOVOA: Sin embargo, puntualmente eh yo considero que hace más eh parte de la fiabilidad.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué es la fiabilidad?
+SERGIO ALEXANDER MORA NOVOA: Porque eh la fiabilidad hace referencia a que un software tenga la capacidad de poder desempeñar e las funciones específicas bajo un algunas condiciones en un tiempo determinado, que es justamente lo que se está planteando acá, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y que si yo lo dije ahorita, eh se vivió hace algún tiempo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: cuando hace algunos años, cuando pasó lo de cómo era el día sin que todas estas eh plataformas de ventas online se se cayeron porque no se tenía en cuenta de pronto eh la cantidad de usuarios que iban a a a ingresar,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí el software en ese momento no fue fiable.
+01:15:00
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: porque pues no estaba cumpliendo las diferentes funciones bajo esa condición que se estaba presentando en el momento.
+SERGIO ALEXANDER MORA NOVOA: Hay promociones, entonces todo el mundo llegó a entrar a la plataforma y en un momento pues eh se cayó el servicio.
+SERGIO ALEXANDER MORA NOVOA: Y dentro de esta fiabilidad pues tenemos otros elementos que justamente ustedes eh mencionaban hace un momento, pues si un software es fiable es porque está disponible todo el tiempo.
+SERGIO ALEXANDER MORA NOVOA: Si un software es fiable, significa que pues que tiene algún tipo de tolerancia a fallos, que también lo mencionaron ustedes por ahí, si un software es fiable, pues tiene la capacidad de recuperarse de acuerdo a alguna algún tipo de de interrupción.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todos estos elementos también que ustedes comentaron están dentro de ese pequeño término que es fiabilidad.
+SERGIO ALEXANDER MORA NOVOA: Si ese software es fiable es porque cumple con las diferentes características.
+SERGIO ALEXANDER MORA NOVOA: y hace lo que debe hacer dependiendo también o más bien independientemente de las condiciones si llegan a cambiar.
+SERGIO ALEXANDER MORA NOVOA: Entonces acá esa característica es la fiabilidad.
+SERGIO ALEXANDER MORA NOVOA: Bueno, continuando vamos a ver eh unos atributos eh o lo que son los atributos de calidad, teniendo en cuenta eh la normativa ISO IS 25,010.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá eh uno de los términos que mencionaba eh alguno de los compañeros ahorita pues la adecuación funcional.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es la adecuación funcional?
+SERGIO ALEXANDER MORA NOVOA: Pues que el software hace lo que debe hacer.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, si debe calcular el IVA, pues que calcule efectivamente el 19% del IVA y que sea correcto.
+SERGIO ALEXANDER MORA NOVOA: E también debe contar con una eficiencia de desempeño.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿qué quiere decir eso?
+SERGIO ALEXANDER MORA NOVOA: que responda rápido, por ejemplo, que se realicen o se puedan realizar por lo menos 500 compras por minuto y responda ante esa cantidad de solicitudes.
+SERGIO ALEXANDER MORA NOVOA: Otra otro tributo, usabilidad, que sea fácil de entender, fácil de aprender y fácil de usar.
+SERGIO ALEXANDER MORA NOVOA: Uy, esta esta de la usabilidad también es bastante interesante y siempre pasa, no sé por qué, en el ámbito de la programación, pero yo creo que a todos nos ha pasado que nosotros programamos para nosotros, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Estoy equivocado, nos ha pasado.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh yo que sé, eh estamos programando lo más básico, una calculadora básica.
+SERGIO ALEXANDER MORA NOVOA: Entonces, creamos nuestra calculadora y le decimos a otra persona que la use y la persona super perdida.
+SERGIO ALEXANDER MORA NOVOA: No, no sé cómo hacer una suma y uno, pero si es tan obvio, es tan fácil, porque nosotros nos acostumbramos a programar para nosotros mismos, pero se nos olvida que ese software no es para que nosotros lo usemos,
+SERGIO ALEXANDER MORA NOVOA: es para que lo use un tercero.
+SERGIO ALEXANDER MORA NOVOA: Entonces, yo siempre en las clases de programación les digo a mis estudiantes, pienses que piensen que están programando o para un un bebé o están programando para un una persona muy muy anciana y que los dos lo puedan usar.
+SERGIO ALEXANDER MORA NOVOA: sin ningún tipo de problema.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí es donde entra ese tema de la usabilidad, que sea fácil de entender, fácil de aprender y fácil de usar, que realmente si nos ponemos a pensar ese aspecto no es tan sencillo.
+SERGIO ALEXANDER MORA NOVOA: Por lo que les digo, nosotros estamos muy enfocados en nosotros y yo digo, si yo lo entiendo, todo el mundo lo entiende.
+SERGIO ALEXANDER MORA NOVOA: Y normalmente no suele ser así.
+SERGIO ALEXANDER MORA NOVOA: Y ahí también es ese tema de laabilidad, yo creo que nosotros como ingenieros tenemos también como esa parte de que pensamos solo en nosotros.
+SERGIO ALEXANDER MORA NOVOA: también está la capacidad de de hacer que casi que cualquier persona lo pueda utilizar, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: casi casi no, literalmente cualquier persona lo pueda utilizar, porque yo también pongo normalmente un ejemplo y es que hoy en día nosotros vemos que qué pasa cuando le dan un un celular, un smartphone a un niño pequeño de un año o menos y el niño es capaz de utilizar
+SERGIO ALEXANDER MORA NOVOA: el celular a la perfección, pone videos de YouTube y los pasa y y demás y interactúa con él super bien.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es lo primero que dicen las personas?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es lo que hacen normalmente?
+LAURA SOFIA GASCA TORRES: Qué niño pa inteligente.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Laura, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Qué niño tan inteligente, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: La otra que dice Kevin que ya nacieron con el chip de la tecnología.
+SERGIO ALEXANDER MORA NOVOA: Pero yo sí me cuestiono, yo digo, realmente es que esos niños son tan inteligentes o realmente la inteligencia es de los ingenieros que tuvieron la capacidad de que un software lo pueda manejar un niño de un año menos.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí es donde entra ese tema de la usabilidad, que yo sé que es un tema muy complejo, porque de hecho a mí también se me se me vuelve un poco complejo porque nosotros siempre pensamos, si yo puedo,
+01:20:00
+SERGIO ALEXANDER MORA NOVOA: los demás lo hacen y normalmente no es así.
+SERGIO ALEXANDER MORA NOVOA: Entonces, el tema de los habilidad también es importantísimo.
+SERGIO ALEXANDER MORA NOVOA: La fiabilidad del que estamos hablando hace un momento, se que se mantenga operativo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por ejemplo, eh que el software esté el 99.99% 99% del año funcionando.
+SERGIO ALEXANDER MORA NOVOA: Eso es un software, mejor dicho, la maravilla.
+SERGIO ALEXANDER MORA NOVOA: Seguridad, que se protejan los datos e que aquí pues por ejemplo se tengan cifrados y doble factor.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos la parte de la mantenibilidad, importantísimo también que lo hemos hablado también casi que todo el tiempo, la facilidad de modificar y actualizar esa ese software, la portabilidad que pueda funcionar igual en cualquier tipo de entorno, ¿no?
+SERGIO ALEXANDER MORA NOVOA: que solo se ejecuta en sistemas operativos X o Y, los demás no funciona, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Que también sea portable.
+SERGIO ALEXANDER MORA NOVOA: Y por último, la compatibilidad, coexistencia o que puede intercambiar información con otros sistemas, que también hoy en día es importantísimo que tengamos la posibilidad de integrar, por ejemplo, una plataforma, yo que sé, de red de perdón, de transporte porte con Google Maps,
+SERGIO ALEXANDER MORA NOVOA: algo así que que puedan estar intercambiando con diferentes tipos de de sistemas información.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá es donde entra todos estos atributos de calidad y es importante tenerlas en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Bueno, acá ahora a continuación les voy a presentar un pequeño videíto, pero denme un segundo que debo habilitar el sonido que se me olvidó.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: El siguiente video que vamos a ver a continuación habla acerca un poco de cómo eh interactúa la arquitectura del software con la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que pues le podamos prestar eh atención.
+SERGIO ALEXANDER MORA NOVOA: Me indican porfa, si pueden escuchar.
+SERGIO ALEXANDER MORA NOVOA: Hola, empecemos a desmontar un mito.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí se escucha.
+SERGIO ALEXANDER MORA NOVOA: Ah, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces escuchamos el videito.
+SERGIO ALEXANDER MORA NOVOA: Hola.
+SERGIO ALEXANDER MORA NOVOA: Empecemos a desmontar un mito gigante hoy mismo en este análisis sobre arquitectura de software.
+SERGIO ALEXANDER MORA NOVOA: Es supercomún creer que la creación de un sistema empieza cuando alguien dice, "Ey, usemos esta base de datos o vamos a programar en este lenguaje de moda." Pero la verdad es que eso está totalmente al
+SERGIO ALEXANDER MORA NOVOA: revés, literalmente al revés.
+SERGIO ALEXANDER MORA NOVOA: Fíjense en este mapa completo.
+SERGIO ALEXANDER MORA NOVOA: Es básicamente la hoja de ruta definitiva que nos muestra el flujo real de dónde salen las decisiones técnicas.
+SERGIO ALEXANDER MORA NOVOA: Va de izquierda a derecha.
+SERGIO ALEXANDER MORA NOVOA: Tenemos tres grandes bloques de color: azul, rosa y verde.
+SERGIO ALEXANDER MORA NOVOA: Y créanme, su orden no es casualidad en absoluto.
+SERGIO ALEXANDER MORA NOVOA: Esta es la guía maestra de cualquier sistema en el mundo real.
+SERGIO ALEXANDER MORA NOVOA: Y aquí está la clave de todo el asunto.
+SERGIO ALEXANDER MORA NOVOA: Las decisiones técnicas no nacen de una idea técnica.
+SERGIO ALEXANDER MORA NOVOA: He.
+SERGIO ALEXANDER MORA NOVOA: Suena un poco loco al principio, ¿verdad?
+SERGIO ALEXANDER MORA NOVOA: Porque claro, cuando nos sentamos frente al ordenador pensamos que el código es el origen de todo.
+SERGIO ALEXANDER MORA NOVOA: Pues no.
+SERGIO ALEXANDER MORA NOVOA: Buscar el porqué de la estructura de un sistema mirando solo el código es como buscar las llaves donde hay luz en lugar de donde realmente se cayeron.
+SERGIO ALEXANDER MORA NOVOA: Así que vamos a la primera parte.
+SERGIO ALEXANDER MORA NOVOA: El entorno del negocio, el verdadero kilómetro cer.
+SERGIO ALEXANDER MORA NOVOA: Si miramos este bloque azul, lo más increíble es que no hay absolutamente nada técnico aquí.
+SERGIO ALEXANDER MORA NOVOA: Nada.
+SERGIO ALEXANDER MORA NOVOA: H
+SERGIO ALEXANDER MORA NOVOA: Tenemos metas estratégicas como reducir costes, abrir un mercado o conseguir el doble de clientes.
+SERGIO ALEXANDER MORA NOVOA: Tenemos las famosas restricciones, un presupuesto super cerrado y una fecha límite inamovible.
+SERGIO ALEXANDER MORA NOVOA: Y claro, están los stakeholders, quienes pagan el equipo legal, el soporte.
+SERGIO ALEXANDER MORA NOVOA: Básicamente estas son las reglas del juego, las condiciones estrictas del problema.
+SERGIO ALEXANDER MORA NOVOA: Y presten mucha atención a esto.
+SERGIO ALEXANDER MORA NOVOA: Ninguna flecha entra en este bloque azul, cero.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué significa esto?
+SERGIO ALEXANDER MORA NOVOA: pues que el equipo técnico no decide estas condiciones, vienen dadas desde arriba.
+SERGIO ALEXANDER MORA NOVOA: Es el terreno exacto sobre el que hay que construir.
+SERGIO ALEXANDER MORA NOVOA: Y seamos sinceros, no se puede cambiar el presupuesto de la empresa simplemente modificando unas líneas de código.
+SERGIO ALEXANDER MORA NOVOA: Tasamos a la siguiente sección.
+SERGIO ALEXANDER MORA NOVOA: Arquitectura, el enlace traductor.
+SERGIO ALEXANDER MORA NOVOA: Ahora nos movemos hacia el centro, al bloque rosado.
+SERGIO ALEXANDER MORA NOVOA: Este es el corazón absoluto del asunto.
+SERGIO ALEXANDER MORA NOVOA: La arquitectura no es solo programación más avanzada, no es un puente.
+SERGIO ALEXANDER MORA NOVOA: Es la traducción necesaria entre lo que el negocio exige y la tecnología que vamos a usar.
+SERGIO ALEXANDER MORA NOVOA: Ok.
+SERGIO ALEXANDER MORA NOVOA: Todas esas exigencias del bloque azul convergen justo aquí, en este gran rombo central.
+SERGIO ALEXANDER MORA NOVOA: Y bueno, en los diagramas de flujo un rombo significa siempre una sola cosa, decisión.
+SERGIO ALEXANDER MORA NOVOA: Aquí todavía no se teclea ni un solo carácter.
+SERGIO ALEXANDER MORA NOVOA: Aquí se piensa y se decide.
+SERGIO ALEXANDER MORA NOVOA: Y aquí es donde entra la magia de la calidad del software.
+SERGIO ALEXANDER MORA NOVOA: Fíjense en estos atributos de la norma ISO 2510. Seguridad, rendimiento, fiabilidad, mantenibilidad.
+SERGIO ALEXANDER MORA NOVOA: No son simples palabras de moda, son el verdadero motor de traducción.
+SERGIO ALEXANDER MORA NOVOA: La seguridad protege los datos según lo exija el negocio.
+SERGIO ALEXANDER MORA NOVOA: El rendimiento asegura que el sistema vaya lo suficientemente rápido para cumplir las metas corporativas.
+01:25:00
+SERGIO ALEXANDER MORA NOVOA: son literalmente la herramienta que convierte una exigencia abstracta del negocio en un diseño técnico totalmente real y ejecutable.
+SERGIO ALEXANDER MORA NOVOA: Esto nos lleva a una conclusión clarísima.
+SERGIO ALEXANDER MORA NOVOA: La calidad se diseña deliberadamente aquí en el centro.
+SERGIO ALEXANDER MORA NOVOA: No aparece por arte de magia en la fase de pruebas.
+SERGIO ALEXANDER MORA NOVOA: Si no inyectamos atributos como el rendimiento o la fiabilidad en ese rombo de toma de decisiones, olvídense, no van a aparecer solos mágicamente al final del proyecto.
+SERGIO ALEXANDER MORA NOVOA: Un sistema no se vuelve seguro de repente el día antes del lanzamiento.
+SERGIO ALEXANDER MORA NOVOA: Se vuelve seguro porque alguien lo diseñó así desde el minuto uno como una condición innegociable.
+SERGIO ALEXANDER MORA NOVOA: Veamos esto en la práctica.
+SERGIO ALEXANDER MORA NOVOA: Atributos de calidad en acción a través de un ejemplo.
+SERGIO ALEXANDER MORA NOVOA: Imaginemos un escenario supercún.
+SERGIO ALEXANDER MORA NOVOA: Paso uno.
+SERGIO ALEXANDER MORA NOVOA: El negocio dicta una meta estratégica.
+SERGIO ALEXANDER MORA NOVOA: Queremos atender al doble de clientes durante los días de promoción.
+SERGIO ALEXANDER MORA NOVOA: Quien diseña arquitectura escucha esto y en el paso dos exige un atributo de calidad indispensable, alto rendimiento y escalabilidad.
+SERGIO ALEXANDER MORA NOVOA: Esto fuerza en el paso tres una decisión concreta, utilizar un diseño que permita separar los módulos de código para que escalen de forma independiente.
+SERGIO ALEXANDER MORA NOVOA: Así, boom, la necesidad corporativa se acaba de transformar en un patrón de código y llegamos al último bloque, el entorno de la solución, lo que realmente se construye.
+SERGIO ALEXANDER MORA NOVOA: Ahora sí, aquí están los elementos tangibles, el bloque verde, tenemos la infraestructura como la nube, servidores y redes, tenemos el código, los módulos y por supuesto las bases de datos.
+SERGIO ALEXANDER MORA NOVOA: Esto es lo que típicamente llamamos el sistema, lo que se despliega en producción.
+SERGIO ALEXANDER MORA NOVOA: Pero a ver, hay un detalle visual inmenso en cómo se conecta todo a esta sección.
+SERGIO ALEXANDER MORA NOVOA: Si se fijan bien, todas las flechas entran en este bloque verde.
+SERGIO ALEXANDER MORA NOVOA: Ninguna sale de regreso hacia la izquierda.
+SERGIO ALEXANDER MORA NOVOA: es una calle de un solo sentido.
+SERGIO ALEXANDER MORA NOVOA: Esto rompe con muchos esquemas mentales porque demuestra audazmente que el código no decide, el código ejecuta.
+SERGIO ALEXANDER MORA NOVOA: Cuando la gente de desarrollo está ahí programando sus funciones, lo hacen operando dentro de unas fronteras muy estrictas que la arquitectura ya ha decidido por ellos previamente.
+SERGIO ALEXANDER MORA NOVOA: Y esto nos lleva a la sección final, la visión del ingeniero.
+SERGIO ALEXANDER MORA NOVOA: Entender este flujo en una sola dirección cambia totalmente cómo vemos los riesgos en el desarrollo profesional.
+SERGIO ALEXANDER MORA NOVOA: piénsenlo bien.
+SERGIO ALEXANDER MORA NOVOA: Cambiar el color de un botón o un texto superficial en el código es algo que toma apenas unos minutos, pero revertir una decisión del rombo central arquitectónico, eso es increíblemente caro y te cuesta meses de trabajo.
+SERGIO ALEXANDER MORA NOVOA: Son decisiones muy pesadas y difíciles de deshacer una vez que la ejecución ya ha empezado.
+SERGIO ALEXANDER MORA NOVOA: Esta es exactamente la gran línea que separa a dos perfiles dentro de nuestra industria.
+SERGIO ALEXANDER MORA NOVOA: Por un lado está la figura técnica que se queda aislada exclusivamente en el bloque verde.
+SERGIO ALEXANDER MORA NOVOA: Recibe una tarea, teclea y listo.
+SERGIO ALEXANDER MORA NOVOA: Pero por otro lado está la mente realmente ingeniera.
+SERGIO ALEXANDER MORA NOVOA: Esa capacidad superior viene de comprender cómo los atributos de calidad como los de la ISO 2510 puentean el vacío gigante entre el negocio y la tecnología.
+SERGIO ALEXANDER MORA NOVOA: Alguien con esta visión ve todo el tablero y entiende los presupuestos y tiempos que impulsan cada decisión.
+SERGIO ALEXANDER MORA NOVOA: Así que para cerrar este análisis queda una pregunta enorme en el aire para reflexionar.
+SERGIO ALEXANDER MORA NOVOA: En el trabajo del día a día nos conformamos con ser la última pieza de la cadena programando a ciegas al final de la línea en el bloque verde o somos capaces de diseñar soluciones robustas porque entendemos el tablero
+SERGIO ALEXANDER MORA NOVOA: entero desde las metas del negocio.
+SERGIO ALEXANDER MORA NOVOA: Al final del día, la verdadera maestría en arquitectura de software no es saber 100 lenguajes de programación, sino saber leer, entender y conectar este puente al completo.
+SERGIO ALEXANDER MORA NOVOA: Nos vemos en la próxima.
+SERGIO ALEXANDER MORA NOVOA: Hasta
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces,
+SERGIO ALEXANDER MORA NOVOA: pronto.
+SERGIO ALEXANDER MORA NOVOA: ¿cómo vimos esa parte?
+SERGIO ALEXANDER MORA NOVOA: Yo creo que quedó clarita, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: la cual se nos explicaba cómo se conecta toda la parte de la idea del negocio, la parte de la arquitectura del software y eh la parte final de la solución, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, en conclusión, lo que nos mostraba el video era eh cómo la arquitectura del software conecta esas necesidades del negocio con esa solución tecnológica que vamos a tener al al final, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué hay dentro de toda esa arquitectura?
+SERGIO ALEXANDER MORA NOVOA: por ahí en el diagrama, digamos, al final eh está toda la parte de calidad del software y pues dentro de esa arquitectura, ¿qué es lo que nos ayuda a a tener en cuenta?
+SERGIO ALEXANDER MORA NOVOA: lo que necesita el negocio, cuánto puede costar, cuánto tiempo e hay disponible para poder completar ese ese proyecto.
+SERGIO ALEXANDER MORA NOVOA: Y finalmente, pues lo que nos a lo que estamos acá nosotros en este momento, la calidad puntual que debe tener el software.
+SERGIO ALEXANDER MORA NOVOA: Entonces esa parte de la arquitectura también es muy muy importante tenerla en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Listo, vamos con otro enunciado.
+SERGIO ALEXANDER MORA NOVOA: Un sistema de nómina debe migrar desde los servidores propios de la organización hacia un entorno en la nube.
+SERGIO ALEXANDER MORA NOVOA: El equipo estima que la operación tomará varios meses porque el código depende de rutas, configuraciones y componentes específicos del entorno original.
+SERGIO ALEXANDER MORA NOVOA: La pregunta puntual es, ¿qué característica de la calidad se encuentra deficiente deficiente dentro de este contexto?
+01:30:00
+SERGIO ALEXANDER MORA NOVOA: Omar, adelante.
+OMAR DAVID CUELLO CASTRO: Profe, podría ser compatibilidad y portabilidad.
+SERGIO ALEXANDER MORA NOVOA: Compatibilidad y portabilidad.
+SERGIO ALEXANDER MORA NOVOA: Sí, muy bien, Omar.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Santiago dice, "La portabilidad." Okay.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: ¿Alguien tiene alguna otra posible respuesta?
+SERGIO ALEXANDER MORA NOVOA: Mantenibilidad, dice Juan Esteban.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, perfecto.
+SERGIO ALEXANDER MORA NOVOA: E Keiner, cuéntanos.
+KEINER HUGO BERTEL SANJUAN: creería que más que todo la disponibilidad, pues entendiendo eh lo que dice el enunciado, más que todo que bastar eh la migración demorada eh mucho tiempo, entonces es más que todo la disponibilidad de que tengan como un eh
+SERGIO ALEXANDER MORA NOVOA: Ok.
+KEINER HUGO BERTEL SANJUAN: un respaldo en todo caso porque pues eh digamos o entendería en ese sentido de que llega a fallar ejemplo esta migración y demás y comprendiendo que sí o sí el software debe estar funcionando, pues sí o sí debe mantener como la disponibilidad activa todo el tiempo.
+SERGIO ALEXANDER MORA NOVOA: Okay, excelente, Keine, tuviste un punto de vista diferente, eh, pero bueno, sí se aplica porque si claramente si voy a hacer esa migración pues debo de alguna forma mantener ese servicio a flote.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Keiner Juan
+JUAN ESTEBAN FEIJOO MORALES: Profe, bueno,
+SERGIO ALEXANDER MORA NOVOA: Esteban.
+JUAN ESTEBAN FEIJOO MORALES: yo estoy de acuerdo con lo que dicen los compañeros de portabilidad y mantenibilidad.
+JUAN ESTEBAN FEIJOO MORALES: Creo que son los más pues para mí los que más representan,
+SERGIO ALEXANDER MORA NOVOA: Ajá.
+JUAN ESTEBAN FEIJOO MORALES: pero pues también creo que hay un un error de calidad del software desde pues desde la eficiencia del desempeño, porque pues yo que he tenido experiencia como desarrollador, pues no no es normal, no es como ni ni muy seguro que que dependa de rutas quemadas
+JUAN ESTEBAN FEIJOO MORALES: en donde se despliega, pues esto debería ser como pues debería manejarse de forma diferente.
+JUAN ESTEBAN FEIJOO MORALES: Entonces creo que para mí hay un error desde la construcción.
+JUAN ESTEBAN FEIJOO MORALES: Entonces también debería haberse como afectado desde ese
+SERGIO ALEXANDER MORA NOVOA: Okay.
+JUAN ESTEBAN FEIJOO MORALES: punto,
+SERGIO ALEXANDER MORA NOVOA: ¿Te refieres más a lo que decía el compaño ahorita de la disponibilidad de servicio, Juan
+JUAN ESTEBAN FEIJOO MORALES: ¿no?
+SERGIO ALEXANDER MORA NOVOA: Esteban?
+JUAN ESTEBAN FEIJOO MORALES: No, o sea, que yo digo que el enunciado pues eh dice que el problema de de la migración demora tanto porque el código depende de rutas,
+SERGIO ALEXANDER MORA NOVOA: Mhm.
+JUAN ESTEBAN FEIJOO MORALES: configuraciones y componentes específicos del entorno original, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Ah, okay, okay.
+JUAN ESTEBAN FEIJOO MORALES: Entonces creo que desde el principio no hubo una planeación correcta de ese sistema.
+SERGIO ALEXANDER MORA NOVOA: Mm.
+JUAN ESTEBAN FEIJOO MORALES: Para mí fue mal construido desde la adecuación funcional porque entonces creo que que también
+SERGIO ALEXANDER MORA NOVOA: Okay.
+JUAN ESTEBAN FEIJOO MORALES: debería iniciarse como desde ahí.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+JUAN ESTEBAN FEIJOO MORALES: M.
+SERGIO ALEXANDER MORA NOVOA: Muy buen aporte también, Juan Esteban.
+SERGIO ALEXANDER MORA NOVOA: Sí, tienes toda la razón.
+SERGIO ALEXANDER MORA NOVOA: Sí, todo va desde el inicio.
+SERGIO ALEXANDER MORA NOVOA: Si desde el inicio no preveemos, por ejemplo, una migración, pues ahí es donde se van a presentar ciertos problemas.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Juan Están, muchas gracias por tu aporte.
+SERGIO ALEXANDER MORA NOVOA: Kevin dice, "La portabilidad, ya que depende de su entorno original y requiere muchos cambios para funcionar en la nu." Okay,
+SERGIO ALEXANDER MORA NOVOA: Kevin, también muy bien.
+SERGIO ALEXANDER MORA NOVOA: Aer, mantenidad y portabilidad.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en este contexto, efectivamente, como ustedes dicen, la portabilidad y mantenibilidad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero y y principalmente esa característica deficiente es la portabilidad.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué la portabilidad?
+SERGIO ALEXANDER MORA NOVOA: Porque en este caso pues habla puntualmente de que ese sistema yo lo pueda migrar de un lugar a otro, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Instalarlo y ejecutarlo en otra plataforma, pero con un mínimo esfuerzo.
+SERGIO ALEXANDER MORA NOVOA: Acá nos están planteando que no es un mínimo el esfuerzo que se va a realizar, que se va a demorar mucho y de esa manera pues eh pues el servicio se va a ver comprometido, como lo decía también uno de los compañeros.
+SERGIO ALEXANDER MORA NOVOA: En este caso, ¿qué puede estar sucediendo?
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, también lo que muy bien nos decía el compañero Juan Esteban, que de pronto puede que que el código esté demasiado acoplado a esas rutas locales e como nos dice el enunciado, las configuraciones eh y a componentes muy específicos de de su entorno.
+SERGIO ALEXANDER MORA NOVOA: Y esto va a hacer que claramente esa migración sea muy lenta y que pues cuando eso sucede pues e esto en qué se traduce, en costos, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Esto va a afectar directamente eh la disponibilidad del servicio y eh pues la organización ya tiene que replantearse.
+SERGIO ALEXANDER MORA NOVOA: Bueno, realmente sí es necesario e hacer eso en este momento de esa manera, ya que pues van a perder mucho dinero.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí es donde se ve compromida comprom perdón comprometida la disponibilidad.
+SERGIO ALEXANDER MORA NOVOA: Bueno, vamos con otro contexto.
+SERGIO ALEXANDER MORA NOVOA: Un equipo debe corregir un fallo menor en un sistema heredado.
+01:35:00
+SERGIO ALEXANDER MORA NOVOA: Al revisar el código encuentra funciones de más de 1000 líneas sin modularidad ni documentación.
+SERGIO ALEXANDER MORA NOVOA: De modo que un cambio simple exige comprender la totalidad del sistema, qué característica de calidad está comprometida y qué consecuencia produce.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál será ese ese elemento que acá no se tuvo en cuenta?
+SERGIO ALEXANDER MORA NOVOA: Juan Esteban.
+SERGIO ALEXANDER MORA NOVOA: ¿Tienes el micro?
+JUAN ESTEBAN FEIJOO MORALES: Profe, la mantenibilidad
+SERGIO ALEXANDER MORA NOVOA: Ah, ya.
+JUAN ESTEBAN FEIJOO MORALES: Ya.
+SERGIO ALEXANDER MORA NOVOA: Okay, muy bien, muy bien, Juan Esteban.
+SERGIO ALEXANDER MORA NOVOA: No sé si alguien más tiene alguna otra posible respuesta.
+SERGIO ALEXANDER MORA NOVOA: Kevin, Kevin, si estás hablando, eh, ni siquiera te veo.
+SERGIO ALEXANDER MORA NOVOA: ¿Será que se salió?
+SERGIO ALEXANDER MORA NOVOA: Creo que se Ah, no tiene micro.
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: Mantenibilidad dice Kevin.
+SERGIO ALEXANDER MORA NOVOA: Okay, Santiago.
+SERGIO ALEXANDER MORA NOVOA: Mantenibilidad además de la capacidad de ser modificable.
+SERGIO ALEXANDER MORA NOVOA: Ya que dice Omar.
+OMAR DAVID CUELLO CASTRO: Profe, también puede ser usabilidad,
+SERGIO ALEXANDER MORA NOVOA: Okay.
+OMAR DAVID CUELLO CASTRO: ¿no?
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué, Omar?
+OMAR DAVID CUELLO CASTRO: Porque en el Mire, mire, dice que de modo que existe un cambio simple, exige comprender, exige comprender la totalidad del sistema.
+OMAR DAVID CUELLO CASTRO: Entonces pienso que se aplica también eh la usabilidad
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Mm.
+SERGIO ALEXANDER MORA NOVOA: Bueno, no sé si aplicaría tanto los habilidad Omar, porque bueno, yo veo que va más comprometido en cuanto esa modificación que se va a ver interna en el código más no cómo está funcionando el código.
+SERGIO ALEXANDER MORA NOVOA: Yo no lo haría desde ese punto, pero bueno, podría llegar a ser un poco mal, pero no sé, a mí no me convence, pero igual gracias por tu aporte.
+SERGIO ALEXANDER MORA NOVOA: Eh, dice Kevin, "La mantenilidad Karen, la mantenilidad no se tuvo en cuenta desde el código Legacy. Cualquier cambio,
+SERGIO ALEXANDER MORA NOVOA: por pequeño que sea, puede destapar uno mayor." Excelente,
+SERGIO ALEXANDER MORA NOVOA: excelente, Kevin, muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Bueno, muy bien por sus aportes.
+SERGIO ALEXANDER MORA NOVOA: Efectivamente, muy bien.
+SERGIO ALEXANDER MORA NOVOA: Para todos los que participaron acá lo que se ve comprometida es la mantenibilidad.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: porque pues eh no se está teniendo en cuenta la facilidad en la cual nosotros podemos eh llegar a modificar un un software, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Llegar a corregir algún tipo de error que se presente o mejorar su desempeño.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esto normalmente sucede cuando no se tiene cuenta dentro de un dentro de un software, dentro de un desarrollo la modularidad, perdón.
+SERGIO ALEXANDER MORA NOVOA: y es excesivamente extenso y también por ahí cu lo decían en el chat, ¿quién era quién era aer e el altoacoplamiento que un módulo dependa mucho de otro, entonces ahí se va se van a se va a volver un problema grandísimo.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque primero que todo la comprensión del código va a ser muy difícil, ya que los desarrolladores van a tener que entender todo el sistema antes de llegar a hacer algún cambio, porque si se ponen a tocar cosas, pues pueden estar afectando otras por el acoplamiento que se presenta.
+SERGIO ALEXANDER MORA NOVOA: también se podría llegar a evidenciar alto riesgo de errores, ya que cada modificación que se realice, si no lo entendemos muy bien, pues podemos estar agregando unos errores mucho más grandes incluso al software y pues va a terminar
+SERGIO ALEXANDER MORA NOVOA: mucho peor de lo que ya estaba.
+SERGIO ALEXANDER MORA NOVOA: Y claramente todo esto también en qué va a terminar, en que se van a tener unos costos bastante elevados para la empresa, ya que pues se debe revisar casi que línea por línea, eh, y se va a invertir mucho tiempo,
+SERGIO ALEXANDER MORA NOVOA: se van a demorar mucho y esto Esto pues todo lo todo lo que tiene que ver en el desarrollo del software y que y que tenga que ver con tiempo, eso se traduce en costos.
+SERGIO ALEXANDER MORA NOVOA: Entonces va a ser mucho más costoso.
+SERGIO ALEXANDER MORA NOVOA: Juan Esteban, ¿es mejor hacerlo cero sale más barato?
+SERGIO ALEXANDER MORA NOVOA: Muchas veces sí, incluso ha pasado casos de la vida real, dentro de los cuales eh se se evidencian este tipo de errores y lo mejor es volverlo a hacer de ceros que ponerse a a revisar eh todo el código y
+SERGIO ALEXANDER MORA NOVOA: que y que realmente pues pueda cumplir lo que lo que debe estar cumpliendo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, jóvenes, ¿cómo vamos hasta el momento?
+SERGIO ALEXANDER MORA NOVOA: ¿Todo okay?
+SERGIO ALEXANDER MORA NOVOA: ¿Todo bien?
+SERGIO ALEXANDER MORA NOVOA: ¿Todo bien?
+SERGIO ALEXANDER MORA NOVOA: Con estan está bien.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: S. Bueno, creo que Juan no es el único que está bien.
+SERGIO ALEXANDER MORA NOVOA: No, mentiras, todos vamos bien.
+SERGIO ALEXANDER MORA NOVOA: Todos vamos bien.
+SERGIO ALEXANDER MORA NOVOA: Bueno, llevamos un poquito más de una hora aquí en la en la sesión, entonces vamos a hacer una pequeña pausa activa.
+01:40:00
+SERGIO ALEXANDER MORA NOVOA: Vamos a tomar un break, yo creo que unos 10 minuticos y a las 8 regresamos.
+SERGIO ALEXANDER MORA NOVOA: Listo, estiremos un poquito, vamos a tomar agua y ya en 10 minuticos regresamos para continuar con la sesión.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, a las 8 volvemos a continuar.
+JUAN ESTEBAN FEIJOO MORALES: Listo, profe.
+SERGIO ALEXANDER MORA NOVOA: Listo, ya continuamos.
+01:50:00
+SERGIO ALEXANDER MORA NOVOA: Listo, listo, regresamos.
+SERGIO ALEXANDER MORA NOVOA: Perfecto, Ken ya está por acá.
+SERGIO ALEXANDER MORA NOVOA: También Breiner también.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ya ya la idea es seguir cerrando eh esta parte de nuestra sesión del día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Entonces les voy a proponer una pequeña actividad.
+SERGIO ALEXANDER MORA NOVOA: esta actividad, pues, sobre todo es con sentido de reforzar todo lo que hemos venido hablando el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, en un momento les voy a compartir un enlace, denme un segundo, por favor.
+SERGIO ALEXANDER MORA NOVOA: Y la idea es que puedan responder pues eh lo que se plantea aquí en esta pequeña actividad.
+SERGIO ALEXANDER MORA NOVOA: Demme un segundo, ya les comparto el enlace.
+SERGIO ALEXANDER MORA NOVOA: Esta actividad de no tiene ningún tipo de calificación, listo.
+SERGIO ALEXANDER MORA NOVOA: Para que por favor lo tengan en cuenta, si nos va bien o nos va mal, no pasa nada.
+SERGIO ALEXANDER MORA NOVOA: Simplemente es una actividad de refuerzo justamente para lo que les estaba diciendo, para eh pues reforzar todo lo que estuvimos hablando el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: E y bueno, también darnos cuenta si realmente pues e retuvimos toda la información que se presentó eh el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya les comparto acá el enlace, ingresamos, colocamos nuestros nombres, eso sí es importante y una vez culminé la actividad, me cuentan cómo les fue con la qué tal les pareció.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Un segundo que esto haciendo una Sí, está bien.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí les dejo el enlace en el chat para que por favor podamos ir ingresando y me van contando cómo cómo les va con la actividad.
+SERGIO ALEXANDER MORA NOVOA: Ahí lo voy a dejar fijado para que lo puedan ver.
+SERGIO ALEXANDER MORA NOVOA: Y una vez vayan terminando la actividad, pues me cuentan cómo les va.
+SERGIO ALEXANDER MORA NOVOA: M.
+02:00:00
+SERGIO ALEXANDER MORA NOVOA: Listos, listos, terminaron.
+SERGIO ALEXANDER MORA NOVOA: Bueno, bueno.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo les fue?
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo les fue con la actividad
+JUAN ESTEBAN FEIJOO MORALES: Empezarón así está chiquito.
+JUAN ESTEBAN FEIJOO MORALES: No,
+SERGIO ALEXANDER MORA NOVOA: con?
+JUAN ESTEBAN FEIJOO MORALES: no te c la cabeza.
+JUAN ESTEBAN FEIJOO MORALES: Bien, profe.
+SERGIO ALEXANDER MORA NOVOA: Okay,
+JUAN ESTEBAN FEIJOO MORALES: Bien.
+SERGIO ALEXANDER MORA NOVOA: todo bien, todo
+JUAN ESTEBAN FEIJOO MORALES: Pues yo fallé como dos,
+SERGIO ALEXANDER MORA NOVOA: bien.
+JUAN ESTEBAN FEIJOO MORALES: pero como habían varias oportunidades, pues al final uno saca 100%.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Bien, bien.
+SERGIO ALEXANDER MORA NOVOA: Juan Esteban.
+SERGIO ALEXANDER MORA NOVOA: Eh, Keiner, al principio pensé que era el juego de Fre Ninja.
+SERGIO ALEXANDER MORA NOVOA: Sí, pero no.
+SERGIO ALEXANDER MORA NOVOA: Muy parecido.
+SERGIO ALEXANDER MORA NOVOA: Listo, Karener.
+SERGIO ALEXANDER MORA NOVOA: Muy buena, profe.
+SERGIO ALEXANDER MORA NOVOA: Uno se da cuenta que toca seguir aprendiendo para mejorar como K. Excelente, s.
+SERGIO ALEXANDER MORA NOVOA: Qué bueno.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pero ¿qué tal?
+02:05:00
+SERGIO ALEXANDER MORA NOVOA: ¿Les pareció la actividad?
+SERGIO ALEXANDER MORA NOVOA: ¿Bien?
+SERGIO ALEXANDER MORA NOVOA: Si les gustó, interesante.
+JUAN ESTEBAN FEIJOO MORALES: Sí, está muy chévere.
+JUAN ESTEBAN FEIJOO MORALES: Yo pensé lo mismo del compañero del Free Ninja.
+JUAN ESTEBAN FEIJOO MORALES: Me uno a esa opinión.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Bien, bien, bien.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, la idea es eh finalizando cada una de las sesiones que vayamos teniendo, les voy a ir proponiendo un tipo de estas actividades así como para reforzar eh pues todo lo que lo que vamos viendo en clase.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si les gustó esta, vamos a ver.
+SERGIO ALEXANDER MORA NOVOA: Trataré de cada sesión cambiar la la el juego, por decirlo de alguna forma, a ver cuál les va gustando más.
+SERGIO ALEXANDER MORA NOVOA: Eh, pero bueno, me alegra me alegra mucho que les hubiese gustado y y sobre todo eso que como les había dicho, la idea es también fortalecer un poco todo lo que estuvimos hablando en la tarde noche del día de
+SERGIO ALEXANDER MORA NOVOA: hoy.
+SERGIO ALEXANDER MORA NOVOA: Bueno, eh ya la idea es que está viendo ya la casi la mayoría ha terminado y algunos que todos están en proceso.
+SERGIO ALEXANDER MORA NOVOA: Entonces, sí, la idea, como les había dicho antes de iniciar eh la actividad es que con esto pues ir culminando la sesión del día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Entonces, mientras los otros compañeros que hacen falta van terminando, no sé si tienen alguna pregunta en torno a la temática, la las activas de esta semana o todo bien por ahora.
+SERGIO ALEXANDER MORA NOVOA: Está muy bien.
+SERGIO ALEXANDER MORA NOVOA: Bien, bien, todo bien, todo bien.
+SERGIO ALEXANDER MORA NOVOA: No hay preguntas.
+SERGIO ALEXANDER MORA NOVOA: Todo claro, todo bien, listo.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, e parece Rando, por favor, todavía no se me vayan, eh, que les voy a hacer una preguntica ahorita al final, pero e recordarles e para esta semana, porfa, no se les olviden, tenemos dos actividades.
+SERGIO ALEXANDER MORA NOVOA: La primera, evaluación docente número uno.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué es importante hacerla?
+SERGIO ALEXANDER MORA NOVOA: Porque para presentar el quiz número uno debemos hacer primero la evaluación docente número uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces hacemos la evaluación docente número uno, posteriormente el quiz número uno y ahorita pueden presentar su quiz con total eh tranquilidad si no lo han presentado.
+SERGIO ALEXANDER MORA NOVOA: Si ya lo presentaron, perfecto, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Recordarles que estas dos actividades están disponibles hasta este domingo 6 de diciembre, 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, porfa, no se les olvide presentar estas actividades, eh, ya que pues una vez finalice la fecha y hora límite, pues no van a tener la oportunidad de presentarla.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, domingo eh domingo 6 de diciembre, 11:59 de la noche, cierra la actividad quiz número uno y pues ya no tendríamos la posibilidad de presentar esta actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, para los compañeros y compañeras que que vean la grabación y no tuvieron la oportunidad de estar en la sesión del día de hoy, quedo super atento cualquier inquietud que puedan llegar a tener.
+SERGIO ALEXANDER MORA NOVOA: E me pueden enviar un correo, me pueden escribir por el chat de de Gmail y quedo s super atento a cualquier inquietud que puedan llegar a tener.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, y bien, pues no siendo más, eh, con esto voy a finalizar la grabación.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias por los que nos vean.
+La reunión finalizó después de 02:07:58 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.

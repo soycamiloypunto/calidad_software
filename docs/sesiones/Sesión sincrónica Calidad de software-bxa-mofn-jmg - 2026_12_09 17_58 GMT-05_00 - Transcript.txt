@@ -1,0 +1,1226 @@
+﻿Sesión sincrónica Calidad de software-bxa-mofn-jmg
+Asistentes
+AIMER JOSE MACIAS CAMPOS, ANDERSON JAIR MELO DIAZ, ANDRES FELIPE MENA ROJAS, ANDRES SEBASTIAN TARAZONA RIVERA, ARLEY MONROY ORTEGA, BREINER JOSE LLANOS LOPEZ, CARLOS MAURICIO PASSOS GUTIERREZ, CRISTIAN CAMILO PARRA GARAVITO, CRISTIAN FABIAN SANCHEZ SANABRIA, DANIEL FERNANDO RODRIGUEZ ZULETA, DIDIER CHÁVEZ GONZÁLEZ, EDISSON SABOGAL CESPEDES, EDWIN GIOVANNI AGUDELO GONZALEZ, ELIAN RODOLFO CASALLAS QUINTERO, HECTOR ADOLFO HERNANDEZ PRIETO, JHOJAN ALEXANDER ALZATE TORRES, JONATHAN STEVEN HERRERA ROMERO, JOSE ANGEL BARRAGAN VARGAS, JOSE ANTONIO GOMEZ, JOSÉ DAVID CORTES FAJARDO, JUAN DAVID AGUIAR CRUZ, JUAN DAVID CANGREJO QUINTERO, JUAN DAVID CAPERA CASTRILLON, JUAN MANUEL DIMAS CUCHIMBO, JULIETH ALEJANDRA BACCA CHAZATAR, JULIO MARIO RAMOS BROCHERO, KAREN ANDREA CULMAN TACUMA, KEINER HUGO BERTEL SANJUAN, KEVIN CAMILO GELVEZ LEON, KEVIN GAVIRIA MARTINEZ, LAURA SOFIA GASCA TORRES, LEIDY ALEJANDRA RODRIGUEZ PEÑA, LOUIS ALBERTO MOSQUERA AUDOR, NICOLLE VALENTINA RIAÑO BUSTOS, OMAR DAVID CUELLO CASTRO, Presentación de SERGIO ALEXANDER MORA NOVOA, RAUL ALBERTO RIVERA DIAZ, SAMUEL RODRIGUEZ QUITIAN, SANTIAGO DAVID CASTRO MEDINA, SERGIO ALEXANDER MORA NOVOA, VALENTINA SUÁREZ GARCÍA, WILLIAM HUMBERTO ESPINEL CORREDOR, WILSON FERNEY GUERRERO RUIZ, YEIMY CAROLINA GOMEZ ESCOBAR, YOHN ESTIVEN PEREZ MATALLANA
+Transcripción
+00:10:00
+SERGIO ALEXANDER MORA NOVOA: Hola, hola.
+SERGIO ALEXANDER MORA NOVOA: Muy buenas tardes para todos y todas.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo están?
+ANDRES SEBASTIAN TARAZONA RIVERA: Buenas tardes,
+SANTIAGO DAVID CASTRO MEDINA: Buenas tardes,
+SERGIO ALEXANDER MORA NOVOA: Bien, todo bien.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: S.
+JUAN DAVID CANGREJO QUINTERO: profe.
+SERGIO ALEXANDER MORA NOVOA: Buenas tardes.
+SERGIO ALEXANDER MORA NOVOA: Buenas tardes.
+SERGIO ALEXANDER MORA NOVOA: Bueno, me alegra que se encuentren muy muy bien en la tarde noche del día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Bien, sean bienvenidos, bienvenidas a esta sesión número tres de calidad de software.
+SERGIO ALEXANDER MORA NOVOA: Bueno, inicialmente quisiera preguntarles, ¿cómo les fue con nuestra primera actividad evaluativa que teníamos hasta el domingo que era el quiz número uno, ¿lograron presentarlo?
+SERGIO ALEXANDER MORA NOVOA: ¿Tuvieron alguna dificultad o todo?
+JUAN DAVID CANGREJO QUINTERO: Por mi momento, por mi parte, todo bien.
+JUAN DAVID CANGREJO QUINTERO: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Me alegra mucho.
+SERGIO ALEXANDER MORA NOVOA: Andrés también.
+SERGIO ALEXANDER MORA NOVOA: Fue bien, Jaren Andrés.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Uy, ¿qué pasó, Anderson?
+SERGIO ALEXANDER MORA NOVOA: ¿No lo lograste presentar o no te fue bien?
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Bueno, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh, teniendo en cuenta que el día domingo Ah, okay, Anderson.
+SERGIO ALEXANDER MORA NOVOA: Bueno, importantísimo esta actividad que viene, no dejarla pasar que ya hacemos el recorderish porque bueno, está vale un poquito más que el anterior, entonces importante estar atentos.
+SERGIO ALEXANDER MORA NOVOA: Anderson si puedes ahorita presentarlo.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, eh el día domingo se cerró la actividad de la evaluación docente número uno y el quiz número uno, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: En el cual se evaluó los aspectos del tema número uno, tema número dos y lo que vimos en la sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: E y bueno, teniendo esto en cuenta, el día lunes en horas de la mañana les envío un correo recordándoles sobre todo la eh la temática que se va a evaluar esta semana y la actividad puntualmente que está para esta
+SERGIO ALEXANDER MORA NOVOA: semana, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Así como recordándoles la sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: Entonces, les voy a compartir aquí rápidamente pantalla.
+SERGIO ALEXANDER MORA NOVOA: Bueno, acá lo que vamos a encontrar primero es bueno, lo que les comentaba, la semana número dos que culminó el 6 de diciembre con la evaluación docente un y con número uno.
+SERGIO ALEXANDER MORA NOVOA: Para esta semana número tres que se habilitó el día lunes 7 de diciembre y va a estar disponible hasta el domingo 13 de diciembre 11:59 de la noche, tenemos el parcial número uno.
+SERGIO ALEXANDER MORA NOVOA: Pilas con este parcial porque miren que es el 20% de la nota final.
+SERGIO ALEXANDER MORA NOVOA: Si no realizamos esta actividad, pues ese 20% lo vamos a perder.
+SERGIO ALEXANDER MORA NOVOA: Y bueno, ya empezamos a perder calificación, se nos baja la nota.
+SERGIO ALEXANDER MORA NOVOA: Entonces, es muy muy importante tener en cuenta la presentación de esta actividad.
+SERGIO ALEXANDER MORA NOVOA: Listo, está habilitada hasta este domingo 13 de diciembre, 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: ¿De acuerdo?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué se evalúa en ese parcial número uno?
+SERGIO ALEXANDER MORA NOVOA: Entonces vamos a ir al tema número tres y aquí donde dice parcial número uno, pues ahí vamos a ingresar y presentar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Listo, ya está habilitada desde el día lunes.
+SERGIO ALEXANDER MORA NOVOA: Si ahorita lo quieren hacer de una vez, perfecto, lo pueden realizar.
+SERGIO ALEXANDER MORA NOVOA: Si esperamos al fin de semana, pues ojalá pues no sea hasta el domingo a las 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, importantísimo la presentación de la actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es también importante tener en cuenta?
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, como uno de los compañeros que vemos, que desafortunadamente no logró hacer el quiz número uno.
+SERGIO ALEXANDER MORA NOVOA: Si no han hecho la evaluación docente uno, es importante que la realicen.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque miren que acá hay una restricción.
+SERGIO ALEXANDER MORA NOVOA: Si yo no he hecho la evaluación docente número uno, pues voy a tratar de ingresar al parcial y no me va a dejar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, primero hacer la evaluación docente número uno para después realizar el parcial número uno, porque pues sí, a veces sucede por x y motivo no pudieron presentar el quiz número uno, por ende hicieron la evaluación docente y se vienen al parcial número uno y tratan de ingresar y no los deja y
+SERGIO ALEXANDER MORA NOVOA: y bueno, ahí empiezan a a estresarse, decir, "Perdón, es que no puedo presentar la actividad." Es por eso,
+SERGIO ALEXANDER MORA NOVOA: porque primero debemos realizar la evaluación docente número uno.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Si no la hemos realizado, si ya la realizaron, eh, pues ya pueden ir a presentar su parcial número uno con total normalidad y no va a haber ninguna dificultad.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué se va a evaluar acá?
+SERGIO ALEXANDER MORA NOVOA: Eh, lo que está acá en los dos PDFs el video y pues un poco de lo que hablemos acá en la sesión del día de hoy.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eso es muy importante, por favor, que lo tengamos en cuenta.
+SERGIO ALEXANDER MORA NOVOA: No sé si hay alguna pregunta de acuerdo a la actividad de esta semana, fechas o algo en particular de la clase.
+SERGIO ALEXANDER MORA NOVOA: Todo okay.
+SERGIO ALEXANDER MORA NOVOA: Todo okay.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: No hay manitos levantadas.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Bueno, e ah, bueno, hay una pregunta.
+SERGIO ALEXANDER MORA NOVOA: Juan David, cuéntame.
+JUAN DAVID CANGREJO QUINTERO: Profe, pero mi pregunta no es sobre esto, la puedo hacer acá o al final que me olviden es sobre el AC.
+00:15:00
+SERGIO ALEXANDER MORA NOVOA: Dale, dale una vez porque después se nos
+JUAN DAVID CANGREJO QUINTERO: Pues digamos,
+SERGIO ALEXANDER MORA NOVOA: olvida.
+JUAN DAVID CANGREJO QUINTERO: estamosando los grupos entonces para pues nos dijeron que aquí pues nos daban pues para iniciar lo del aca para explicar porque pues que todo una semana haciendo todo el mismo ACA pues siento que no nos queda mucho
+SERGIO ALEXANDER MORA NOVOA: Ah, sí,
+JUAN DAVID CANGREJO QUINTERO: tiempo.
+SERGIO ALEXANDER MORA NOVOA: Juan David, no hay ningún problema que yo les había dicho en la primera semana, que yo yo con anterioridad les explicaba qué tenían que hacer,
+JUAN DAVID CANGREJO QUINTERO: Sí.
+SERGIO ALEXANDER MORA NOVOA: ¿no?, en esa última semana, porque claramente yo sé que todos tienen para todas las materias esa semana, entonces yo con tiempo se los voy a a realizar.
+JUAN DAVID CANGREJO QUINTERO: Vale,
+SERGIO ALEXANDER MORA NOVOA: Listo.
+JUAN DAVID CANGREJO QUINTERO: listo.
+JUAN DAVID CANGREJO QUINTERO: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Se los voy a explicar.
+JUAN DAVID CANGREJO QUINTERO: Bueno,
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Juan, de hecho, pues estás de suerte.
+SERGIO ALEXANDER MORA NOVOA: están de suerte, porque hoy les voy a explicar en qué consiste el ACA, por qué yo les había dicho que normalmente yo lo suelo hacer en la semana número cuatro, explicarles eh el instructivo y todo de manera muy puntual eh lo que se va a realizar,
+SERGIO ALEXANDER MORA NOVOA: que la semana número cuatro sería la próxima semana, pero acá de una vez eh iniciando la sesión les doy un aviso parroquial.
+SERGIO ALEXANDER MORA NOVOA: La siguiente sesión de hoy en 8 días yo no los voy a poder acompañar, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: No significa que no vaya a haber sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: Sí, va a haber sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: Esa sesión va a estar otro profe acá que los va a estar acompañando.
+SERGIO ALEXANDER MORA NOVOA: Todavía no me han informado qué profe los va a estar acompañando, pero sí va a haber sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: Listo, para que lo tengamos en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Pero teniendo en cuenta que, valga la redundancia, eh la próxima clase pues no los voy a poder acompañar, pues hoy voy a adelantar esa parte de explicarles el ACA para que les quede muy clarito qué es lo que deben hacer.
+SERGIO ALEXANDER MORA NOVOA: Si hay preguntas hoy, pregunten todo lo que necesito porque lo que necesitan, no, perdón, lo que necesitan, porque yo necesito que quede muy claro pues lo que van a realizar en la actividad de la Calisto.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahorita ya mismo, mejor dicho, les voy a explicar en qué consiste la ACA el instructivo.
+SERGIO ALEXANDER MORA NOVOA: Les voy a poner el documento que les voy a cargar la plataforma para que quede muy claro la presentación de la C. ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, de esa manera, eh comentándoles pues eh si la la próxima eh sesión no los va a poder acompañar, pero sí va a haber clase, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: Sí va a haber sesión sincrónica, va a haber un profe acá acompañándolos y explicándoles la temática de esa semana número cuatro y nos estaríamos viendo en la semana cinco.
+SERGIO ALEXANDER MORA NOVOA: Eh, pues ya para continuar con el periodo normal.
+SERGIO ALEXANDER MORA NOVOA: Ella yo los acompaño.
+SERGIO ALEXANDER MORA NOVOA: Simplemente es la siguiente sesión que no los no los podrá acompañar, pero eh las siguientes sesiones sí nos estaremos viendo normal.
+SERGIO ALEXANDER MORA NOVOA: Listo, para que porfa lo tengan en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, justamente ya les iba a explicar en qué consiste el ACA, ¿de acuerdo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, porfa, si tienen dudas, preguntas hoy, pregunten todo lo que necesiten porque porque sí son varias cositas que tienen que hacer.
+SERGIO ALEXANDER MORA NOVOA: Realmente no está complicada la actividad, pero si son varias actividades que deben realizar.
+SERGIO ALEXANDER MORA NOVOA: Recordarles que la actividad del ACA e deben realizar grupos de mínimo dos personas, máximo tres personas para que por fa lo tengamos en cuenta.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya les voy a compartir pantalla de el documento que les voy a anexar en la plataforma para que lo tengamos presente.
+SERGIO ALEXANDER MORA NOVOA: Este documento todavía no lo van a encontrar en sede digital, listo, para que lo tengamos en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Todavía no lo vayan a buscar porque todavía no está.
+SERGIO ALEXANDER MORA NOVOA: El primero quiero explicarles de manera puntual en qué consiste, que no haya confusiones y ahorita finalizando la sesión pues lo vamos a encontrar en la plataforma.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Bueno, ya ven mi pantalla.
+JUAN DAVID CANGREJO QUINTERO: Genia.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Este es el documento que yo les voy a cargar a la plataforma.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, actividad de construcción aplicada, que es a lo que se hace referencia a las siglas del ACA y el curso Calidad de software.
+SERGIO ALEXANDER MORA NOVOA: El título de proyecto es diseño y ejecución de pruebas para una aplicación de gestión de tareas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pues como estamos hablando de calidad del software, ¿cómo es la forma en la cual nosotros podemos determinar que un software es de calidad?
+SERGIO ALEXANDER MORA NOVOA: Por medio de diferentes tipos de pruebas, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿cuál es el propósito del proyecto de la actividad que ustedes van a realizar?
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es aprender y aplicar de manera progresiva las técnicas fundamentales de pruebas de software sobre una aplicación sencilla de gestión de tareas.
+SERGIO ALEXANDER MORA NOVOA: El estudiante avanzará desde la validación general del funcionamiento del sistema hasta el análisis estructural de su código, fuente, recorriendo la secuencia, pruebas funcionales, pruebas de caja negra, análisis de valores límites y pruebas de caja blanca.
+SERGIO ALEXANDER MORA NOVOA: El proyecto se centra en probar la la aplicación asignada por el docente, no en desarrollarla.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá hay un resumen de todo lo que van a hacer.
+SERGIO ALEXANDER MORA NOVOA: Ahorita ya puntualmente les va a explicar paso a paso qué es lo que van a hacer, pero esto es como un un resumen.
+SERGIO ALEXANDER MORA NOVOA: Lo que van a hacer es aplicar una una serie de pruebas que acá están descritas.
+SERGIO ALEXANDER MORA NOVOA: Estas pruebas son las que van a a realizar ustedes sobre un código.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿cuál código?
+SERGIO ALEXANDER MORA NOVOA: El código que yo les voy a asignar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Yo les voy a dar el código.
+SERGIO ALEXANDER MORA NOVOA: Eh, la idea es que trabajen sobre ese código que yo les voy a dar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ustedes no van a desarrollar ningún tipo de aplicación, nada.
+00:20:00
+SERGIO ALEXANDER MORA NOVOA: Ustedes van a ser la vez de de de tester, ¿no?
+SERGIO ALEXANDER MORA NOVOA: De probar la aplicación y eh validar, por ejemplo, unas pruebas funcionales, pruebas de caja negra, análisis de valores límites y pruebas de caja blanca y dar unos resultados de acuerdo a esas pruebas.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Pero importante que tengamos en cuenta, ustedes no van a hacer ningún desarrollo, yo les voy a dar el código.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, que es importante que tengan en cuenta, el código está basado en el lenguaje de Java o Java.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh, la idea es que lo puedan ejecutar en algún entorno que soporte Java, ya sea Netbins, eh Intel ID e Visual Studio Code, pero teniendo en cuenta que el lenguaje va a ser de Java.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: instrucciones de entrega.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es lo que ustedes me van a entregar?
+SERGIO ALEXANDER MORA NOVOA: El proyecto se desarrolla con un grupo de dos personas, como ya lo habamos mencionado.
+SERGIO ALEXANDER MORA NOVOA: Si todavía no tienen grupo, porfa, ahorita acá por el chat se pueden contactar con sus compañeros.
+SERGIO ALEXANDER MORA NOVOA: Ahí pueden ir escribiendo mientras yo voy explicando quiénes todavía no tienen grupo y vayan conformando grupos.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Máximo tres personas.
+SERGIO ALEXANDER MORA NOVOA: Eh, de igual manera también si se pudieron dar cuenta en el chat de Gmail eh, se creó un chat grupal para que por ahí también se puedan contactar con sus compañeros en caso tal de que todavía no cuenten con algún grupo de trabajo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, mínimo dos personas, máximo tres personas.
+SERGIO ALEXANDER MORA NOVOA: Importantísimo, cada estudiante debe realizar la entrega de manera independiente, aún si trabajó en grupo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, e otro aviso que ya les había comentado, pero bueno, acá recordándoles la idea es que pueden trabajar de manera grupal, pero si por algún motivo x y razón no pueden realizar la actividad de manera grupal, no encontraron un grupo,
+SERGIO ALEXANDER MORA NOVOA: eh el tiempo no nos da, mis horarios son muy complicados y van a hacer la actividad de manera individual.
+SERGIO ALEXANDER MORA NOVOA: Eh, yo les acepto la actividad de manera individual, pero eh como ya les había comentado, la nota se va a ver un poquito afectada.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ahorita abajo al final les voy a presentar la rúbrica de evaluación donde se indica cuál es el porcentaje que se va a ver afectado.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces sí pueden hacer la actividad de manera individual, pero no van a tener la misma nota sobre cinco que los demás que trabajen en grupo.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Para que por favor lo tengamos en cuento.
+SERGIO ALEXANDER MORA NOVOA: Y segundo, eh acá, ¿qué se refiere este mensajito?
+SERGIO ALEXANDER MORA NOVOA: cada estudiante debe realizar la entrega de manera independiente, así hayan trabajado en grupo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por ejemplo, bueno, acá me disculpan los las tres primeras personas que veo en la llamada, Juan David Santiago y Andrés.
+SERGIO ALEXANDER MORA NOVOA: Entonces, digamos, disculpen, los voy a tomar como ejemplo, digamos que ellos tres conformaron un equipo de trabajo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, Juan David, Santa Andrés se reunieron, hicieron la actividad superb, super chévere, todo correcto, como está acá en el instructivo y todo excelente, pero al momento de subirlo a la plataforma, la única persona que subió la actividad fue Juan David.
+SERGIO ALEXANDER MORA NOVOA: Santiago y Andrés dijeron de pronto, no pues como Juan David ya lo subió, yo, ¿para qué lo subo?
+SERGIO ALEXANDER MORA NOVOA: Ya tenemos la actividad.
+SERGIO ALEXANDER MORA NOVOA: y yo trabajé super juicioso.
+SERGIO ALEXANDER MORA NOVOA: Pero, ¿qué pasa en la plataforma C digital?
+SERGIO ALEXANDER MORA NOVOA: Cuando ustedes cargan la eh la actividad o el trabajo e pues solo me va a permitir ponerle la nota a la persona que haya cargado la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si solo Juan David subió la actividad, solo Juan David va a tener la nota.
+SERGIO ALEXANDER MORA NOVOA: Así Santiago y Andrés hayan trabajado a la par y hubieran eh realizado la actividad, mejor dicho, super bien, pero si no cargan la actividad queda como si no la hubieran realizado.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces es importante tener en cuenta que cada integrante del grupo debe subir la actividad a C digital.
+SERGIO ALEXANDER MORA NOVOA: En este ejemplo que estoy dando, tanto Juan David como Santiago, como Andrés, cada uno debe subir la actividad.
+SERGIO ALEXANDER MORA NOVOA: la misma actividad, es todo igualito, es el mismo documento de hecho, pero es importante que lo realicen para que puedan tener la nota de manera individual.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Reitero, si solo un integrante del grupo sube la la actividad, solo esa persona va a tener la calificación.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Los demás, si no cargan la actividad, así hayan trabajado, eh pues no está la actividad en la plataforma, ¿qué que ahí se asume que no se realizó la actividad y van a tener cero punto en la nota?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eso es muy importante que lo tengan en cuenta, por favor.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué es lo que deben entregar finalmente en la plataforma?
+SERGIO ALEXANDER MORA NOVOA: Un informe en formato PDF que va a incluir la totalidad de los casos de prueba, que ahorita ya se los voy a escribir, las evidencias y el análisis.
+SERGIO ALEXANDER MORA NOVOA: Adicionalmente, cada grupo va a realizar una pequeña sustentación de máximo 10 minutos.
+SERGIO ALEXANDER MORA NOVOA: Porfa, tratemos de ser muy limitados con el tiempo, no más de 10 minutos.
+SERGIO ALEXANDER MORA NOVOA: Eh, y este se debe alojar en YouTube en o en Drive Institucional.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿qué es lo que van a realizar en ese video?
+SERGIO ALEXANDER MORA NOVOA: Explicar las diferentes pruebas que realizaron, qué hallazgos tuvieron de acuerdo a lo que se fue presentando frente a las pruebas que fueron realizando y eso sustentarlo en en el videíto.
+00:25:00
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Y eh importantísimo, ese ese video lo van a subir a YouTube o al Drive institucional y dentro del PDF que van a entregar anexan ese enlace.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: que es importante tener en cuenta, por favor, valíen lo primero que tenga permisos de visualización porque muchas veces me envían el enlace y yo trato de ingresar, no tienes permiso para verlo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, pues es un poquito complejo porque yo solicito permiso, muchas veces ni se dan cuenta o no me dan permiso, entonces ahí quedo yo con los brazos cruzados porque yo no sé si se hizo la actividad o no.
+SERGIO ALEXANDER MORA NOVOA: Entonces, teniendo en cuenta esto, los videos que no tengan permiso de visualización o que yo no los pueda visualizar, esa esa ese aspecto de la calificación pues se va a disminuir, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: No van a contar con esa calificación.
+SERGIO ALEXANDER MORA NOVOA: Entonces, sí es muy importante que validemos si realmente el video se puede ver, si yo lo puedo ver o si me dan permisos por mi correo electrónico institucional.
+SERGIO ALEXANDER MORA NOVOA: Entonces, importantísimo, por favor, líemos si es por YouTube, si es por el Drive, que yo tenga permisos de visualización.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ahora pasamos a la descripción.
+SERGIO ALEXANDER MORA NOVOA: Los estudiantes trabajarán con una aplicación de gestión de tareas asignada por el docente que permite, esta aplicación permite crear tareas, consultar tareas, actualizar tareas, completar y eliminar tareas.
+SERGIO ALEXANDER MORA NOVOA: Fundamental esta parte, por favor, tengámoslo muy en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Ustedes no van a desarrollar la aplicación.
+SERGIO ALEXANDER MORA NOVOA: Listo, porque es que sí me ha pasado a veces que propongo la me dice, "Profe, pero entonces yo qué lenguaje puedo utilizar y qué tiene que tener la aplicación." No,
+SERGIO ALEXANDER MORA NOVOA: ustedes no van a desarrollar nada.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ustedes reciben ya construida esa aplicación y la idea es que la someta, a diferentes tipos de prueba que ahorita vamos a hablar de ellos.
+SERGIO ALEXANDER MORA NOVOA: Y sobre esa aplicación deberán analizar el comportamiento del sistema, diseñar casos de prueba, ejecutarlos, documentar los resultados y finalmente analizar el código fuente mediante las pruebas de Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Importantísimo este ítem.
+SERGIO ALEXANDER MORA NOVOA: No van a desarrollar.
+SERGIO ALEXANDER MORA NOVOA: Lo único que ustedes van a someter ese ese programa, ese pequeño código que les va a compartir es a pruebas.
+SERGIO ALEXANDER MORA NOVOA: El trabajo se organiza en cuatro etapas consecutivas que deben desarrollarse en el orden establecido.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que en este orden que vayan eh a realizar la actividad lo van plasmando en el documento que me van a anexar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que primero empe empiecen por las pruebas funcionales, después por las pruebas de caja negra, posteriormente análisis de valores límites y por último terminar con las pruebas de Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: El objetivo del proyecto no consiste en evaluar el desarrollo del software.
+SERGIO ALEXANDER MORA NOVOA: Esto es importantísimo también que lo tengamos en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Yo no voy a evaluar el programa como tal.
+SERGIO ALEXANDER MORA NOVOA: Lo que yo voy a evaluar en ese trabajo que ustedes van a hacer es las competencias relacionadas con el diseño, la ejecución y la documentación de las pruebas.
+SERGIO ALEXANDER MORA NOVOA: ¿A qué se refiere esta última parte?
+SERGIO ALEXANDER MORA NOVOA: Que de pronto puede pasar que el programa que yo les comparto tiene algunos errores.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, en las pruebas funcionales, alguna función no no funciona, valga la redundancia, de manera correcta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea no es que ustedes lo corrijan.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Si ustedes llegaban a ver algún error en la codificación que falta algo que me está dando valores que no debería dar, ustedes no lo van a corregir.
+SERGIO ALEXANDER MORA NOVOA: Ese no es el trabajo.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: El trabajo es lograr identificar cuáles son los errores y en un informe ustedes decirme, "Mire, profe, encontré este y este error o por el contrario, profe, todo está perfecto y no encontré ningún tipo de error." Eso es lo que yo quiero que me hagan,
+SERGIO ALEXANDER MORA NOVOA: ¿no?
+SERGIO ALEXANDER MORA NOVOA: Que me que me corrijan el código y que me dejen el el programa funcionando superb, no.
+SERGIO ALEXANDER MORA NOVOA: La idea es que solo hagamos los casos de prueba y me detallen.
+SERGIO ALEXANDER MORA NOVOA: Profe, este fue el error que encontré, este otro, este otro y listo, me entregan la información y eso es lo que tendríamos que hacer.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: No vamos a corregir el programa ni a desarrollar nada, solo es ejecutar e las pruebas.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué temáticas se van a evaluar?
+SERGIO ALEXANDER MORA NOVOA: Compresión y ejecución de pruebas funcionales, diseño de pruebas de caja negra, aplicación del análisis de valor de valores límites, análisis de caja blanca, calidad y variedad de los casos de prueba, evidencias de ejecución, identificación y documentación de defectos,
+SERGIO ALEXANDER MORA NOVOA: calidad del informe y la sustentación, por supuesto.
+SERGIO ALEXANDER MORA NOVOA: Teniendo en cuenta esto, eh las fechas, miren, acá están las fechas importantes.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuándo se asigna?
+SERGIO ALEXANDER MORA NOVOA: el día de hoy, 9 de diciembre.
+SERGIO ALEXANDER MORA NOVOA: Entonces, Ahorita cuando terminemos la sesión les voy a cargar esto en la plataforma para que lo tengan de una vez disponible.
+00:30:00
+SERGIO ALEXANDER MORA NOVOA: Y la fecha de entrega pilas con esta fecha, esta fecha es inamovible, ya lo habíamos comentado, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Después de esa fecha no se admiten entregas y miren que van a tener muchísimo tiempo, por favor tengámoslo muy en cuenta, muchísimo tiempo para realizar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Tenemos una, dos, tres semanas y media, casi un mes para realizar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, porfa, que no nos pase, porque de hecho yo suelo e como les decía en la semana cuatro habilitar esta actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué ha pasado?
+SERGIO ALEXANDER MORA NOVOA: No sé por qué hay estudiantes que esperan hasta el último fin de semana para realizar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, como ejemplo, digamos que esperan hasta el 2 3 de enero para realizar la actividad, pero desafortunadamente en ese fin de semana algo pasó, se enfermaron, los incapacitaron, algo sucedió y ese fin de semana no pudieron trabajar porque estuvieron incapacitados.
+SERGIO ALEXANDER MORA NOVOA: Entonces me envían la excusa, profe, mira es que el sábado y domingo estuve incapacitado y no pude presentar la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces esa excusa ya entra valiar dirección y ya se los digo porque ya me ha pasado.
+SERGIO ALEXANDER MORA NOVOA: Dirección normalmente nos dice, "Profe, ¿usted cuándo habilitó la actividad?" Y uno va y mira,
+SERGIO ALEXANDER MORA NOVOA: bueno, en este caso fue una semanita eh en la semana número tres, como les digo, normalmente yo lo habilito en la semana número cuatro.
+SERGIO ALEXANDER MORA NOVOA: Entonces me dicen, eh, "Profe, pero usted más de dos semanas, casi tres semanas para realizar la actividad y la y la incapacidad está para los dos últimos días." Entonces me
+SERGIO ALEXANDER MORA NOVOA: dicen, "Profe, no, no es válida esa excusa porque tuvo mucho tiempo para realizar la actividad." Entonces,
+SERGIO ALEXANDER MORA NOVOA: importante también que lo tengamos en cuenta, que miren que van a tener casi un mes para realizar la actividad.
+SERGIO ALEXANDER MORA NOVOA: No esperemos a que llegue ese último fin de semana y que pase algo extraordinario y después me envían una excusa, profe, es que ese domingo no tuve luz en mi casa y no pude hacer nada, pero miren, tuvimos un mes para realizar la actividad y no la hicimos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh normalmente la dirección no dice, "No, profe, no se le puede extender ese plazo." Ya.
+SERGIO ALEXANDER MORA NOVOA: Otra cosa es si tienen una excusa de 2 semanas, de tres semanas, incapacitados o alguna excusa que puedan tener de un de bastante tiempo, ahí sí ya lo entramos a evaluar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, porfa, muy atentos a esas fechas.
+SERGIO ALEXANDER MORA NOVOA: Miren que eh tienen mucho tiempo, no esperemos a ese último fin de semana y y viendo ese último fin de semana que es bueno, fin de año, año nuevo y todos vamos a estar superocupados, muchos de viajes con sus familias y no vamos a tener mucho tiempo ese último fin de semana para entregar la
+SERGIO ALEXANDER MORA NOVOA: actividad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces sí les recomiendo de verdad con tiempo entreguemos la actividad y así nos evitamos dolores de cabeza.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh por eso también la idea es que se les propone esta actividad con bastante tiempo de antelación.
+SERGIO ALEXANDER MORA NOVOA: Bueno, hasta el momento, ¿alguna pregunta?
+SERGIO ALEXANDER MORA NOVOA: ¿Está todo claro?
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo vamos ahora?
+SERGIO ALEXANDER MORA NOVOA: Preguntas, preguntas.
+JUAN DAVID CANGREJO QUINTERO: momento está todo claro.
+SERGIO ALEXANDER MORA NOVOA: Gracias,
+ELIAN RODOLFO CASALLAS QUINTERO: Sí,
+SERGIO ALEXANDER MORA NOVOA: Juan David.
+ELIAN RODOLFO CASALLAS QUINTERO: entonces estaba todo claro.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, me imagino que ustedes ya saben a realizar todos esos tipos de pruebas, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Sí. Cristian, no tampoco.
+JUAN DAVID CANGREJO QUINTERO: Yo realizaba algunas,
+SERGIO ALEXANDER MORA NOVOA: Rolamp algunas.
+JUAN DAVID CANGREJO QUINTERO: no todas, no todas.
+SERGIO ALEXANDER MORA NOVOA: Listo, listo, listo.
+SERGIO ALEXANDER MORA NOVOA: No se preocupen que la idea es que eh justamente en esta sesión, ahorita ya les voy a explicar en qué consiste esas pruebas.
+SERGIO ALEXANDER MORA NOVOA: Realmente no son muy complejas.
+SERGIO ALEXANDER MORA NOVOA: Eh, y sobre el código que van a trabajar también eh es más extenso que la dificultad.
+SERGIO ALEXANDER MORA NOVOA: Por eso se proponen ese cuatro tipos de pruebas, porque es más la cantidad de pruebas que van a hacer eh que la dificultad de la actividad que van a realizar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, teniendo en cuenta que claramente la idea es ver esto acá en la sesión, pues ahora voy a pasar a explicarles puntualmente e todo lo que van a realizar dentro de la actividad, las pruebas.
+SERGIO ALEXANDER MORA NOVOA: les va a explicar cómo van a ser las pruebas, qué ejecuciones van a ser, mejor dicho, ejemplos, todo muy clarito para que puedan realizar un excelente trabajo.
+SERGIO ALEXANDER MORA NOVOA: En el chat dicen, "Ah, bueno, están buscando grupo." Sí,
+SERGIO ALEXANDER MORA NOVOA: porfa.
+SERGIO ALEXANDER MORA NOVOA: Ahí miren en el chat varios compañeros están escribiendo que si que si alguien no tiene grupo ahí hay varios compañeros que todavía no no están en ningún grupo para que porfa se puedan ir conformando esos grupos de trabajo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces el objeto del proyecto, ¿qué es lo que yo busco?
+SERGIO ALEXANDER MORA NOVOA: lo que les decía hace un momento, que ustedes tengan la posibilidad de diseñar, de ejecutar y documentar, sobre todo ese último verbo, documentar un conjunto de pruebas sobre una aplicación de gestión de tareas, aplicando de manera progresiva las técnicas de pruebas,
+SERGIO ALEXANDER MORA NOVOA: tanto funcionales, caja negra, análisis de valores límites y caja blanca, con el fin de verificar el cumplimiento de las reglas establecidas e identificar los defectos presentes en la aplicación y objetivos específicos.
+SERGIO ALEXANDER MORA NOVOA: Verificar mediante pruebas funcionales que las cinco operaciones de la aplicación buscan resultados.
+00:35:00
+SERGIO ALEXANDER MORA NOVOA: Ahorita vamos a ver cuáles son esas operaciones.
+SERGIO ALEXANDER MORA NOVOA: Diseñar y ejecutar pruebas de caja negra a partir de las entradas, las salidas y las reglas de negocio, sin considerar la implementación interna del código.
+SERGIO ALEXANDER MORA NOVOA: Aplicar el análisis de valores límites para concentrar las pruebas en las fronteras de los campos con restricciones, donde con mayor frecuencia se ocultan los defectos.
+SERGIO ALEXANDER MORA NOVOA: Analizar el código fuente de la aplicación mediante pruebas de Caja Blanca, identificando condiciones, decisiones, ramas y caminos y derivando de ellos los casos necesarios.
+SERGIO ALEXANDER MORA NOVOA: Y por último, documentar los resultados obtenidos, registrar los defectos encontrados y formular conclusiones sobre el aporte de cada técnica.
+SERGIO ALEXANDER MORA NOVOA: Esto es lo fundamental y esto es, mejor dicho, el centro de lo que yo busco con esta actividad, que ustedes pueden documentar esos hallazgos, esos resultados que tenemos de acuerdo a las pruebas realizadas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá tenemos una pequeña descripción de la secuencia en la cual pues eh ustedes se les propone a ustedes que realicen la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, probar software no consiste en ejecutar un programa unas cuantas veces para comprobar que funciona.
+SERGIO ALEXANDER MORA NOVOA: entre comillas, consiste en diseñar deliberadamente escenarios capaces de revelar defectos, ejecutarlos de manera controlada, registrar lo observado y analizar los hallazgos.
+SERGIO ALEXANDER MORA NOVOA: Este proyecto está organizado de modo que el estudiante recorra ese proceso en cuatro etapas consecutivas, cada una más profunda que la anterior.
+SERGIO ALEXANDER MORA NOVOA: La secuencia avanza desde la validación general del funcionamiento del sistema hasta el análisis estructural del código fuente de su código fuente.
+SERGIO ALEXANDER MORA NOVOA: Cada etapa se apoya en la anterior.
+SERGIO ALEXANDER MORA NOVOA: Las pruebas funcionales establecen el punto de partida.
+SERGIO ALEXANDER MORA NOVOA: La caja negra amplía la exploración con entradas inválidas.
+SERGIO ALEXANDER MORA NOVOA: El análisis de valores límites refina la selección de los datos de prueba y la caja blanca revela las rutas internas del código que no habían sido recorridas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá hay una pequeña descripción de cada técnica, la pregunta que responde a esa técnica y qué están aprendiendo ustedes de acuerdo a la aplicación de esa técnica.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la primera, pruebas funcionales.
+SERGIO ALEXANDER MORA NOVOA: La pregunta que se hace al nosotros realizar una prueba funcional es, ¿la aplicación realmente hace lo que debe hacer?
+SERGIO ALEXANDER MORA NOVOA: que en este caso si es una un gestor de tareas, pues realmente yo puedo gestionar tareas.
+SERGIO ALEXANDER MORA NOVOA: Y aquí la idea es que ustedes tengan la posibilidad de verificar que cada una de las funcionalidades que dentro de las que cuenta el software cumpla con el resultado esperado y registrar de manera ordenada lo observado.
+SERGIO ALEXANDER MORA NOVOA: Segundo, pruebas de caja negra.
+SERGIO ALEXANDER MORA NOVOA: La pregunta que responde es, ¿cómo responde ante entradas válidas e inválidas?
+SERGIO ALEXANDER MORA NOVOA: En este caso, la idea es que podamos diseñar casos a partir de las entradas, las salidas y las reglas de negocio sin mirar el código.
+SERGIO ALEXANDER MORA NOVOA: Acá solo nos vamos a fijar en el ingreso y la salida de datos.
+SERGIO ALEXANDER MORA NOVOA: La tercer técnica, análisis de valores límites.
+SERGIO ALEXANDER MORA NOVOA: La pregunta es, ¿qué ocurre en las fronteras de lo permitido?
+SERGIO ALEXANDER MORA NOVOA: Acá la idea es que podamos concentrar el esfuerzo de pruebas en los valores cercanos a los límites, donde con mayor frecuencia se ocultan los defectos.
+SERGIO ALEXANDER MORA NOVOA: Y la última técnica es pruebas de caja blanca.
+SERGIO ALEXANDER MORA NOVOA: La pregunta que responde es, ¿qué rutas internas del código quedaron sin probar?
+SERGIO ALEXANDER MORA NOVOA: Y la idea es que ustedes tengan la posibilidad de analizar las condiciones, las decisiones, ramas y caminos del código fuente y derivar de allí los casos necesarios.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá vamos a hablar un poco acerca de la aplicación que ustedes van a probar, que yo les voy a compartir por medio de de C digital.
+SERGIO ALEXANDER MORA NOVOA: Allí van a encontrar un un ¿Qué?
+SERGIO ALEXANDER MORA NOVOA: Un archivo comprimido.
+SERGIO ALEXANDER MORA NOVOA: Ship.
+SERGIO ALEXANDER MORA NOVOA: Ahí ustedes eh lo extraen y ahí van a encontrar las diferentes clases para que puedan ejecutar eh como les decía en el lenguaje Java esa aplicación.
+SERGIO ALEXANDER MORA NOVOA: Ustedes lo como les vengo diciendo desde el inicio, ustedes lo único que van a hacer es ejecutar la aplicación.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: No van a corregir si ven algún error, no van a ampliar el código.
+SERGIO ALEXANDER MORA NOVOA: ejecutar y hacer las pruebas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, el objeto de prueba es una aplicación de gestión de tareas escrita en Java y entregada por el docente junto con esta guía, que lo van a encontrar en C digital.
+SERGIO ALEXANDER MORA NOVOA: La aplicación se ejecuta de manera local, ¿listo?
+SERGIO ALEXANDER MORA NOVOA: Importante también que lo tengan en cuenta.
+SERGIO ALEXANDER MORA NOVOA: No cuenta con bases de datos, eh servidores externos ni servicios de terceros.
+SERGIO ALEXANDER MORA NOVOA: Las tareas se mantienen en memoria mediante una lista.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todo lo vamos a ejecutar directamente por la terminal y todo va a quedar ahí almacenado dentro de la ejecución.
+SERGIO ALEXANDER MORA NOVOA: Si cerramos la ejecución, pues esa información se va a perder, no hay bases de datos.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Código asignado por el docente.
+SERGIO ALEXANDER MORA NOVOA: El grupo no desarrolla la aplicación, vuelve y juega pilas.
+SERGIO ALEXANDER MORA NOVOA: Con esa parte ustedes no van a desarrollar nada ni van a modificar nada dentro del código.
+SERGIO ALEXANDER MORA NOVOA: Simplemente vamos a ejecutar.
+SERGIO ALEXANDER MORA NOVOA: El docente entrega el código fuente, que ese código cuenta con tres clases, la clase tarea, la clase gestor de tareas y la clase app.
+00:40:00
+SERGIO ALEXANDER MORA NOVOA: Esas tres clases son las que van a encontrar dentro del comprimido y la idea es que la puedan ejecutar en algún eh en un ID junto con esta guía.
+SERGIO ALEXANDER MORA NOVOA: Y ese código es el objeto de prueba.
+SERGIO ALEXANDER MORA NOVOA: La aplicación entregada contiene defectos.
+SERGIO ALEXANDER MORA NOVOA: La idea es que ustedes tengan la posibilidad de encontrarlos.
+SERGIO ALEXANDER MORA NOVOA: documentarlos y clasificarlos.
+SERGIO ALEXANDER MORA NOVOA: E y ese es el propósito del proyecto, que ustedes puedan encontrar esos defectos, esos errores que puede llegar a tener el el código.
+SERGIO ALEXANDER MORA NOVOA: El trabajo evalúa las competencias de prueba, no las de desarrollo.
+SERGIO ALEXANDER MORA NOVOA: Acá vuelve y se especifica.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Requisitos para la etapa cuatro.
+SERGIO ALEXANDER MORA NOVOA: El código entregado por el docente incluye el método de validación sobre el cual se realiza el análisis de Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: El método que ustedes van a van a van a evaluar es validar tarea de la clase gestor tareas.
+SERGIO ALEXANDER MORA NOVOA: No es necesario analizar la totalidad del programa.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahorita cuando les explique esa prueba de caja blanca, ustedes no van a analizar todas las clases y todo el código.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque las pruebas de Caja Blanca hacen referencia al análisis puntual de la codificación de las condiciones del método que yo tengo, cómo lo tengo construido y demás.
+SERGIO ALEXANDER MORA NOVOA: Pero entonces no la idea es que no analicen toda la aplicación porque pues nos vamos a tardar mucho tiempo, sino solo se van a enfocar en un método que es el método validar tarea, que lo vamos a encontrar en la clase gestor de tareas.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ese es el único método que van a evaluar para eh para las pruebas de Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: No van a evaluar nada más, pero ahorita más adelante lo vamos a estar hablando.
+SERGIO ALEXANDER MORA NOVOA: Entonces, estos son los diferentes campos que vamos a encontrar al momento de ejecutar el programa.
+SERGIO ALEXANDER MORA NOVOA: tenemos o qué nos va a pedir ese gestor de tareas, un ID que es de tipo entero.
+SERGIO ALEXANDER MORA NOVOA: La regla de validación es asignado por la aplicación, debe ser único y mayor que cero.
+SERGIO ALEXANDER MORA NOVOA: Ejemplo, pues el valor de un vamos a contar con un título que va a ser de tipo texto.
+SERGIO ALEXANDER MORA NOVOA: La regla de validación es obligatorio no puede estar vacío y la longitud máxima es de 50 caracteres.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, entregar proyecto.
+SERGIO ALEXANDER MORA NOVOA: Una descripción también es de tipo texto.
+SERGIO ALEXANDER MORA NOVOA: Las reglas de validación es opcional, no es obligatoria la descripción y la longitud máxima es de 200 caracteres.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, finalizar documentación.
+SERGIO ALEXANDER MORA NOVOA: Prioridad de texto, regla de validación obligatorio y solo admite baja, media o alta.
+SERGIO ALEXANDER MORA NOVOA: No podemos poner otras opciones diferentes, por ejemplo, alta.
+SERGIO ALEXANDER MORA NOVOA: El estado tipo texto.
+SERGIO ALEXANDER MORA NOVOA: Este sí es obligatorio y solo admite los siguientes valores, pendiente en proceso o completada.
+SERGIO ALEXANDER MORA NOVOA: y el valor inicial debe ser pendiente, por ejemplo, pendiente.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por defecto ya debe debería tener el valor de pendiente.
+SERGIO ALEXANDER MORA NOVOA: Y una fecha límite que es de tipo fecha es obligatoria y en formato año, mes y día y debe corresponder a una fecha existente, por ejemplo, el 20 de septiembre del 2026. Y acá pues está los ejemplos de la salida,
+SERGIO ALEXANDER MORA NOVOA: el ID1, eh el título, la descripción prioridad de estado.
+SERGIO ALEXANDER MORA NOVOA: Esta ser la salida que nos debería generar en la terminal al momento en el cual ejecutamos el proyecto e ingresamos estos valores.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué operaciones nosotros podemos realizar dentro de esa aplicación?
+SERGIO ALEXANDER MORA NOVOA: Entonces, podemos crear una tarea.
+SERGIO ALEXANDER MORA NOVOA: Cuando yo le doy a la opción crear tarea, las entradas que me va a solicitar es título, escripción, prioridad y fecha límite.
+SERGIO ALEXANDER MORA NOVOA: Y aquí, ¿cuál es el comportamiento esperado?
+SERGIO ALEXANDER MORA NOVOA: Se validan los datos, asigna un identificador único, establece el estado en estado pendiente y registra la tarea.
+SERGIO ALEXANDER MORA NOVOA: Si algún dato es inválido, la idea es que se informe el error y no cree la tarea.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, si en la fecha yo ingreso datos, no año, mes y día, sino día, mes y año, que se genere un error.
+SERGIO ALEXANDER MORA NOVOA: O por ejemplo, si en el título yo ingreso números que me diga, "Bueno, no son correctos esos valores y que genere un alerta y no se crea la tarea. Consultar tarea,
+SERGIO ALEXANDER MORA NOVOA: identificador de la tarea o ninguno para listar todas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, muestra los datos de la tarea solicitada.
+SERGIO ALEXANDER MORA NOVOA: Si el identificador no corresponde a ninguna tarea, informar que la tarea no existe.
+SERGIO ALEXANDER MORA NOVOA: Esto es lo que debería hacer el sistema, ¿no?
+SERGIO ALEXANDER MORA NOVOA: No sabemos si lo hace o no.
+SERGIO ALEXANDER MORA NOVOA: Hay que ejecutar el programa.
+SERGIO ALEXANDER MORA NOVOA: Actualizar tarea, identificador y los datos que se desean modificar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, valida los nuevos datos y actualiza la tarea.
+SERGIO ALEXANDER MORA NOVOA: No permite actualizar una tarea inexistente.
+SERGIO ALEXANDER MORA NOVOA: Completar tarea.
+SERGIO ALEXANDER MORA NOVOA: Eh, la entrada es el identificador de la tarea y el comportamiento esperadas cambia el estado de la tarea completada.
+SERGIO ALEXANDER MORA NOVOA: Si la tarea ya se encontraba completada, informa la situación sin alterar el registro.
+00:45:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, la tarea ya se encuentra completada.
+SERGIO ALEXANDER MORA NOVOA: Y por último, eliminar tarea.
+SERGIO ALEXANDER MORA NOVOA: También por medio del identificador accedemos a ello.
+SERGIO ALEXANDER MORA NOVOA: Y el comportamiento es elimina la tarea indicada y no permite eliminar una tarea inexistente.
+SERGIO ALEXANDER MORA NOVOA: Y acá tenemos las reglas de negocio sobre las cuales ustedes van a estar evaluando eh el programa.
+SERGIO ALEXANDER MORA NOVOA: Entonces, el título es obligatorio, no puede estar vacío y admite un máximo de 50 caracteres.
+SERGIO ALEXANDER MORA NOVOA: La prioridad solo admite los valores baja, media o alta.
+SERGIO ALEXANDER MORA NOVOA: El estado solo admite los valores pendiente en proceso completada.
+SERGIO ALEXANDER MORA NOVOA: La fecha límite debe corresponder a una fecha existente en formato año, mes y día.
+SERGIO ALEXANDER MORA NOVOA: No se puede consultar, actualizar, completar ni eliminar una tarea inexistente y una tarea ya completada no vuelve a completarse.
+SERGIO ALEXANDER MORA NOVOA: La aplicación informa la situación.
+SERGIO ALEXANDER MORA NOVOA: Esto es en cuanto a la aplicación que van a estar evaluando.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Hay alguna pregunta?
+SERGIO ALEXANDER MORA NOVOA: ¿Va quedando todo claro?
+SERGIO ALEXANDER MORA NOVOA: Samuel, todo bien.
+SERGIO ALEXANDER MORA NOVOA: Elian también.
+SERGIO ALEXANDER MORA NOVOA: Kevin, Julio.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eso es puntualmente el programa que vamos a ejecutar.
+SERGIO ALEXANDER MORA NOVOA: Ahora sí, vamos a ver la pas la la etapa de pruebas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, yo ya entré al programa y lo empiezo a ejecutar y a validar pruebas.
+SERGIO ALEXANDER MORA NOVOA: Lo primero que vamos a hacer es las pruebas funcionales.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué son las pruebas funcionales?
+SERGIO ALEXANDER MORA NOVOA: La idea es que podamos verificar que cada funcionalidad de la aplicación cumpla con lo esperado.
+SERGIO ALEXANDER MORA NOVOA: En esta primera etapa, el estudiante todavía no busca romper el sistema.
+SERGIO ALEXANDER MORA NOVOA: Pilas con eso.
+SERGIO ALEXANDER MORA NOVOA: No vamos a meter valores muy exagerados, no.
+SERGIO ALEXANDER MORA NOVOA: La idea es que podamos comprobar que utilizando solo datos correctos, la aplicación hace aquello para la cual fue construida.
+SERGIO ALEXANDER MORA NOVOA: O sea, que me genere los valores que debería debería mostrar, que acá está el comportamiento esperado, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: En la tablita.
+SERGIO ALEXANDER MORA NOVOA: Entonces, casos mínimos exigidos como mínimo deben completar los siguientes casos eh que el grupo puede ampliar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esta tablita ustedes la idea es que la puedan utilizar en el en el documento que me van a generar al final y acá la idea es que me documenten esas pruebas que realizaron y cuál fue el resultado.
+SERGIO ALEXANDER MORA NOVOA: Entonces, por ejemplo, prueba funcional número uno, ese es el identificador.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué probaron ustedes?
+SERGIO ALEXANDER MORA NOVOA: Crear una tarea, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: que es una de las funcionalidades de las operaciones que tenemos acá al inicio, crear tarea.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿qué debe hacer la creación de tarea?
+SERGIO ALEXANDER MORA NOVOA: Me validar los datos, asignar un identificador, todo esto que dice acá lo debemos validar.
+SERGIO ALEXANDER MORA NOVOA: Eso es lo que debería ser.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ponemos un título, una descripción, prior y fecha límite normal según el formato que se que se presentó en la parte superior y lo ejecutamos.
+SERGIO ALEXANDER MORA NOVOA: Y acá vemos los resultados esperados.
+SERGIO ALEXANDER MORA NOVOA: Se creó la tarea, no se creó la tarea pasó al momento de tratar de crear una tarea válida.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Prueba funcional dos, consultar una tarea.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si ya tengo una tarea creada, si la puedo consultar, ¿cuál es el resultado que me genera al consultar esa tarea?
+SERGIO ALEXANDER MORA NOVOA: Actualizar tarea.
+SERGIO ALEXANDER MORA NOVOA: Lo mismo.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué pasa si yo le doy a actualizar a una tarea?
+SERGIO ALEXANDER MORA NOVOA: completar tarea, que eso si le doy completar una tarea y eliminar tarea.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué sucede cuando yo trato de eliminar una tarea?
+SERGIO ALEXANDER MORA NOVOA: Estos son como le como dice acá son unos eh casos de ejemplo.
+SERGIO ALEXANDER MORA NOVOA: Pueden utilizar estos cinco si ustedes quieren hacer y ampliar la cantidad de pruebas funcionales.
+SERGIO ALEXANDER MORA NOVOA: Perfecto, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Lo podemos hacer teniendo en cuenta que acá solo estamos probando la funcionalidad, lo que debe hacer el sistema.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Acá no vamos a a poner valores que no son no los valores correctos.
+SERGIO ALEXANDER MORA NOVOA: y si realmente se creó la tarea o no o bueno, o la consulta o actualización y demás.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo le casos de prueba funcionales?
+SERGIO ALEXANDER MORA NOVOA: Revisar la especificación de la operación que se va a aprobar, sección 3.3, que es la que les presentaba acá.
+SERGIO ALEXANDER MORA NOVOA: Acá está el comportamiento esperado.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bajo esa tablita que está acá, ustedes van a verificar si realmente eh ese resultado es el esperado o no.
+SERGIO ALEXANDER MORA NOVOA: Si el resultado esperado es el correcto, entonces se creó la tarea de manera correcta.
+SERGIO ALEXANDER MORA NOVOA: Definir los datos de entrada válidos que se utilizarán.
+SERGIO ALEXANDER MORA NOVOA: En esta etapa se trabajan únicamente con datos correctos.
+SERGIO ALEXANDER MORA NOVOA: Esquir los pasos de manera eh que cualquier persona pueda repetir la pra exactamente igual.
+SERGIO ALEXANDER MORA NOVOA: Un caso que no pueda repetirse no sirve como evidencia.
+SERGIO ALEXANDER MORA NOVOA: Pilas con eso.
+SERGIO ALEXANDER MORA NOVOA: Reactar el resultado esperado antes de ejecutar la prueba.
+SERGIO ALEXANDER MORA NOVOA: Si se si se escribe después, se corre el riesgo de aceptar como correcto aquello que la aplicación devolvió.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh como es un resultado esperado acá, perdón, yo les estaba diciendo como resultado, así me confundí, es lo que esperamos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, crear tarea valida.
+SERGIO ALEXANDER MORA NOVOA: Acá lo que esperaríamos sería que se validan los datos, que se asigna un identificador único, que se establece el estado dependiente y así sucesivamente.
+SERGIO ALEXANDER MORA NOVOA: Eso es el resultado esperado.
+SERGIO ALEXANDER MORA NOVOA: Y ya después acá en la tabla inferior es donde vamos a poner finalmente qué pasó.
+00:50:00
+SERGIO ALEXANDER MORA NOVOA: Ejecutar el caso.
+SERGIO ALEXANDER MORA NOVOA: Registrar el resultado obtenido tal como se presentó y capturar la evidencia en ese momento.
+SERGIO ALEXANDER MORA NOVOA: Determinar el estado de la prueba.
+SERGIO ALEXANDER MORA NOVOA: Aprobado, si es el resultado obtenido, consigue con el esperado o fallida.
+SERGIO ALEXANDER MORA NOVOA: En caso contrario, una prueba fallida no es un error del estudiante, es un hallazgo del proyecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, tengamos en cuenta eso.
+SERGIO ALEXANDER MORA NOVOA: Si nos damos cuenta que de pronto el resultado esperado es diferente a lo que nos generó la ejecución, no nos asustemos y no piensen que es que les está quedando mal, no, todo lo contrario.
+SERGIO ALEXANDER MORA NOVOA: Se están dando cuenta que hay un error en el código y la idea es que lo podamos documentar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá lo único que vamos a detallar es el resultado esperado, cómo es que debería comportarse la aplicación en estos casos de de estas funcionalidades.
+SERGIO ALEXANDER MORA NOVOA: Ahora sí, la planilla de registros.
+SERGIO ALEXANDER MORA NOVOA: Cada caso funcional debe registrarse con los ocho campos de la siguiente plantilla.
+SERGIO ALEXANDER MORA NOVOA: Se presentan tres filas a modo ejemplo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la prueba funcional número uno, que era la que teníamos acá, crear tarea, y los datos de entrada, ¿qué vamos a ingresar?
+SERGIO ALEXANDER MORA NOVOA: Entonces acá vamos a ponerlo los datos que pusimos de entrada, por ejemplo, título, entregar proyecto, prioridad alta y la fecha límite el 20 de septiembre del 2026. ¿Cuáles son los pasos para poder ejecutar ese esa creación de la tarea?
+SERGIO ALEXANDER MORA NOVOA: Primero, iniciar la aplicación.
+SERGIO ALEXANDER MORA NOVOA: Segundo, seleccionar la opción de crear tarea.
+SERGIO ALEXANDER MORA NOVOA: Y eh tercero, ingresar los datos y cuarto, confirmar.
+SERGIO ALEXANDER MORA NOVOA: Ese es el paso a paso que yo debo realizar para crear esa tarea.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es el resultado esperado?
+SERGIO ALEXANDER MORA NOVOA: La tarea se crea con un identificador asignado y el estado pendiente, que era lo que nos decía en la parte superior.
+SERGIO ALEXANDER MORA NOVOA: Ahora sí, acá resultados obtenidos.
+SERGIO ALEXANDER MORA NOVOA: La crea se la la perdón, la crea la tarea se creó con un identificador y estaba perdiente.
+SERGIO ALEXANDER MORA NOVOA: O por el contrario, la tarea se creó con un identificador eh tal vez que no era consecutivo y el estadio y el estado está en aprobado, por ejemplo, o completado, más bien, o aprobado.
+SERGIO ALEXANDER MORA NOVOA: Completado.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí en ese caso ya comparamos.
+SERGIO ALEXANDER MORA NOVOA: Bueno, el resultado esperado es igual al obtenido.
+SERGIO ALEXANDER MORA NOVOA: Si sí, el estado sería aprobado.
+SERGIO ALEXANDER MORA NOVOA: Y acá colocamos aprueba.
+SERGIO ALEXANDER MORA NOVOA: Pero si el resultado obtenido es diferente al resultado esperado, acá ponemos prueba fallida o bueno, estado fallida.
+SERGIO ALEXANDER MORA NOVOA: Y acá ponemos una eh pequeña evidencia, una foto pequeñita, una captura de pantalla del resultado que nos generó, que en ese caso pues sería un resultado si es aprobada pues lo mismo que nos dice acá, si es fallida pues lo que nos diga acá en el resultado obtenido.
+SERGIO ALEXANDER MORA NOVOA: Y así sucesivamente con las diferentes pruebas que realicen.
+SERGIO ALEXANDER MORA NOVOA: En este caso, por ejemplo, consultar tarea, completar tarea, eh, con esas tres.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Acá pues se pusieron estas tres ejemplos, pero la idea es que de acuerdo a las diferentes pruebas que que realicen, pues completemos esta tabla de registros.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Esto sería en cuanto a esas pruebas funcionales.
+SERGIO ALEXANDER MORA NOVOA: ¿Está todo claro?
+SERGIO ALEXANDER MORA NOVOA: ¿Hay alguna pregunta?
+SERGIO ALEXANDER MORA NOVOA: Esas son las pruebas funcionales, probar y y verificar que el programa realmente haga lo que debe hacer o no, porque acá también si si no lo hace, pues ahí nos estamos dando cuenta y ya podemos entrar a a evaluar ya en otro momento cómo
+SERGIO ALEXANDER MORA NOVOA: corregirlo, pero principalmente es esta documentación que podamos tener este soporte y decir, "Mire, hicimos estas pruebas y encontramos estos errores." ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, hasta acá todo okay.
+SERGIO ALEXANDER MORA NOVOA: Listos.
+SERGIO ALEXANDER MORA NOVOA: Pasamos a la segunda etapa, pruebas de caja negra.
+SERGIO ALEXANDER MORA NOVOA: En este caso, las pruebas de caja negra, e ustedes no van a considerar cómo está construida internamente la aplicación, no vamos a ver nada del código.
+SERGIO ALEXANDER MORA NOVOA: La idea es que podamos observar como una caja cerrada, por eso se dice caja negra.
+SERGIO ALEXANDER MORA NOVOA: Introducimos datos, obtenemos respuestas.
+SERGIO ALEXANDER MORA NOVOA: y verificamos si esas respuestas corresponden a la regla a lo que las reglas de negocio establecen.
+SERGIO ALEXANDER MORA NOVOA: El foco se desplaza hacia las entradas salidas y las reglas de negocio y el comportamiento esperado.
+SERGIO ALEXANDER MORA NOVOA: A diferencia de la etapa anterior de las pruebas funcionales, aquí sí se busca deliberadamente el error.
+SERGIO ALEXANDER MORA NOVOA: Acá la idea es que sí podamos poner e posibles errores que pueden generarse al momento de ejecutar el programa.
+SERGIO ALEXANDER MORA NOVOA: Entonces, se prueban datos inválidos, campos vacíos, identificadores inexistentes y valores fuera de lo permitido.
+SERGIO ALEXANDER MORA NOVOA: Entonces acá cuando hablamos de las reglas de negocio, recordemos que las reglas de negocio las encontramos acá en la parte superior.
+SERGIO ALEXANDER MORA NOVOA: Ah, se me perdieron, se me perdieron.
+SERGIO ALEXANDER MORA NOVOA: Ah, acá están las reglas de negocio.
+SERGIO ALEXANDER MORA NOVOA: Entonces, siempre que me diga las reglas de negocio, se van a remitir a este punto 3.4 para variarlas.
+00:55:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, 5.1, ejemplo del caso de caja negra, caso creación de una tarea con el título vacío, porque sí me pide un título, pero por ejemplo, ¿qué pasa si está vacío?
+SERGIO ALEXANDER MORA NOVOA: Si yo pongo el título y solo coloco unas comillas vacías.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea es que se pueda generar un resultado esperado que diga error, el título es obligatorio, que no deje pasar de ahí.
+SERGIO ALEXANDER MORA NOVOA: Eso es lo que debería hacer, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero si me deja almacenar una tarea en campo vacío, bueno, ahí ya estaríamos fallando.
+SERGIO ALEXANDER MORA NOVOA: Entonces, obsérvese que el resultado esperado no es la aplicación falla, sino un comportamiento concreto y verificable.
+SERGIO ALEXANDER MORA NOVOA: La aplicación debe rechazar la operación e informar el motivo.
+SERGIO ALEXANDER MORA NOVOA: Eso es lo que debería hacer el el programa, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Pero caso contrario que finalmente me me diga tarea creada con el título vacío, pues ahí ya tendríamos un jazz.
+SERGIO ALEXANDER MORA NOVOA: Héctor, en ese ejemplo se registraron tres pruebas, pero debemos registrar la totalidad de pruebas.
+SERGIO ALEXANDER MORA NOVOA: Sí, Héctor, la idea es que puedan registrar la totalidad de pruebas que que realizaron en la anterior, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: En las funcionales.
+SERGIO ALEXANDER MORA NOVOA: Si acá solo se pusieron tres, pero la idea es todos los que ustedes hagan acá.
+SERGIO ALEXANDER MORA NOVOA: eh que mínimo son cinco eh de cada uno pues puedan determinar si es aprueba o fallu listo.
+SERGIO ALEXANDER MORA NOVOA: Bueno, cantidad y cobertura.
+SERGIO ALEXANDER MORA NOVOA: Entonces, el grupo de diseñar y ejecutar entre 10 y 15, ustedes eligen casos de prueba de caja negra distribuidos entre las cinco operaciones.
+SERGIO ALEXANDER MORA NOVOA: Entonces, miren, ya tienen cinco operaciones y con cada una pueden hacer diferentes tipos de de pruebas, muchas, muchas pruebas.
+SERGIO ALEXANDER MORA NOVOA: La idea es que puedan hacer por lo menos entre 10 y 15. Los casos deben cubrir como mínimo datos válidos en cada una de las cinco operaciones, campos obligatorios vacíos o compuestos únicamente por espacios.
+SERGIO ALEXANDER MORA NOVOA: valores no admitidos en prioridad y en estado.
+SERGIO ALEXANDER MORA NOVOA: Fechas con formato incorrecto inexistentes.
+SERGIO ALEXANDER MORA NOVOA: Identificadores que no corresponden a ninguna tarea.
+SERGIO ALEXANDER MORA NOVOA: está registrada.
+SERGIO ALEXANDER MORA NOVOA: Intento de completar una tarea que ya se encuentra completada.
+SERGIO ALEXANDER MORA NOVOA: Miren que acá también ya está muy detalladito qué tipo de e de pruebas pueden llegar a realizar.
+SERGIO ALEXANDER MORA NOVOA: Y acá esta es la plantilla que ustedes van a diligenciar cuando hagan esa esa esas pruebas de caja negra.
+SERGIO ALEXANDER MORA NOVOA: Entonces, cada caso se documenta en la siguiente plantilla.
+SERGIO ALEXANDER MORA NOVOA: Los 10 casos presentados constituyen un punto de partida que el grupo puede completar hasta alcanzar el número o exigido.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, acá hay acá hay un ejemplo de 10. Ustedes pueden incluso utilizar estos mismos 10 o bueno, otros diferentes o completar 15, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh acá tenemos un ID, caja negra número uno, la funcionalidad que vamos a probar, crear tarea.
+SERGIO ALEXANDER MORA NOVOA: Miren que pueden hacer varios varias pruebas de una misma funcionalidad.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, acá también tenemos quear tarea.
+SERGIO ALEXANDER MORA NOVOA: Entrada, todos los datos válidos.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Si todos los datos válidos, el resultado esperado es que la tarea se cree de manera correcta.
+SERGIO ALEXANDER MORA NOVOA: Lo mismo que hacíamos con el anterior.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es el resultado obtenido?
+SERGIO ALEXANDER MORA NOVOA: Entonces, el resultado obtenido es se creó la tarea correctamente, no se creó.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué pasó?
+SERGIO ALEXANDER MORA NOVOA: Acá describimos qué sucedió.
+SERGIO ALEXANDER MORA NOVOA: El estado aprobado fallida y una pequeña captura de pantalla del resultado.
+SERGIO ALEXANDER MORA NOVOA: Ahora pasamos a la segunda.
+SERGIO ALEXANDER MORA NOVOA: Miren, también con crear tarea.
+SERGIO ALEXANDER MORA NOVOA: En este caso, los datos que vamos a poner es todo eh vacío, unas comillas vacío, no vamos a poner nada.
+SERGIO ALEXANDER MORA NOVOA: El resultado esperado es error.
+SERGIO ALEXANDER MORA NOVOA: El título es obligatorio.
+SERGIO ALEXANDER MORA NOVOA: El resultado obtenido es, por ejemplo, me dejó crear la tarea.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la la tarea se creó.
+SERGIO ALEXANDER MORA NOVOA: El estado es fallida porque no debería dejar crear la tarea y en evidencia otra pequeña captura de pantalla.
+SERGIO ALEXANDER MORA NOVOA: Eso es lo que deben realizar de acuerdo a cada una de las funcionalidades que puedan eh llegar a realizar las pruebas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, acá hay un ejemplo de 10. lo mismo.
+SERGIO ALEXANDER MORA NOVOA: Ustedes pueden eh utilizar estas 10 o elegir otras, cambiarlas o ampliarlas también, no hay ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Y estos son las pruebas de caja negra.
+SERGIO ALEXANDER MORA NOVOA: No sé si hay alguna pregunta.
+SERGIO ALEXANDER MORA NOVOA: Todo claro por ahora.
+SERGIO ALEXANDER MORA NOVOA: Bueno, por acá hay una pregunta.
+JUAN DAVID CANGREJO QUINTERO: por el momento.
+SERGIO ALEXANDER MORA NOVOA: Didier, gracias, Didier.
+DIDIER CHÁVEZ GONZÁLEZ: Eh, profe, buenas tardes.
+SERGIO ALEXANDER MORA NOVOA: Hola, buenas noches.
+SERGIO ALEXANDER MORA NOVOA: Ya
+DIDIER CHÁVEZ GONZÁLEZ: Perdón, buenas noches.
+DIDIER CHÁVEZ GONZÁLEZ: Perdóname,
+SERGIO ALEXANDER MORA NOVOA: noches,
+DIDIER CHÁVEZ GONZÁLEZ: profe, lo que pasa es que no alcancé a llegar a tiempo para la clase.
+DIDIER CHÁVEZ GONZÁLEZ: Solo quiero una pregunta.
+DIDIER CHÁVEZ GONZÁLEZ: Este este trabajo lo podemos hacer,
+SERGIO ALEXANDER MORA NOVOA: señor.
+DIDIER CHÁVEZ GONZÁLEZ: digamos, el sábado o primero hay que pasar todos los pasos del quiz, parcial dos y ahí sí es de
+SERGIO ALEXANDER MORA NOVOA: Eh,
+DIDIER CHÁVEZ GONZÁLEZ: acá.
+SERGIO ALEXANDER MORA NOVOA: esto ahorita se los voy a dejar en la plataforma y ya lo pueden mirar de una vez.
+SERGIO ALEXANDER MORA NOVOA: Tan pronto lo dej en la plataforma, ya lo pueden visualizar.
+DIDIER CHÁVEZ GONZÁLEZ: Okay, perfecto, profe.
+SERGIO ALEXANDER MORA NOVOA: Sí, no,
+DIDIER CHÁVEZ GONZÁLEZ: Gracias.
+01:00:00
+SERGIO ALEXANDER MORA NOVOA: ahorita igual les explico qué tienen que hacer para poder verla, porque sí tienen que hacer un un pasito antes de de poder visualizarla, pero en cuanto a actividades evaluativas no no Yeah.
+SERGIO ALEXANDER MORA NOVOA: que presentar nada antes,
+DIDIER CHÁVEZ GONZÁLEZ: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: la pueden mirar de manera directa.
+DIDIER CHÁVEZ GONZÁLEZ: Okay, gracias.
+SERGIO ALEXANDER MORA NOVOA: Vale, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todo claro con caja negra.
+SERGIO ALEXANDER MORA NOVOA: Mire, ya sabemos y ya conocemos dos tipos de prueba.
+SERGIO ALEXANDER MORA NOVOA: Eh, listo,
+JUAN DAVID CANGREJO QUINTERO: Senor.
+SERGIO ALEXANDER MORA NOVOA: listo.
+SERGIO ALEXANDER MORA NOVOA: Clarito.
+SERGIO ALEXANDER MORA NOVOA: Pruebas funcionales y pruebas de caja negra, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: ¿O hay alguna pregunta?
+JUAN DAVID CANGREJO QUINTERO: Por mi parte, No.
+SERGIO ALEXANDER MORA NOVOA: Okay, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, continuamos con la siguiente etapa.
+SERGIO ALEXANDER MORA NOVOA: Etapa tres, análisis de valores límites.
+SERGIO ALEXANDER MORA NOVOA: En este caso, la experiencia muestra que los defectos se concentran en las fronteras.
+SERGIO ALEXANDER MORA NOVOA: suele suceder mucho en el valor máximo permitido, en el que lo excede por una unidad, en el mínimo y en el que queda justo por debajo.
+SERGIO ALEXANDER MORA NOVOA: El análisis de valores límites aprovecha esa observación y concentra el esfuerzo de pruebas precisamente allí.
+SERGIO ALEXANDER MORA NOVOA: Esta técnica complementa las pruebas de caja negra de la etapa anterior, no la reemplaza.
+SERGIO ALEXANDER MORA NOVOA: Importante tener eso en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá tenemos un ejemplo puntual.
+SERGIO ALEXANDER MORA NOVOA: Ay, el título debe admitir un máximo de 50 caracteres, que lo veíamos en la parte de acá donde dice los campos de la tarea, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Que nos dice longitud máxima, 50 caracteres.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya sabemos que el campo máximo son 50. Y lo que nos interesaría probar es primero uno menos, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: que el límite que sería 49 caracteres debería ser válido porque está justo debajo del límite y no debería tener ningún problema, pero igual yo hago la prueba porque qué tal que no me funcione es porque algo está fallando.
+SERGIO ALEXANDER MORA NOVOA: Lo hago después justamente con el límite.
+SERGIO ALEXANDER MORA NOVOA: Si el límite son 50 caracteres, voy a poner 50 caracteres exactamente en el límite debería ser válido.
+SERGIO ALEXANDER MORA NOVOA: Exactamente en el límite debería ser válido.
+SERGIO ALEXANDER MORA NOVOA: Entonces no me debería generar ningún problema.
+SERGIO ALEXANDER MORA NOVOA: Si me genera algún problema, pues tenemos problemas.
+SERGIO ALEXANDER MORA NOVOA: y uno más de el límite, que en este caso sería 51. Ese ya debería ser inválido.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque se está superando por uno eh la capacidad del límite.
+SERGIO ALEXANDER MORA NOVOA: En ese caso, ese valor me debería generar inválido y no debería yo poder crear un un título con 51 caracteres.
+SERGIO ALEXANDER MORA NOVOA: Debería ser así, pero pues justamente esas son las pruebas que vamos a realizar.
+SERGIO ALEXANDER MORA NOVOA: y de manera análoga el identificador de una tarea.
+SERGIO ALEXANDER MORA NOVOA: Entonces, e como sabemos el número permitido pues debería iniciar en uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces, coloco el -1.
+SERGIO ALEXANDER MORA NOVOA: fuera del dominio permitido debería ser inválido ese identificador.
+SERGIO ALEXANDER MORA NOVOA: El cero es anterior al primer valor válido.
+SERGIO ALEXANDER MORA NOVOA: Tampoco podemos tener un identificador.
+SERGIO ALEXANDER MORA NOVOA: de cero.
+SERGIO ALEXANDER MORA NOVOA: El uno debería ser válido, primer identificador posible.
+SERGIO ALEXANDER MORA NOVOA: Y el valor 999, si el identificador corresponde a una tarea que sí se registró, si tenemos 99 999 tareas registradas, pues debería dejarme ese límite.
+SERGIO ALEXANDER MORA NOVOA: Entonces, debería ser válido.
+SERGIO ALEXANDER MORA NOVOA: Entonces esas son las pruebas de valores límites.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué deben hacer ustedes?
+SERGIO ALEXANDER MORA NOVOA: Identificar los campos o parámetros que tengan restricciones de longitud, rango, cantidad, valor mínimo o valor máximo.
+SERGIO ALEXANDER MORA NOVOA: Determinar para cada restricción cuál es la frontera exacta.
+SERGIO ALEXANDER MORA NOVOA: Diseñar los casos correspondientes a los tres valores claves de cada frontera, el inmediatamente inferior, el que coincide con el límite y el inmediatamente superior.
+SERGIO ALEXANDER MORA NOVOA: Explicar en cada caso por qué el valor probado constituye un valor límite.
+SERGIO ALEXANDER MORA NOVOA: Y por último, ejecutar los casos y registrar el resultado obtenido junto con su evidencia.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá hay una pequeña tabla de valores límite también, ¿ya?
+SERGIO ALEXANDER MORA NOVOA: Eh, entonces acá hay un ejemplo, por ejemplo, el campo título.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es la restricción del título?
+SERGIO ALEXANDER MORA NOVOA: Longitud de entre 1 y 50 caracteres.
+SERGIO ALEXANDER MORA NOVOA: Entonces, el valor probado, pues el primero que que mostramos en el ejemplo, cero caracteres, porque es un valor límite, se encuentra inmediatamente por debajo del mínimo permitido.
+SERGIO ALEXANDER MORA NOVOA: El resultado esperado, inválido, error del título obligatorio.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál fue el resultado que obtuvimos?
+SERGIO ALEXANDER MORA NOVOA: No, eh me dejó crear ese título vacío.
+SERGIO ALEXANDER MORA NOVOA: Entonces, colocamos acá el resultado que obtuvimos y así sucesivamente con cada uno de los e de los campos que vamos a validar y de acuerdo a la restricción que vayamos identificando.
+SERGIO ALEXANDER MORA NOVOA: Acá les coloqué 2 4 6 8 10 también 10 ejemplos.
+01:05:00
+SERGIO ALEXANDER MORA NOVOA: Bueno, si nos damos cuenta en este caso yo no les propuse, no les tengo acá el la cantidad de casos a evaluar.
+SERGIO ALEXANDER MORA NOVOA: La idea es que hagamos entre 15 y 20, ya que si nos damos cuenta, por ejemplo, en el título ya hicimos cinco, podemos hacer cinco de acuerdo a los diferentes valores.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá sí podemos hacer varios casitos así.
+SERGIO ALEXANDER MORA NOVOA: En para este ejemplo, la idea es que se puedan hacer entre 15 y 20 e 20 que pruebas de valores límite para validar efectivamente si si pues los valores que tenemos ahí son los correctos o no.
+SERGIO ALEXANDER MORA NOVOA: Entonces esta sería la tableta que van a diligenciar para valores límite.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: No sé si hay alguna pregunta.
+SERGIO ALEXANDER MORA NOVOA: Valores límite está claro también.
+ELIAN RODOLFO CASALLAS QUINTERO: Sí, profe, está todo claro.
+SERGIO ALEXANDER MORA NOVOA: Gracias, Elian.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: No hay preguntas.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Y pasamos ya a la última etapa de pruebas, pruebas de Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: en esta última etapa.
+SERGIO ALEXANDER MORA NOVOA: El estudiante abre la caja, analiza el código fuente de la aplicación para determinar qué rutas internas quedaron sin recorrer sin recorrer durante las pruebas anterior, durante las pruebas anteriores, mientras que en la caja negra el foco estaba en lo que la aplicación debía hacer,
+SERGIO ALEXANDER MORA NOVOA: aquí el foco se desplaza hacia como lo hace.
+SERGIO ALEXANDER MORA NOVOA: El código de referencia, el análisis se concentra en el método validar tarea, como ya lo había mencionado anteriormente, que lo vamos a encontrar dentro de la clase gestor tareas.
+SERGIO ALEXANDER MORA NOVOA: está incluido en el código entregado por el docente a modo la de ilustración los cuatro conceptos que se explican a continuación, considérese ese fragmento simplificado más corto que el método real.
+SERGIO ALEXANDER MORA NOVOA: Entonces, digamos que tenemos este método que es el método validar tarea y tenemos eh dos condiciones y eh y vamos a tener un retorno de acuerdo a si se cumple la condición o no.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá tenemos unos conceptos fundamentales.
+SERGIO ALEXANDER MORA NOVOA: Eh, antes de diseñar los casos, el estudiante debe comprender cuatro conceptos.
+SERGIO ALEXANDER MORA NOVOA: La siguiente tabla los explique los eh los ilustros sobre el código anterior.
+SERGIO ALEXANDER MORA NOVOA: Entonces, primero tenemos el primer concepto que es la condición, que es así, yo creo que todos lo tenemos muy claro, que es una expresión que se evalúa como verdadera o falsa.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en el ejemplo validar tarea tenemos e si la tarea punto gap está vacía, pues va a tener un valor, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: O si la prioridad válida es negativa, en este caso también va se va a ejecutar algún tipo de o va a tener un tipo de retorno.
+SERGIO ALEXANDER MORA NOVOA: Acá, ¿cómo se identifica?
+SERGIO ALEXANDER MORA NOVOA: Se busca acá expresión que produzca un valor verdadero o falso, que es pues eh el retorno que se está generando acá.
+SERGIO ALEXANDER MORA NOVOA: Decisión, el punto, el código en el que según una condición la ejecución toma un rumbo u otro.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahí tenemos dos decisiones, los dos if de ese método.
+SERGIO ALEXANDER MORA NOVOA: Entonces si nosotros encontramos un if, un while, un for o un switch, eso va a ser una decisión, ya que cada uno va a estar avalando una condición, no solo el if.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque el while, el while también está evaluando una condición, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Que es la condición hasta donde va a finalizar ese ciclo.
+SERGIO ALEXANDER MORA NOVOA: Lo mismo el FOR.
+SERGIO ALEXANDER MORA NOVOA: El Ford también cuenta con una condición interna que pues se ejecuta tantas veces hasta que llegue a la condición de parada y el switch pues es una condicional múltiple.
+SERGIO ALEXANDER MORA NOVOA: Entonces también son decisiones cada uno de estos em, ¿cómo es que se llama?
+SERGIO ALEXANDER MORA NOVOA: Control de flujo.
+SERGIO ALEXANDER MORA NOVOA: Estas estructuras de control de flujo eh son decisiones que se van tomando dentro de un método.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos una rama, cada una de las salidas posibles de una decisión, la verdadera y la falsa.
+SERGIO ALEXANDER MORA NOVOA: Entonces tenemos cuatro ramas, dos por cada if.
+SERGIO ALEXANDER MORA NOVOA: Se encuentra dos ramas por cada decisión simple.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué dos ramas por cada decisión simple?
+SERGIO ALEXANDER MORA NOVOA: Porque puede que se cumpla o no, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Sí. cumple, pasa algo, si no pasa otra cosa.
+SERGIO ALEXANDER MORA NOVOA: Si esta se cumple, pasa una cosa, si no pasa otra cosa.
+SERGIO ALEXANDER MORA NOVOA: Entonces por eso, por eso cada cada if va a tener dos ramas.
+SERGIO ALEXANDER MORA NOVOA: Y luego tenemos los caminos, una ruta completa desde el inicio hasta el final del método, tres caminos, título vacío, prioridad invalida o ambos datos son correctos.
+SERGIO ALEXANDER MORA NOVOA: Se recorre el método siguiendo las combinaciones posibles de las ramas.
+SERGIO ALEXANDER MORA NOVOA: En este caso, el camino es pues el valor que se va a dar de acuerdo a si se cumple uno, si se cumple el otro o si no se cumple ninguna.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esos son los caminos que se van a ir identificando.
+SERGIO ALEXANDER MORA NOVOA: Identificación de los caminos.
+SERGIO ALEXANDER MORA NOVOA: En el método del ejemplo existen dos decisiones, como ya lo habíamos hace un momento, cada una con dos ramas, lo que da lugar a tres caminos de ejecución posibles.
+01:10:00
+SERGIO ALEXANDER MORA NOVOA: El objetivo consiste en diseñar como mínimo un caso de prueba por cada camino, de modo que ninguna línea del método quede sin ejecutarse.
+SERGIO ALEXANDER MORA NOVOA: Entonces, como nosotros tenemos tres caminos que puede ser o este valor o este valor o este valor, la idea es que podamos validar cada una de esas ejecuciones que justamente se ejecute de manera correcta.
+SERGIO ALEXANDER MORA NOVOA: Entonces el camino uno, el título está vacío, la primera condición verdadera, o sea, esta.
+SERGIO ALEXANDER MORA NOVOA: Si esta se cumple, ¿qué va a pasar?
+SERGIO ALEXANDER MORA NOVOA: Datos de entrada.
+SERGIO ALEXANDER MORA NOVOA: En el caso, el título está vacío y la prioridad es alta.
+SERGIO ALEXANDER MORA NOVOA: El resultado esperado es devuelve false, no evalúa la prioridad.
+SERGIO ALEXANDER MORA NOVOA: Y eh el caso de prueba asociado en este caso es el caso de el caja blanca número uno, se le pone un identificador y así sucesivamente.
+SERGIO ALEXANDER MORA NOVOA: El otro camino que vayamos a evaluar y el otro camino que vayamos a evaluar.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué debe entregar el estudiante?
+SERGIO ALEXANDER MORA NOVOA: El fragmento de código analizado transcrito en el informe, la identificación de las condiciones, decisiones, ramas y los caminos con la tabla correspondiente.
+SERGIO ALEXANDER MORA NOVOA: Un diagrama de flujo sencillo del método analizado puede elaborarse a mano, fotografiarse, lo pueden hacer también en algún tipo de herramienta digital, los casos de prueba derivados de cada camino ejecutados y evidenciados y una comparación breve entre los
+SERGIO ALEXANDER MORA NOVOA: defectos eh detectados mediante caja negra y los defectos encontrados en caja blanca.
+SERGIO ALEXANDER MORA NOVOA: Eso es lo que van a hacer en este último en esta última ejecución de casos de prueba de Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ese sería Caja Blanca.
+SERGIO ALEXANDER MORA NOVOA: ¿Está todo claro?
+SERGIO ALEXANDER MORA NOVOA: ¿Hay alguna pregunta?
+SANTIAGO DAVID CASTRO MEDINA: Eso está claro, profesor.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Con eso terminamos los casos de prueba y ahora viene e la última parte que es registrar los defectos porque bueno, puede que muchas cosas de las que evaluamos acá estén perfectas.
+SERGIO ALEXANDER MORA NOVOA: Vamos a encontrar otras que son errores.
+SERGIO ALEXANDER MORA NOVOA: Entonces, cada prueba que resulte fallida debe originar un registro de defecto.
+SERGIO ALEXANDER MORA NOVOA: El estudiante debe aplicar por qué asignó la severidad indicada a modo de orientación crítica si impide continuar eh utilizando la aplicación.
+SERGIO ALEXANDER MORA NOVOA: Alta si permite registrar los datos quean una regla de negocio, medias si el mensaje most resulta confuso o incompleto y baja si se trata de un aspecto de presentación.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá la idea es que pongamos identificador defecto número uno, ¿cuál es el defecto que encontramos?
+SERGIO ALEXANDER MORA NOVOA: Pasos para reproducirlo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, primero ejecutar la aplicación, crear una tarea, no sé qué, paso a paso para reproducir ese ese fallo, ese defecto.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es el resultado esperado?
+SERGIO ALEXANDER MORA NOVOA: Lo que debería generar ese ese ¿qué?
+SERGIO ALEXANDER MORA NOVOA: Ese efecto encontrado, el resultado obtenido, la severidad, que en este caso sería pues eh crítica.
+SERGIO ALEXANDER MORA NOVOA: alta, media o baja.
+SERGIO ALEXANDER MORA NOVOA: De acuerdo a acá a los criterios que están acá escritos, ponen si es si es crítica o alta o media baja.
+SERGIO ALEXANDER MORA NOVOA: Y el caso donde lo van a encontrar.
+SERGIO ALEXANDER MORA NOVOA: En la columna sube indicarse el caso de prueba que permitió detectar el defecto, por ejemplo, caja negra 5 o caja blanca 2 o fn funcional uno.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá es el caso de prueba donde lo encontramos y hacer una tablita así con todos los defectos que encontremos.
+SERGIO ALEXANDER MORA NOVOA: Si no llegamos a encontrar defectos, pues bueno, acá no varíamos esta tabla, pero si hay algunos defectos y esto sería lo último que van a realizar.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo cómo ven esta actividad?
+SERGIO ALEXANDER MORA NOVOA: Bien, bien, okay, perfecto.
+SERGIO ALEXANDER MORA NOVOA: Como les dije, como super Elian, eso me alegra mucho.
+SERGIO ALEXANDER MORA NOVOA: Esa era la idea que yo tenía, explicarles muy al detalle lo que deben hacer para pues para que hagan un buen trabajo, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y como les decía, realmente compleja no está la actividad.
+SERGIO ALEXANDER MORA NOVOA: Sí está un poquito extensa porque son varias actividades que van a realizar, pero pero creo que a nivel de complejidad está apenas para para realizar y creo que también el tiempo que tienen para realizar la actividad es bastante amplio.
+SERGIO ALEXANDER MORA NOVOA: Entonces creo que todo bien por ahí, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Seguramente les va a ir muy muy bien con esta actividad.
+SERGIO ALEXANDER MORA NOVOA: Excelente, Juan David.
+JUAN DAVID CANGREJO QUINTERO: Una pregunta, usted cuando ya tenga el pasado hecho ya solamente queda enviarlo o usted lo podemos enviar por otro lado para que diga much está bien o está
+SERGIO ALEXANDER MORA NOVOA: Sí,
+JUAN DAVID CANGREJO QUINTERO: mal,
+SERGIO ALEXANDER MORA NOVOA: de pronto con tiempo de anterioridad me envían un correo y me dicen, "Profe, verifique." Pero pues para valiarlo todo,
+SERGIO ALEXANDER MORA NOVOA: todo, todo, todo, sí está un poquito complicado.
+JUAN DAVID CANGREJO QUINTERO: ¿no?
+JUAN DAVID CANGREJO QUINTERO: Cierta duda, cierta que no tengas parte no quedo muy duda.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí.
+01:15:00
+SERGIO ALEXANDER MORA NOVOA: Si llegan a tener alguna inquietud, sí, si llegan a tener alguna inquietud,
+JUAN DAVID CANGREJO QUINTERO: Ah.
+SERGIO ALEXANDER MORA NOVOA: noven en escribirme, me envían un correito, "Profe, mira, tal vez esto." Y claro,
+JUAN DAVID CANGREJO QUINTERO: Ah.
+SERGIO ALEXANDER MORA NOVOA: yo lo yo lo ¿qué?
+SERGIO ALEXANDER MORA NOVOA: lo analizo y les
+JUAN DAVID CANGREJO QUINTERO: Este, vale, gracias.
+SERGIO ALEXANDER MORA NOVOA: comento.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces todo claro por el momento.
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno.
+SERGIO ALEXANDER MORA NOVOA: José Antonio tiene la mano
+JOSE ANTONIO GOMEZ: Profe,
+SERGIO ALEXANDER MORA NOVOA: levantada.
+JOSE ANTONIO GOMEZ: buenas noches, profe.
+JOSE ANTONIO GOMEZ: que estaba mirando y son siempre extensas las pruebas y en 10 minutos pues no sé cómo es que present quiere que le presentemos, o sea, ejecutando el código como tal o ya el trabajo escrito y presentándolo.
+SERGIO ALEXANDER MORA NOVOA: No,
+JOSE ANTONIO GOMEZ: Yeah.
+SERGIO ALEXANDER MORA NOVOA: no, más más bien el trabajo, José, en ese caso, pues, por ejemplo, las tablitas que generaron en cada en cada una de las etapas, por ejemplo, en las funcionales, en las caja negra.
+SERGIO ALEXANDER MORA NOVOA: Entonces, mira, encontramos tantos eh realizamos tantos eh pruebas de caja negra, eh utilizamos esto y esto y bueno, tantos en estado, tantos eston aprobados, tantos fallidos y ya pasamos a la siguiente.
+SERGIO ALEXANDER MORA NOVOA: Así y sobre todo pues la que más me importa que que se enfoquen es en la defectos, que bueno, encontramos tales y tales defectos, debra tal y tal, eh los encontramos en caja negra, en caja blanca, en pru funcionales,
+SERGIO ALEXANDER MORA NOVOA: más en esta tablita.
+SERGIO ALEXANDER MORA NOVOA: Pero si es más de manera como argumentativa, José, y que me puedan contar qué fue lo que encontraron en cuanto a cada una de las
+JOSE ANTONIO GOMEZ: Listo,
+SERGIO ALEXANDER MORA NOVOA: pruebas.
+JOSE ANTONIO GOMEZ: profe.
+JOSE ANTONIO GOMEZ: El video que usted solicita, uno tiene, o sea, puede ir uno hablando o que cada quien, o sea, cada miembro se haga cargo de una parte y ir armando la ela.
+SERGIO ALEXANDER MORA NOVOA: Qué buena pregunta.
+JOSE ANTONIO GOMEZ: Buena pregunta.
+JOSE ANTONIO GOMEZ: M.
+SERGIO ALEXANDER MORA NOVOA: Buena pregunta, José.
+SERGIO ALEXANDER MORA NOVOA: La idea es que todos los integrantes del grupo puedan participar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si están tres personas, pues ahí se dividen.
+SERGIO ALEXANDER MORA NOVOA: Una persona explica una parte, otra otra, otra otra.
+SERGIO ALEXANDER MORA NOVOA: Y si son dos personas, pues lo mismo se viven.
+SERGIO ALEXANDER MORA NOVOA: Pero si la idea es que todos puedan participar también en el video.
+JUAN DAVID CANGREJO QUINTERO: Máximo 10 minutos, ¿cierto, brother?
+JUAN DAVID CANGREJO QUINTERO: entre todos los tres.
+SERGIO ALEXANDER MORA NOVOA: Sí, Juan David, máximo 10 minutos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, y lo más con cortico, o sea, sí, máximo 10 minutos tratar de no pasarnos ahí porque pues se imaginarán la cantidad de videos que debo revisar y más de 10 minutos siento que siempre es un tiempo bastante importante.
+SERGIO ALEXANDER MORA NOVOA: Entonces sí tratemos de manejar máximo 10 minutos.
+SERGIO ALEXANDER MORA NOVOA: Bueno, si se pasa unos segundos, pues claramente no hay ningún problema, pero que no sean muchos minutos.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Sí, porque a veces me ha pasado, "Profe, sí, me pasé 10 segundos y ya no, pues 10 segundos no es mucho, pero sí tratemos de manejar los tiempos que no sean muchos, muchos minutos." ¿Listo José?
+SERGIO ALEXANDER MORA NOVOA: ¿Quedó claro?
+JOSE ANTONIO GOMEZ: Sí, profe, muchas gracias.
+JOSE ANTONIO GOMEZ: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Vale, con mucho gusto.
+SERGIO ALEXANDER MORA NOVOA: Ainer, cuéntanos.
+AIMER JOSE MACIAS CAMPOS: Hola, profe.
+AIMER JOSE MACIAS CAMPOS: Buenas noches, profe.
+AIMER JOSE MACIAS CAMPOS: Respecto a las pruebas de Caja Blanca, pues ya se explicó que eso se va a concentrar en el método de valid.
+AIMER JOSE MACIAS CAMPOS: la tarea, pero quería preguntar cómo se harían exactamente esas pruebas de Caja Blanca.
+AIMER JOSE MACIAS CAMPOS: ¿Nos toca dejar ejecutando el código y irlo revisando o hay alguna forma en específica de hacerla?
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: En este caso, la idea es que puedas validar, por ejemplo, ese método que contiene, qué ciclos o qué condicionales contiene.
+SERGIO ALEXANDER MORA NOVOA: Y esa manera de evaluar, pues bueno, primero las condiciones, después las decisiones, las ramas y los caminos que tiene.
+SERGIO ALEXANDER MORA NOVOA: Y lo que vas a evaluar son sobre todo los caminos, los resultados posibles que yo puedo tener dentro de ese método.
+SERGIO ALEXANDER MORA NOVOA: Por eso se ponía acá este pequeño fragmento de código, el cual tiene tres caminos posibles de acuerdo a cada ejecución que se pueda dar.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ahí la idea es que podamos registrar eh los caminos.
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, el camino uno, para ese ejemplo de este código, ¿cuál sería?
+SERGIO ALEXANDER MORA NOVOA: Este primer if, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Que sería si el título está vacío.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿qué sucede si el título está vacío?
+SERGIO ALEXANDER MORA NOVOA: Bueno, condición que se cumple, el título está vacío, que es la primera condición, sea verdadera.
+SERGIO ALEXANDER MORA NOVOA: Entonces, los datos de entrada sería, pues que el título esté vacío y la prioridad, por ejemplo, alta.
+SERGIO ALEXANDER MORA NOVOA: El resultado esperado devuelve eh false, no se evalúa la prioridad.
+SERGIO ALEXANDER MORA NOVOA: Y eh el caso de prueba asociado sería el caso de caja blanca 01. Y la idea es que podamos hacer esa ejecución dentro de la de la aplicación y después e indicar eh estos casos de
+SERGIO ALEXANDER MORA NOVOA: pruebas que justamente se lograron identificar allí, cuáles se ejecutaron y cuáles se se validaron efectivamente que sí estaban cumpliendo con lo que eh debería ejecutarse.
+SERGIO ALEXANDER MORA NOVOA: en este caso, pues que el que el qué que devuelve falso porque el título estaba vacío y así sucesivamente con las diferentes eh no condiciones, sino los diferentes caminos que va a tener el el ese
+01:20:00
+SERGIO ALEXANDER MORA NOVOA: método.
+AIMER JOSE MACIAS CAMPOS: Vale, listo, profe.
+AIMER JOSE MACIAS CAMPOS: Muchísimas gracias.
+SERGIO ALEXANDER MORA NOVOA: Vale, con mucho gusto.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: ¿Alguna otra pregunta?
+SERGIO ALEXANDER MORA NOVOA: Ninguna.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Bueno, al final vamos a encontrar la parte de los entregables.
+SERGIO ALEXANDER MORA NOVOA: E bueno, acá lo puse la aplicación asignada, pero bueno, acá la aplicación yo soy el que les voy a dar la la aplicación.
+SERGIO ALEXANDER MORA NOVOA: Eh, catálogo de casos de prueba, el documento pues que va a tener todo el análisis de caja blanca, evidencias de ejecución, registro de efectos, informe final y sustentación.
+SERGIO ALEXANDER MORA NOVOA: Básicamente esto es todo lo que ustedes van a hacer y la estructura del informe.
+SERGIO ALEXANDER MORA NOVOA: Entonces esto es lo que debe llevar el informe final.
+SERGIO ALEXANDER MORA NOVOA: Una pequeña portada, introducción, eh descripción de la aplicación.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá habla de las funcionalidades, campo, reglas de validación y formas de ejecución de la aplicación que pues acá de hecho está en este documentos.
+SERGIO ALEXANDER MORA NOVOA: La idea es que lo puedan transcribir objetivos.
+SERGIO ALEXANDER MORA NOVOA: Eh, la idea de estos objetivos más es que los planteen ustedes más que los que yo les propuse acá.
+SERGIO ALEXANDER MORA NOVOA: Entonces, realizar casos de prueba y demás.
+SERGIO ALEXANDER MORA NOVOA: Entonces, plantean los objetivos, uno general y unos específicos.
+SERGIO ALEXANDER MORA NOVOA: estrategias de prueba.
+SERGIO ALEXANDER MORA NOVOA: Después vienen e las pruebas funcionales, caja negra, valores límite, caja blanca en la tabla de los resultados, las evidencias, defectos encontrados, conclusiones y hallazgos y el video, el enlace del video.
+SERGIO ALEXANDER MORA NOVOA: Eso es el el documento, el contenido del documento que me deben entregar.
+SERGIO ALEXANDER MORA NOVOA: La idea es que sea en formato PDF, eh, tipografía, pues areal New Roman de 12 puntos, inter lineado de 1.5 y márgenes de 2.54.
+SERGIO ALEXANDER MORA NOVOA: Normala, pero lo más básico, no vamos a a meterle tanta cosa.
+SERGIO ALEXANDER MORA NOVOA: Eso sí, las evidencias deben ir numeradas y y tituladas, por ejemplo, pues eh capturas de pantalla, el número de la captura de pantalla y, por ejemplo, el resultado de caso de caja negra 05. Las tablas de casos de prueba pueden presentarse en orientación horizontal para facilitar su lectura
+SERGIO ALEXANDER MORA NOVOA: y importantísimo, el informe debe ser de autoridad propia.
+SERGIO ALEXANDER MORA NOVOA: Todo contenido tomado terceros debe citarse conforme el manual e de citación institucional, o sea, las normas AP.
+SERGIO ALEXANDER MORA NOVOA: Acá e documentación y herramientas.
+SERGIO ALEXANDER MORA NOVOA: Y acá vamos a tener la rúbrica de evaluación.
+SERGIO ALEXANDER MORA NOVOA: Entonces, las pruebas funcionales 10%, caja negra 20%, análisis de valores límite 10%, pruebas de caja blanca 10%, ejecución evidencia 10%, identificación y documentación 10%, sustentación 10% y el trabajo en grupo 20%.
+SERGIO ALEXANDER MORA NOVOA: Entonces, esto era lo que yo les decía, que que es importante que lo tengan en cuenta.
+SERGIO ALEXANDER MORA NOVOA: Si eh realizan la actividad de manera individual, pues yo les voy a recibir la actividad, pero entonces este 20% de la nota no lo van a tener listo los que realicen la actividad de manera individual.
+SERGIO ALEXANDER MORA NOVOA: Entonces, para que por favor lo tengamos en cuenta, que si por algún motivo realizan la entrega individual, pues eh van a tener 20% menos en la nota final.
+SERGIO ALEXANDER MORA NOVOA: ¿Listos?
+SERGIO ALEXANDER MORA NOVOA: Listo, listo.
+SERGIO ALEXANDER MORA NOVOA: Eso sería toda la actividad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh recordarles tienen hasta el 3 de enero, pero pues la idea es que como les va a dejar hoy la actividad, pues pueden comenzar pronto a hacerla.
+SERGIO ALEXANDER MORA NOVOA: Tan pronto la vayan haciendo, la pueden ir cargando a la plataforma y en medida de que la vayan cargando, pues yo voy a ir evaluándola para que de esa manera pues ya vayamos teniendo esa nota también al día.
+SERGIO ALEXANDER MORA NOVOA: ¿Listos?
+JUAN DAVID CANGREJO QUINTERO: Buen año, profe.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Listos.
+SERGIO ALEXANDER MORA NOVOA: Listos.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces vamos en lo que nos queda de sesión.
+SERGIO ALEXANDER MORA NOVOA: M. A ver, partecita del tema que tenemos para el día de hoy.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, acá les comparto pantalla y bueno, la idea del día de hoy es hablar acerca de los estándares de programación y calidad del código.
+SERGIO ALEXANDER MORA NOVOA: Entonces, haciendo una breve introducción, recordando que pues hoy en día nos encontramos en una era digital, pues ese software o más bien el desarrollo del software se ha venido transformando en esa columna vertebral de las diferentes áreas que que cubren pues el
+SERGIO ALEXANDER MORA NOVOA: entorno de de ¿qué iba a decir?
+SERGIO ALEXANDER MORA NOVOA: De la vida, pero no.
+SERGIO ALEXANDER MORA NOVOA: Pues de hecho a nivel mundial, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Todas las áreas que encontramos a nivel mundial, llámese economía, administración, salud, educación, todos los entornos, pues encontramos diferentes tipos de software.
+01:25:00
+SERGIO ALEXANDER MORA NOVOA: Entonces, tenemos desde la aplicación bancaria hasta la solicitud de citas médicas.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en el caso puntual en el cual e vemos que el software se convirtió en esa columna vertebral, nos damos cuenta que construir software no ya hoy en día no es simplemente eh la tarea es de que funcione y ya.
+SERGIO ALEXANDER MORA NOVOA: Ya hoy en día eso no es suficiente.
+SERGIO ALEXANDER MORA NOVOA: El verdadero reto que encontramos hoy, sobre todo pues en el ámbito de ingeniería de sistemas, ingeniería de software, es poder desarrollar un sistema con altos estándares de calidad que tengan capacidad de evolucionar, de modificarse de manera muy sencilla,
+SERGIO ALEXANDER MORA NOVOA: que sean eh o se puedan adaptar al cambio y que puedan operar sin ningún tipo de imprevistos.
+SERGIO ALEXANDER MORA NOVOA: Entonces, la idea del día de hoy es analizar un poco acerca de los diferentes modelos internacionales que nos eh indican y que nos dan una guía de esos estándares de calidad que nosotros podemos tener en cuenta al momento de desarrollar un software.
+SERGIO ALEXANDER MORA NOVOA: Entonces, puntualmente eso es lo que vamos a estar hablando en este pequeño rato que nos queda.
+SERGIO ALEXANDER MORA NOVOA: Entonces, como es costumbre en las sesiones, como fue en la en la sesión anterior, les voy a proponer un ejercicio, un enunciado problema.
+SERGIO ALEXANDER MORA NOVOA: La idea es que tratemos de dar respuesta correcta.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, en una empresa de desarrollo, cada programador nombra las variables a su manera, denta según su preferencia y organiza los archivos con criterios propios.
+SERGIO ALEXANDER MORA NOVOA: Cuando alguien debe intervenir un módulo ajeno, invierte más tiempo descifrando el estilo que resolviendo el problema.
+SERGIO ALEXANDER MORA NOVOA: hoy.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es ese concepto que atiende esta situación y con qué finalidad?
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál es ese concepto que podríamos estar abordando acá en este contexto y a qué situación atiende?
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál sería?
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál sería ese concepto?
+SERGIO ALEXANDER MORA NOVOA: Aimer, adelante.
+AIMER JOSE MACIAS CAMPOS: Lo que yo pensaría que sería como una semántica general para que cualquier persona que vaya a intervenir dentro del desarrollo ya tenga un contexto sin haberlo manejado antes.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Aimer, excelente.
+SERGIO ALEXANDER MORA NOVOA: Muy buen aporte.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+JOSE ANTONIO GOMEZ: Muchas gracias, profe.
+JOSE ANTONIO GOMEZ: cuando trabajaba en una empresa, a nosotros nos capacitaban con Gitlow para eh ir como estructurando de acuerdo cada a cada que desarrollo que se iba realizando y no pues no interferir en los cambios y eso.
+JOSE ANTONIO GOMEZ: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, José, también es una herramienta que que ayuda bastante, dice Santiago estándares.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Santiago, también más va por ese sentido.
+SERGIO ALEXANDER MORA NOVOA: Entonces, muy bien, gracias a Jos y Santiago.
+SERGIO ALEXANDER MORA NOVOA: Efectivamente, sobre todo en este caso hace referencia a esos estándares de programación, a esas reglas o convenciones que nos ayudan sobre todo a mantener eh al momento de desarrollar claridad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: que cualquier programador tenga la posibilidad de leer y entender el código, que que ese código también sea mantenible, que tengamos la posibilidad de corregir algún tipo de error y que a futuro pueda evolucionar ese sistema con el tiempo,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: La la la otra importantísima, la legibil se me trabó la lengua legibilidad, ya que pues eh la idea es que tengamos también la posibilidad de leer el código y que sea coherente evitando de pronto algún estilo disperso.
+SERGIO ALEXANDER MORA NOVOA: Entonces es como ese, yo creo que la palabra concreto es ese estándar o convención que me ayuda a indicar cuál es la forma en la cual yo debo realizar algo y que todos lo realicemos de una misma manera,
+SERGIO ALEXANDER MORA NOVOA: ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: para que de esa manera pues podamos eh realizar un bueno, diferentes elementos, por ejemplo, una mantenibilidad, eh que el código sea más fácil de entender y demás.
+SERGIO ALEXANDER MORA NOVOA: Bueno, siguiente contexto.
+SERGIO ALEXANDER MORA NOVOA: Un docente pide caracterizar qué significa que un código sea de buena calidad más allá de que el programa funcione al ejecutarse, lo que hablábamos ahorita con el ACA, ¿qué respuesta corresponde a la definición estudiada?
+01:30:00
+SERGIO ALEXANDER MORA NOVOA: ¿A qué se refiere que el código sea de calidad más allá de que simplemente funciona al ejecutarse?
+JOSE ANTONIO GOMEZ: que sea escalable.
+JOSE ANTONIO GOMEZ: Yeah.
+JOSE ANTONIO GOMEZ: No.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Sí, puede ser un un ítem que el código tenga la capacidad de de escalar.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, José.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias, Juan David.
+SERGIO ALEXANDER MORA NOVOA: Adelante.
+JUAN DAVID CAPERA CASTRILLON: eh que esté bien organizado.
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Que esté bien organizado también, Juan David.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué otro ítem podríamos tener en cuenta allí?
+CARLOS MAURICIO PASSOS GUTIERREZ: lo que hablábamos ahorita, instructor, lo que sea legible por los demás compañeros.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Carlos.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias, Didier.
+DIDIER CHÁVEZ GONZÁLEZ: Eh, profe, separación de responsabilidades.
+DIDIER CHÁVEZ GONZÁLEZ: Es
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Responsabilidad única por cada módulo.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Dier.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Aimer.
+AIMER JOSE MACIAS CAMPOS: y que de pronto también cumpla con los requerimientos y la calidad que se espera del proyecto.
+AIMER JOSE MACIAS CAMPOS: Plantea desde un inicio,
+SERGIO ALEXANDER MORA NOVOA: Okay.
+AIMER JOSE MACIAS CAMPOS: supongo.
+SERGIO ALEXANDER MORA NOVOA: Como lo que habláamos ahorita de las pruebas funcionales, que haga lo que debía hacer.
+AIMER JOSE MACIAS CAMPOS: Sí, sí, señor.
+AIMER JOSE MACIAS CAMPOS: Exacto.
+SERGIO ALEXANDER MORA NOVOA: Efectivamente.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Aimer.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias, Elian.
+ELIAN RODOLFO CASALLAS QUINTERO: Eh, profe, la implementación eh los principios sólid
+SERGIO ALEXANDER MORA NOVOA: Okay.
+SERGIO ALEXANDER MORA NOVOA: Principio solid.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Ese es el resumen,
+ELIAN RODOLFO CASALLAS QUINTERO: Mm.
+SERGIO ALEXANDER MORA NOVOA: yo creo.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Elián.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Eh, Jonathan, eficiencia y seguridad también.
+SERGIO ALEXANDER MORA NOVOA: Efectivamente.
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Acá la idea es que nosotros podamos tener en cuenta todos estos aspectos porque normalmente eh bueno, ya no pasa tanto, pero sí pasaba mucho que nos decían, "Desarrollemos software, lo desarrollamos, ejecutamos." Ah,
+SERGIO ALEXANDER MORA NOVOA: bueno, está ejecutando bien, ya funciona, ya tiene calidad, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: y no la calidad va mucho más allá de que simplemente un programa esté funcionando, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: No, aquí implica muchos elementos, como lo decían ahorita, la elegibilidad, que otros eh compañeros desarrolladores tengan la capacidad de leerlo y entender ese desarrollo o bueno, más bien el código fácilmente que que sea mantenible, que sea escalable,
+SERGIO ALEXANDER MORA NOVOA: que yo tenga la posibilidad de de modificarlo de manera sencilla y no y no tenga dolores de cabeza.
+SERGIO ALEXANDER MORA NOVOA: también que que incluso la la parte de pruebas que sea fácil de probar, que no que no tenga yo dificultades también al momento de realizar pruebas.
+SERGIO ALEXANDER MORA NOVOA: Eh, mejor dicho, todo eso que ustedes acaban de decir son muchos elementos que nos ayudan a indicar que un software realmente es de calidad o no, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Entonces, haciendo un recorderis de lo que veíamos la sesión anterior, ¿qué es la calidad del software?
+SERGIO ALEXANDER MORA NOVOA: es ese grado en el cual un sistema eh pues cumple los diferentes requisitos exigidos por los usuarios y carece errores o que no tiene errores, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Garantizando además que sea fácil de mantener y reparar.
+SERGIO ALEXANDER MORA NOVOA: justamente todo lo que ustedes acabaron de decir, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Y como recorderis, pues la calidad nosotros la ofrecemos o la brindamos desde el inicio, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Desde la primera etapa del ciclo del desarrollo eh de la del ciclo de vida del desarrollo del software desde el análisis de requerimiento, no no se hace al final.
+SERGIO ALEXANDER MORA NOVOA: Y tenemos dos normas de referencia que son las ISO IS eh 2510 que habla del modelo de de la calidad del producto y la ISO IS 29110 que este es un enfoque un poco más, ¿cómo decirlo?
+SERGIO ALEXANDER MORA NOVOA: Light para equipos pequeños de menos de 25 personas.
+SERGIO ALEXANDER MORA NOVOA: Y acá pues tenemos una pequeña eh idea clave que era lo que les decía ahorita hace un momento.
+SERGIO ALEXANDER MORA NOVOA: Desde el inicio nosotros debemos estar brindando esa calidad.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿qué es la ISO IS 2510?
+SERGIO ALEXANDER MORA NOVOA: O más bien cuáles son las ocho características principales que nos brinda la ISO IS para indicar que un producto es de calidad.
+SERGIO ALEXANDER MORA NOVOA: La primera, adecuación funcional.
+SERGIO ALEXANDER MORA NOVOA: Eh, bueno, en este caso yo creo que les voy a ir eh haciendo un resumen de cada una de ellas para no demorarnos tanto, porque la idea es que ustedes pudiesen participar, pero la sesión de hoy pues es un poquito más cortica.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ¿a qué se refiere la ecuación funcional?
+SERGIO ALEXANDER MORA NOVOA: a que e puntualmente el sistema cumpla efectivamente la función que debe debe realizar, que ahí es donde entran las pruebas funcionales que viamos hace un momento.
+SERGIO ALEXANDER MORA NOVOA: Entonces, que realmente el resultado que me genere el sistema sea lo esperado para el usuario.
+SERGIO ALEXANDER MORA NOVOA: Esa es la ecuación funcional.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos eficiencia de rendimiento.
+SERGIO ALEXANDER MORA NOVOA: Puntualmente, ¿qué es eficiencia?
+SERGIO ALEXANDER MORA NOVOA: Y en cuanto a rendimiento, que responda rápido y que tengamos una optimización correcta de los recursos.
+01:35:00
+SERGIO ALEXANDER MORA NOVOA: Compatibilidad que tenga la posibilidad de coexistir e interactuar con otros sistemas sin ningún tipo de problema.
+SERGIO ALEXANDER MORA NOVOA: Eso es la compatibilidad.
+SERGIO ALEXANDER MORA NOVOA: Usabilidad.
+SERGIO ALEXANDER MORA NOVOA: también es muy muy diciente, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Que las personas o el usuario final tenga la capacidad de aprender muy fácil cómo funciona ese sistema, que lo pueda utilizar de una manera sencilla y comprender eh su entorno de una manera fácil.
+SERGIO ALEXANDER MORA NOVOA: fiabilidad, que lo hablábamos hace 8 días, si no estoy mal, en este caso, que el sistema sea fiable para el usuario, que se que se que se comporte de manera estable, que sea consistente, que no se esté cayendo cada rato,
+SERGIO ALEXANDER MORA NOVOA: eh incluso ante algún tipo de fallo que la plataforma se pueda mantener, ¿no?, a flote.
+SERGIO ALEXANDER MORA NOVOA: Uy, un tema que no puede faltar, la seguridad.
+SERGIO ALEXANDER MORA NOVOA: Acá entra todo el tema de protección de datos eh los protocolos e de de qué?
+SERGIO ALEXANDER MORA NOVOA: protocolos de seguridad, por ejemplo, eh qué pasa cuando hay algún tipo de acceso no autorizado y esos protocolos que se ejercen para justamente validar esta información y los datos.
+SERGIO ALEXANDER MORA NOVOA: Luego tenemos la mantenibilidad, que en este caso pues que el software sea fácil de modificar, de corregir algún error e o que sea fácil de evolucionar algún sistema nuevo.
+SERGIO ALEXANDER MORA NOVOA: Y por último tenemos la portabilidad, que yo tenga la posibilidad de ese software ejecutarlo en diferentes entornos sin ningún tipo de problema.
+SERGIO ALEXANDER MORA NOVOA: Esas son las diferentes características que nos propone la ISO IS 2510. Y en este caso el modelo evalúa el producto de forma integral, no solo si el si el programa funciona.
+SERGIO ALEXANDER MORA NOVOA: Entonces, todos estos ítems son los que nos propone la ISO eh 2501 para indicar si un software es de calidad.
+SERGIO ALEXANDER MORA NOVOA: Bueno, continuando con otro contexto.
+SERGIO ALEXANDER MORA NOVOA: Una organización incorpora tres desarrolladores nuevos a un proyecto en curso.
+SERGIO ALEXANDER MORA NOVOA: Gracias a que el equipo aplica convenciones uniformes de escritura, los recién llegados comienzan a contribuir en pocos días en lugar de las semanas que tomaba anteriormente.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuáles son esos beneficios de aplicar estándares e que se pueden eviciar en este contexto?
+SERGIO ALEXANDER MORA NOVOA: ¿Cuáles son esos beneficios o ventajas que se tienen?
+SERGIO ALEXANDER MORA NOVOA: Ahí adelante.
+AIMER JOSE MACIAS CAMPOS: Eh, profe, sería pues algo relacionado a lo que usted ya mencionó de las características de la ISO 250, que sería lo que es eh la usabilidad y la mantenibilidad, porque ya al tener como una estructura del proyecto y tener todo
+AIMER JOSE MACIAS CAMPOS: documentado, permite que se siga trabajando de manera uniforme, vengan personas nuevas o las sigan manejando las que ya están presentes.
+SERGIO ALEXANDER MORA NOVOA: Okay, okay, muy bien, Aimer, excelente respuesta.
+AIMER JOSE MACIAS CAMPOS: Yeah.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Efectivamente.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ¿hay alguien que tenga alguna otra posible respuesta?
+SERGIO ALEXANDER MORA NOVOA: Bueno, efectivamente.
+SERGIO ALEXANDER MORA NOVOA: Bueno, acá yo lo voy a hacer un poco más general, pero tú lo dijiste muy bien y es que en este caso, pues la aplicación de esos estándares eh nos beneficia un montón.
+SERGIO ALEXANDER MORA NOVOA: ¿En qué?
+SERGIO ALEXANDER MORA NOVOA: Por ejemplo, en ese contexto en el cual pues las nuevas personas que lleguen a trabajar en un proyecto, pues va a ser mucho más fácil y mucho más rápido que se adapten a ese proyecto.
+SERGIO ALEXANDER MORA NOVOA: ¿Por qué?
+SERGIO ALEXANDER MORA NOVOA: Porque tenemos una convención definida de escritura de código.
+SERGIO ALEXANDER MORA NOVOA: Todos eh pues lo lo realizan de manera correcta y las personas que lleguen pues también van a conocer esos estándares y va a ser mucho más fácil adaptarse.
+SERGIO ALEXANDER MORA NOVOA: No va a estar todo desorganizado, llegan los nuevos y no tienen ni idea de qué hacer y muchas veces hasta hay que hacer hasta un programa desde ceros.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en este caso, pues ese beneficio puntual es que esos nuevos desarrolladores van a tener la posibilidad de comprender de manera mucho más rápida esa estructura y estilo del proyecto.
+SERGIO ALEXANDER MORA NOVOA: Omar, hola,
+OMAR DAVID CUELLO CASTRO: Eh, ¿qué más, profe?
+OMAR DAVID CUELLO CASTRO: ¿Cómo estás?
+OMAR DAVID CUELLO CASTRO: Sí, claro, profe,
+SERGIO ALEXANDER MORA NOVOA: cuéntanos.
+OMAR DAVID CUELLO CASTRO: como tú lo venía comentando y también pues es un beneficio de que los nuevos que se incorporen van a tener ya una facilidad al a la revisión del código.
+01:40:00
+SERGIO ALEXANDER MORA NOVOA: Efectivamente, Omar.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, muchas gracias por tu aporte.
+SERGIO ALEXANDER MORA NOVOA: Bueno, vamos con el siguiente contexto.
+SERGIO ALEXANDER MORA NOVOA: Un equipo revisa un módulo y encuentra identificadores como X1, TMP2, Proc data y FLG, okay, cuyo significado nadie logra determinar sin rastrar todo el flujo del programa.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué principio de código limpio se está incumpliendo en este caso?
+SERGIO ALEXANDER MORA NOVOA: ¿Qué estaríamos incumpliendo en este caso?
+SERGIO ALEXANDER MORA NOVOA: Si escribimos o si colocamos identificadores de esta manera.
+SERGIO ALEXANDER MORA NOVOA: Omar, adelante.
+SERGIO ALEXANDER MORA NOVOA: Se te apagó el micrófono, Omar.
+OMAR DAVID CUELLO CASTRO: Lo que se tr ¿Qué más profe?
+OMAR DAVID CUELLO CASTRO: Lo que se estaría incumpliendo, profe, serían los nombres descriptivos.
+SERGIO ALEXANDER MORA NOVOA: Okay, exactamente.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, Omar.
+SERGIO ALEXANDER MORA NOVOA: Excelente.
+SERGIO ALEXANDER MORA NOVOA: Entonces, en este caso e ese principio de código limpio que se estaría incumpliendo es el uso de nombres descriptivos que claramente nos van a ayudar a revelar la intención y la funcionalidad del elemento que yo estoy nombrando, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Porque, por ejemplo, x1, eso puede ser cualquier cosa.
+SERGIO ALEXANDER MORA NOVOA: TMP2 igual no no sabemos acab hacer referencia.
+SERGIO ALEXANDER MORA NOVOA: Entonces, siempre que nosotros queramos eh colocar un identificador, pues que sea descriptivo acorde a lo que voy a almacenar eh en ese elemento, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Muy bien.
+SERGIO ALEXANDER MORA NOVOA: Bueno, ahora pasamos a la ISO IS 29,110.
+SERGIO ALEXANDER MORA NOVOA: En este caso, este enfoque es más acerca de los de las pymes, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Esta norma está equipos de menos de 25 personas, estandariza procesos sin el costo de un modelo completo, reduce sobrecostos por reprocesos y abre licitaciones y exportación.
+SERGIO ALEXANDER MORA NOVOA: Un ejemplo muy sencillo acá es el vehículo familiar, no basta con que encienda y ande, que sería la adecuación funcional, ¿cierto?
+SERGIO ALEXANDER MORA NOVOA: Porque pues si funciona, si si enciende y anda, pero de pronto no puedo prender las luces, no sirve el pito, pues bueno, ¿qué estamos haciendo?
+SERGIO ALEXANDER MORA NOVOA: De consumir poco combustible, eficiencia de rendimiento, eh frenos y cinturones siempre confiables, seguridad y fiabilidad y el mecánico, el mecánico debe poder cambiar un respuesto fácilmente.
+SERGIO ALEXANDER MORA NOVOA: Mantenibilidad.
+SERGIO ALEXANDER MORA NOVOA: Entonces es como un enfoque un poco más ligero, como les decía hace un momento, de acuerdo a la ISO IS25,000 eh 10. Eh, la idea es acá, pues, eh, el enfoque es a equipos mucho más pequeños de desarrollo,
+SERGIO ALEXANDER MORA NOVOA: pero de igual manera la idea es que pues se pueda eh evaluar con por completo la los ocho criterios que mencionábamos anteriormente, solo que una manera mucho más ligera.
+SERGIO ALEXANDER MORA NOVOA: Y ese es el enfoque de la ISO IS 29,110.
+SERGIO ALEXANDER MORA NOVOA: Errores frecuentes y cómo evitarlos.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué errores podemos encontrar?
+SERGIO ALEXANDER MORA NOVOA: ¿Cre que la calidad solo eh que el programa corra sin errores en la pantalla?
+SERGIO ALEXANDER MORA NOVOA: Ya pues venimos hablando de eso desde la sesión anterior y sabemos que pues debemos eh ver otros puntos de vista para determinar que un software es de calidad.
+SERGIO ALEXANDER MORA NOVOA: Ignorar la mantenibilidad y la seguridad para entregar más rápido.
+SERGIO ALEXANDER MORA NOVOA: Uy, son dos elementos muy importantes y que muchas veces fallan, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Eh, a veces se crean programas que son imposibles de mantener por sus sobre todo la urgencia de entregar algo rápido y no.
+SERGIO ALEXANDER MORA NOVOA: Y lo mismo, otro tema que creo que es mucho más sensible es la seguridad, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Que se saltan los protocolos de seguridad y no hay nada de seguridad solo por entregar más rápido.
+SERGIO ALEXANDER MORA NOVOA: Son errores que se pueden presentar comúnmente y es importante que tengamos en cuenta que pues estos dos elementos sí o sí deben estar dentro de la calidad de un desarrollo de software.
+SERGIO ALEXANDER MORA NOVOA: Recomendaciones.
+SERGIO ALEXANDER MORA NOVOA: definir los atributos de calidad desde la toma de requisitos, desde el principio, con criterios de aceptación no funcionales y adoptar normas acorde al tamaño del equipo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, si es un equipo pequeño de menos de 25 personas, pues podemos tener e la normativa ISO IS 29,110.
+SERGIO ALEXANDER MORA NOVOA: Si ya es eh más grande, pues tenemos la ISO IS 25,010.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Bueno, ya llevamos un poco más de una horita acá en la sesión.
+SERGIO ALEXANDER MORA NOVOA: Entonces, vamos a tener un pequeño break de 5 minuticos, listo.
+SERGIO ALEXANDER MORA NOVOA: Y ya a las 8 continuamos con la eh sesión, con la actividad de cierre.
+01:45:00
+SERGIO ALEXANDER MORA NOVOA: Hoy tengo otra actividad diferente a la que realizamos hace 8 días.
+SERGIO ALEXANDER MORA NOVOA: Vamos a ver cómo nos va con esa actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Entonces, en 5 minuticos ya nos vemos para finalizar.
+SERGIO ALEXANDER MORA NOVOA: inar la sesión
+01:50:00
+SERGIO ALEXANDER MORA NOVOA: Listos, listos, vamos regresando.
+SERGIO ALEXANDER MORA NOVOA: Bueno, entonces, como también les comenté en la sesión anterior, e les voy a asignar una actividad para reforzar justamente la temática de la cual estábamos hablando y con esto finalizamos la sesión.
+SERGIO ALEXANDER MORA NOVOA: Entonces, ya les comparto el enlace.
+SERGIO ALEXANDER MORA NOVOA: Cuando vayan terminando me van contando cómo les va.
+SERGIO ALEXANDER MORA NOVOA: Les dejé el enlace en el en el chat para que por favor puedan ingresar.
+01:55:00
+SERGIO ALEXANDER MORA NOVOA: Hola, Omar.
+SERGIO ALEXANDER MORA NOVOA: No te preocupes.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí.
+SERGIO ALEXANDER MORA NOVOA: Ya pueden ir ingresando al enlace.
+02:00:00
+SERGIO ALEXANDER MORA NOVOA: Uy, Santiago te rindó bastante.
+SERGIO ALEXANDER MORA NOVOA: ¿Qué tal te pareció?
+SERGIO ALEXANDER MORA NOVOA: ¿Te gustó?
+SERGIO ALEXANDER MORA NOVOA: Sí, esa es la idea.
+SERGIO ALEXANDER MORA NOVOA: Agilidad también, ¿no?
+SERGIO ALEXANDER MORA NOVOA: Que ya Kevin también terminó.
+SERGIO ALEXANDER MORA NOVOA: ¿Cómo te fue, Kevin?
+SERGIO ALEXANDER MORA NOVOA: Okay, okay.
+SERGIO ALEXANDER MORA NOVOA: Pero bueno, qué chévere, qué chévere que te gusta también.
+SERGIO ALEXANDER MORA NOVOA: Kevin, quizás lo que más me complias, pero por qué la pregunta tocar las veces.
+SERGIO ALEXANDER MORA NOVOA: Ah, okay.
+SERGIO ALEXANDER MORA NOVOA: Sí, sí.
+SERGIO ALEXANDER MORA NOVOA: Lo que les digo, acá no solo aprendemos de calidad, sino también de agilidad, pero bueno, ya ya van terminando los demás compañeros.
+SERGIO ALEXANDER MORA NOVOA: Esperamos un momento, un momento que vayan finalizando.
+SERGIO ALEXANDER MORA NOVOA: Y ya vamos dando cierre a esta sesión.
+02:05:00
+SERGIO ALEXANDER MORA NOVOA: Estoy hablando acá con el micrófono apagado, que ya veo que terminaron más personas.
+SERGIO ALEXANDER MORA NOVOA: Terminó David, Julio, William, Nicole.
+SERGIO ALEXANDER MORA NOVOA: Está diciendo cómo les fue con esta actividad, qué tal les pareció.
+SERGIO ALEXANDER MORA NOVOA: Sí, les gustó.
+SERGIO ALEXANDER MORA NOVOA: Muy interesante, dice John.
+SERGIO ALEXANDER MORA NOVOA: Okay, s.
+SERGIO ALEXANDER MORA NOVOA: ¿Cuál les gustó más?
+SERGIO ALEXANDER MORA NOVOA: ¿La de la sesión anterior o esta?
+SERGIO ALEXANDER MORA NOVOA: ¿O ninguna?
+SERGIO ALEXANDER MORA NOVOA: Ah, bueno, John le gustaron las dos.
+SERGIO ALEXANDER MORA NOVOA: Muy bien, John.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias.
+SERGIO ALEXANDER MORA NOVOA: Bueno, yo creo que entonces vamos cerrando la sesión del día de hoy.
+SERGIO ALEXANDER MORA NOVOA: La idea es que puedan culminar esa actividad y ya con esto finalizamos la sesión.
+SERGIO ALEXANDER MORA NOVOA: Entonces, bueno, eh recordarles para esta semana tenemos la realización del parcial número uno.
+SERGIO ALEXANDER MORA NOVOA: porfa, no se les olvide, va a estar disponible en la plataforma hasta este domingo.
+SERGIO ALEXANDER MORA NOVOA: Este domingo es 13 de diciembre, 11:59 de la noche.
+SERGIO ALEXANDER MORA NOVOA: Listo, porfa, no se nos olvide.
+SERGIO ALEXANDER MORA NOVOA: Eh, también ahorita ahorita más tardecito les estaré cargando la la el instructivo junto con el código del ACA en en la plataforma.
+SERGIO ALEXANDER MORA NOVOA: lo van a encontrar en el tema seis para que por favor lo tengan muy presente.
+SERGIO ALEXANDER MORA NOVOA: Entonces ahorita más tarde vaquear en la plataforma y ya pueden comenzar a realizar la actividad.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Ya quedo muy al detalle.
+SERGIO ALEXANDER MORA NOVOA: De igual manera, si llegan a tener alguna duda referente a esa actividad, me envían un correíto, me escriben por el chat de Gmail.
+SERGIO ALEXANDER MORA NOVOA: Yo estoy super atento a cualquier inquietud que puedan llegar a tener referente al ACA.
+SERGIO ALEXANDER MORA NOVOA: Eh, y pues bueno, que ya vayan realizándolo de una vez.
+SERGIO ALEXANDER MORA NOVOA: Eh, les recuerdo que pues dentro de 8 días eh sí hay sesión sincrónica.
+SERGIO ALEXANDER MORA NOVOA: Pues yo no los voy a poder acompañar, va a estar otro profe reemplazándome, pero eh van a realizar la la sesión común y corriente y nos estaríamos viendo ya de manera normal en 15 días para finalizar el periodo.
+SERGIO ALEXANDER MORA NOVOA: Entonces, de igual manera me pueden escribir, yo estoy super atento cualquier duda que puedan tener referente, sobre todo al yo voy a estar super atento al correo y le respondo en la medida de lo posible lo más pronto que pueda.
+SERGIO ALEXANDER MORA NOVOA: ¿Listo?
+SERGIO ALEXANDER MORA NOVOA: Eh, no sé si hay alguna pregunta en torno a la sesión, la actividad de la CA o todo okay.
+SERGIO ALEXANDER MORA NOVOA: Ninguna pregunta, todo okay.
+SERGIO ALEXANDER MORA NOVOA: Gracias, Nicole.
+SERGIO ALEXANDER MORA NOVOA: Perfecto.
+SERGIO ALEXANDER MORA NOVOA: Entonces, eh, no siendo más, eh, nos veremos en 15 días conmigo.
+SERGIO ALEXANDER MORA NOVOA: Dentro de 8 días sí hay sesión, porfa.
+SERGIO ALEXANDER MORA NOVOA: Entonces,
+KAREN ANDREA CULMAN TACUMA: M.
+SERGIO ALEXANDER MORA NOVOA: para que se conecten ahí a la sesión.
+SERGIO ALEXANDER MORA NOVOA: va a estar otro profe acompañándolos, pero conmigo nos nos estaremos viendo en 15 días.
+SERGIO ALEXANDER MORA NOVOA: Listo.
+JOSE ANTONIO GOMEZ: Vale, muchas gracias,
+SERGIO ALEXANDER MORA NOVOA: Más muchas gracias por la y nos veremos en la próxima sesión.
+JOSE ANTONIO GOMEZ: profe.
+SERGIO ALEXANDER MORA NOVOA: Finalizo la grabación.
+SERGIO ALEXANDER MORA NOVOA: Muchas gracias por los que nos vean.
+La reunión finalizó después de 02:08:17 👋
+Esta transcripción editable se generó automáticamente y puede contener errores. Los usuarios también pueden cambiar el texto después de que se cree.
