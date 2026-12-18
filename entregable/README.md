@@ -2,10 +2,9 @@
 
 Contiene el informe final listo para revisión en Microsoft Word.
 
-## Archivos
+## Archivo principal
 
 - **`ACA_Calidad_Software_Cristian_Tabares.docx`**: Informe completo con las 14 secciones obligatorias de la guía, Glosario de términos y Referencias en APA 7, formateado en Arial 12 pt, interlineado 1,5 y márgenes de 2,54 cm (con secciones en horizontal para las tablas amplias de casos y defectos).
-- **`Guion_Sustentacion.md`**: Guion separado de sustentación (máximo 10 minutos) alineado con la rúbrica, con comandos y entradas exactas listas para copiar y pegar en terminal durante el video.
 
 ## Pendientes antes de subir a CUN Digital (límite: 3 de enero de 2027, 11:59 p.m.)
 

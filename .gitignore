@@ -3,3 +3,6 @@
 *.class
 .DS_Store
 Thumbs.db
+
+# Guion personal de sustentacion (solo uso local)
+entregable/Guion_Sustentacion.md
