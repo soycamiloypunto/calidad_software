@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sustentación ACA — Calidad de Software (Grupo 55525)</title>
+<style>
+  :root {
+    --bg: #0f172a;
+    --surface: #1e293b;
+    --card: #ffffff;
+    --green: #3f7d20;
+    --green-dark: #2c5916;
+    --green-soft: #ebf5e5;
+    --text: #0f172a;
+    --muted: #475569;
+    --border: #cbd5e1;
+    --red: #dc2626;
+    --red-bg: #fef2f2;
+    --orange: #ea580c;
+    --orange-bg: #fff7ed;
+    --yellow: #ca8a04;
+    --yellow-bg: #fefce8;
+    --blue: #2563eb;
+    --blue-bg: #eff6ff;
+    --ok: #16a34a;
+    --ok-bg: #f0fdf4;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* Top bar */
+  .topbar {
+    height: 46px;
+    background: #0b1220;
+    color: #cbd5e1;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    font-size: 13px;
+    border-bottom: 1px solid #1e293b;
+    flex-shrink: 0;
+  }
+  .topbar .badge-speaker {
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3px;
+  }
+  .speaker-cristian { background: #1d4ed8; color: #fff; }
+  .speaker-yulieth { background: #0d9488; color: #fff; }
+  .speaker-anyela { background: #7c3aed; color: #fff; }
+  .speaker-ambos { background: var(--green); color: #fff; }
+
+  .progress-wrap {
+    height: 4px;
+    background: #1e293b;
+    width: 100%;
+    flex-shrink: 0;
+  }
+  .progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #4ade80, #3f7d20);
+    transition: width 0.25s ease;
+  }
+
+  /* Stage */
+  .stage {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px 28px;
+    overflow: hidden;
+  }
+
+  .slide {
+    display: none;
+    width: 100%;
+    max-width: 1240px;
+    height: 100%;
+    max-height: 700px;
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    padding: 34px 42px;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+  .slide.active { display: flex; }
+
+  .slide-header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    border-bottom: 3px solid var(--green);
+    padding-bottom: 10px;
+    margin-bottom: 18px;
+    flex-shrink: 0;
+  }
+  .slide-header h1 {
+    font-size: 26px;
+    color: var(--green-dark);
+    font-weight: 800;
+  }
+  .slide-header .tag {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--green);
+    background: var(--green-soft);
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+
+  .slide-body {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    overflow: auto;
+  }
+
+  /* Cover slide */
+  .cover {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a1e 55%, #2c5916 100%);
+    color: #fff;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 56px 68px;
+  }
+  .cover .inst {
+    font-size: 14px;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: #86efac;
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .cover h1 {
+    font-size: 42px;
+    line-height: 1.15;
+    margin-bottom: 14px;
+    max-width: 900px;
+  }
+  .cover .subtitle {
+    font-size: 20px;
+    color: #cbd5e1;
+    margin-bottom: 38px;
+    max-width: 780px;
+  }
+  .cover-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    width: 100%;
+    max-width: 960px;
+  }
+  .cover-box {
+    background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.16);
+    border-radius: 12px;
+    padding: 16px 20px;
+  }
+  .cover-box .lbl { font-size: 12px; text-transform: uppercase; color: #86efac; font-weight: 700; margin-bottom: 6px; }
+  .cover-box .val { font-size: 15px; line-height: 1.45; color: #f8fafc; }
+
+  /* Grids */
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; flex: 1; min-height: 0; }
+  .grid-2-wide { display: grid; grid-template-columns: 1.25fr 0.75fr; gap: 18px; flex: 1; min-height: 0; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+
+  .kpi {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--green);
+    border-radius: 10px;
+    padding: 12px 14px;
+    text-align: center;
+  }
+  .kpi .num { font-size: 30px; font-weight: 800; color: var(--text); }
+  .kpi .lbl { font-size: 12px; color: var(--muted); font-weight: 600; margin-top: 2px; }
+  .kpi.kpi-ok { border-top-color: var(--ok); }
+  .kpi.kpi-ok .num { color: var(--ok); }
+  .kpi.kpi-fail { border-top-color: var(--red); }
+  .kpi.kpi-fail .num { color: var(--red); }
+  .kpi.kpi-def { border-top-color: var(--orange); }
+  .kpi.kpi-def .num { color: var(--orange); }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  th {
+    background: var(--green);
+    color: #fff;
+    padding: 8px 10px;
+    text-align: left;
+    font-weight: 700;
+  }
+  td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+  }
+  tr:nth-child(even) td { background: #f8fafc; }
+  tr.row-fail td { background: var(--red-bg); }
+
+  /* Badges */
+  .pill {
+    display: inline-block;
+    padding: 2px 9px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 11.5px;
+    white-space: nowrap;
+  }
+  .pill-ok { background: var(--ok-bg); color: var(--ok); border: 1px solid #bbf7d0; }
+  .pill-fail { background: var(--red-bg); color: var(--red); border: 1px solid #fecaca; }
+  .pill-crit { background: #b91c1c; color: #fff; }
+  .pill-alta { background: #ea580c; color: #fff; }
+  .pill-media { background: #eab308; color: #1e293b; }
+  .pill-baja { background: #2563eb; color: #fff; }
+
+  /* Code box */
+  pre.code {
+    background: #0f172a;
+    color: #e2e8f0;
+    font-family: 'Consolas', monospace;
+    font-size: 12.5px;
+    line-height: 1.48;
+    padding: 14px 16px;
+    border-radius: 10px;
+    overflow: auto;
+    border-left: 4px solid #4ade80;
+  }
+  .hl-bug { background: rgba(239, 68, 68, 0.28); color: #fecaca; display: block; margin: 0 -16px; padding: 0 16px; border-left: 3px solid #ef4444; }
+  .hl-comment { color: #94a3b8; }
+
+  /* Captures */
+  .cap-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    cursor: zoom-in;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+  }
+  .cap-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); border-color: var(--green); }
+  .cap-card img {
+    width: 100%;
+    height: auto;
+    max-height: 225px;
+    object-fit: contain;
+    border-radius: 6px;
+    background: #181c24;
+  }
+  .cap-card .cap-lbl {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  .box-note {
+    background: var(--green-soft);
+    border-left: 4px solid var(--green);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    color: #14532d;
+  }
+  .box-warn {
+    background: var(--red-bg);
+    border-left: 4px solid var(--red);
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 13.5px;
+    color: #7f1d1d;
+  }
+
+  .list-clean { list-style: none; display: flex; flex-direction: column; gap: 9px; font-size: 14px; }
+  .list-clean li {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid var(--green);
+    padding: 9px 13px;
+    border-radius: 8px;
+    line-height: 1.4;
+  }
+
+  /* Bottom controls */
+  .controls {
+    height: 52px;
+    background: #0b1220;
+    border-top: 1px solid #1e293b;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    color: #94a3b8;
+    font-size: 13px;
+    flex-shrink: 0;
+  }
+  .controls button {
+    background: #1e293b;
+    color: #f8fafc;
+    border: 1px solid #334155;
+    padding: 7px 16px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 13px;
+  }
+  .controls button:hover { background: var(--green); border-color: var(--green); }
+  .controls button:disabled { opacity: 0.35; cursor: not-allowed; }
+  .controls .btn-group { display: flex; gap: 10px; align-items: center; }
+
+  /* Lightbox modal for zooming screenshots */
+  .modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(2, 6, 23, 0.92);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 24px;
+    cursor: zoom-out;
+  }
+  .modal.open { display: flex; }
+  .modal img {
+    max-width: 94vw;
+    max-height: 84vh;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    background: #fff;
+  }
+  .modal .modal-cap {
+    color: #e2e8f0;
+    margin-top: 12px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div><strong>ACA Calidad de Software</strong> — Aplicación de Gestión de Tareas (CUN · Grupo 55525)</div>
+  <div id="speakerBadge" class="badge-speaker speaker-ambos">TURNO: CRISTIAN + ANYELA</div>
+  <div id="slideCounter">Diapositiva 1 / 11</div>
+</div>
+<div class="progress-wrap"><div id="progressBar" class="progress-bar" style="width: 9%"></div></div>
+
+<div class="stage">
+
+  <!-- ==================== SLIDE 1: PORTADA ==================== -->
+  <section class="slide cover active" data-speaker="ambos" data-label="TURNO: CRISTIAN + YULIETH + ANYELA (0:00 – 0:30)">
+    <div class="inst">Corporación Unificada Nacional de Educación Superior – CUN · CUNDigital</div>
+    <h1>Diseño y Ejecución de Pruebas para una Aplicación de Gestión de Tareas</h1>
+    <div class="subtitle">Actividad de Construcción Aplicada (ACA) — Calidad de Software (DIS32)</div>
+    <div class="cover-grid">
+      <div class="cover-box">
+        <div class="lbl">Integrantes (Grupo 55525)</div>
+        <div class="val" style="font-size:13.5px; line-height:1.38;">
+          <strong>Cristian Camilo Tabares Villanueva</strong><br/>
+          cristian.tabaresv@cun.edu.co<br/><br/>
+          <strong>Yulieth Esperanza Soto Jiménez</strong><br/>
+          yulieth.soto@cun.edu.co<br/><br/>
+          <strong>Anyela Daiana Torres Borrero</strong><br/>
+          anyela.torresb@cun.edu.co
+        </div>
+      </div>
+      <div class="cover-box">
+        <div class="lbl">Docente y Programa</div>
+        <div class="val">
+          <strong>Ing. Sergio Alexander Mora Novoa</strong><br/>
+          Ingeniería de Sistemas<br/>
+          Modalidad Virtual
+        </div>
+      </div>
+      <div class="cover-box">
+        <div class="lbl">Alcance del Proyecto</div>
+        <div class="val">
+          • 4 técnicas progresivas<br/>
+          • 43 casos reales ejecutados<br/>
+          • 18 capturas de consola<br/>
+          • 9 defectos documentados
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 2: OBJETO DE PRUEBA ==================== -->
+  <section class="slide" data-speaker="cristian" data-label="TURNO: CRISTIAN (0:30 – 1:05)">
+    <div class="slide-header">
+      <h1>1. Aplicación Objeto de Prueba y Reglas de Negocio</h1>
+      <span class="tag">Objeto de Prueba (Sin Modificar)</span>
+    </div>
+    <div class="slide-body">
+      <div class="box-warn">
+        <strong>Regla estricta del ACA:</strong> Se probó exactamente el código fuente Java entregado por el docente (<code>Tarea.java</code>, <code>GestorTareas.java</code>, <code>App.java</code>) sin corregirlo ni modificarlo. Los defectos son hallazgos del proyecto.
+      </div>
+      <div class="grid-2-wide">
+        <div>
+          <table>
+            <thead>
+              <tr><th>Campo</th><th>Tipo</th><th>Regla de validación</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>id</strong></td><td>Entero</td><td>Asignado por la app. Único y <strong>&gt; 0</strong>.</td></tr>
+              <tr><td><strong>titulo</strong></td><td>Texto</td><td>Obligatorio, no vacío / no solo espacios. <strong>Máx. 50 car.</strong></td></tr>
+              <tr><td><strong>descripcion</strong></td><td>Texto</td><td>Opcional. <strong>Máx. 200 caracteres</strong>.</td></tr>
+              <tr><td><strong>prioridad</strong></td><td>Texto</td><td>Obligatorio. Solo <code>BAJA</code>, <code>MEDIA</code> o <code>ALTA</code>.</td></tr>
+              <tr><td><strong>estado</strong></td><td>Texto</td><td><code>PENDIENTE</code> (inicial), <code>EN_PROCESO</code> o <code>COMPLETADA</code>.</td></tr>
+              <tr><td><strong>fechaLimite</strong></td><td>Fecha</td><td>Obligatorio. Formato <code>AAAA-MM-DD</code>, fecha existente.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div style="font-weight:700; color:var(--green-dark); font-size:15px;">5 Operaciones evaluadas (Consola Java)</div>
+          <ul class="list-clean">
+            <li><strong>1. Crear tarea:</strong> valida campos, asigna ID y estado <code>PENDIENTE</code>.</li>
+            <li><strong>2. Consultar / Listar:</strong> muestra por ID o lista todas; avisa si no existe.</li>
+            <li><strong>3. Actualizar tarea:</strong> valida nuevos datos; bloquea IDs inexistentes.</li>
+            <li><strong>4. Completar tarea:</strong> pasa a <code>COMPLETADA</code>; si ya lo estaba, informa.</li>
+            <li><strong>5. Eliminar tarea:</strong> borra por ID; bloquea IDs inexistentes.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 3: ESTRATEGIA Y MÉTRICAS ==================== -->
+  <section class="slide" data-speaker="cristian" data-label="TURNO: CRISTIAN (1:05 – 2:00)">
+    <div class="slide-header">
+      <h1>2. Estrategia de Pruebas y Resultados Globales</h1>
+      <span class="tag">4 Etapas · 43 Casos</span>
+    </div>
+    <div class="slide-body">
+      <div class="grid-4">
+        <div class="kpi"><div class="num">43</div><div class="lbl">Casos Ejecutados</div></div>
+        <div class="kpi kpi-ok"><div class="num">31 (72,1%)</div><div class="lbl">Pruebas Aprobadas</div></div>
+        <div class="kpi kpi-fail"><div class="num">12 (27,9%)</div><div class="lbl">Pruebas Fallidas</div></div>
+        <div class="kpi kpi-def"><div class="num">9</div><div class="lbl">Defectos Únicos</div></div>
+      </div>
+      <div class="grid-2-wide" style="align-items:center;">
+        <div>
+          <table>
+            <thead>
+              <tr><th>Etapa</th><th>Técnica</th><th>Casos</th><th>Aprob.</th><th>Fallidas</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1</strong></td><td>Pruebas Funcionales</td><td>5 (PF01–PF05)</td><td>3</td><td><span class="pill pill-fail">2</span></td></tr>
+              <tr><td><strong>2</strong></td><td>Pruebas de Caja Negra</td><td>15 (CN01–CN15)</td><td>12</td><td><span class="pill pill-fail">3</span></td></tr>
+              <tr><td><strong>3</strong></td><td>Análisis de Valores Límite</td><td>16 (VL01–VL16)</td><td>11</td><td><span class="pill pill-fail">5</span></td></tr>
+              <tr><td><strong>4</strong></td><td>Pruebas de Caja Blanca</td><td>7 (CB01–CB07)</td><td>5</td><td><span class="pill pill-fail">2</span></td></tr>
+              <tr><td colspan="2"><strong>TOTAL GENERAL</strong></td><td><strong>43</strong></td><td><strong>31</strong></td><td><strong>12</strong></td></tr>
+            </tbody>
+          </table>
+          <div class="box-note" style="margin-top:12px;">
+            Todos los resultados esperados se redactaron <strong>antes</strong> de ejecutar cada prueba en consola para garantizar objetividad.
+          </div>
+        </div>
+        <div class="cap-card" onclick="openModal('../evidencias/graficos/graficos_resultados.png', 'Resultados por técnica de prueba y defectos únicos por severidad')">
+          <img src="../evidencias/graficos/graficos_resultados.png" alt="Gráficos de resultados" style="max-height:310px; background:#fff;" />
+          <div class="cap-lbl">Clic para ampliar gráficos de resultados y severidades</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 4: ETAPA 1 FUNCIONALES ==================== -->
+  <section class="slide" data-speaker="cristian" data-label="TURNO: CRISTIAN (2:00 – 3:05)">
+    <div class="slide-header">
+      <h1>3. Etapa 1 — Pruebas Funcionales (Datos Válidos)</h1>
+      <span class="tag">5 Casos · 2 Fallos Críticos/Altos</span>
+    </div>
+    <div class="slide-body">
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Operación</th><th>Resultado Esperado</th><th>Resultado Obtenido</th><th>Estado</th><th>Evidencia</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>PF01</strong></td><td>Crear tarea</td><td>Crea con ID 1 y estado PENDIENTE</td><td>Tarea creada correctamente (id 1)</td><td><span class="pill pill-ok">APROBADA</span></td><td>Captura 01</td></tr>
+          <tr><td><strong>PF02</strong></td><td>Consultar tarea</td><td>Muestra datos completos de ID 1</td><td>Mostró todos los campos correctos</td><td><span class="pill pill-ok">APROBADA</span></td><td>Captura 01</td></tr>
+          <tr class="row-fail"><td><strong>PF03</strong></td><td>Actualizar tarea</td><td>Actualiza todos los campos (incl. desc.)</td><td>Dice éxito, pero <strong>la descripción no cambia</strong></td><td><span class="pill pill-fail">FALLIDA</span></td><td>Captura 02</td></tr>
+          <tr><td><strong>PF04</strong></td><td>Completar tarea</td><td>Cambia estado a COMPLETADA</td><td>Cambió correctamente a COMPLETADA</td><td><span class="pill pill-ok">APROBADA</span></td><td>Captura 03</td></tr>
+          <tr class="row-fail"><td><strong>PF05</strong></td><td>Eliminar tarea</td><td>Elimina tarea 1 y confirma</td><td><strong>IndexOutOfBoundsException: Index 1</strong></td><td><span class="pill pill-fail">FALLIDA</span></td><td>Captura 04</td></tr>
+        </tbody>
+      </table>
+      <div class="grid-2">
+        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_02.png', 'Captura 02 — PF03: Actualizar tarea no modifica la descripción (DEF02)')">
+          <img src="../evidencias/capturas/Captura_02.png" alt="Captura 02" />
+          <div class="cap-lbl">Captura 02 (PF03 → DEF02) — Clic para ampliar</div>
+        </div>
+        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_04.png', 'Captura 04 — PF05: Excepción IndexOutOfBoundsException al eliminar (DEF01)')">
+          <img src="../evidencias/capturas/Captura_04.png" alt="Captura 04" />
+          <div class="cap-lbl">Captura 04 (PF05 → DEF01) — Clic para ampliar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 5: ETAPA 2 CAJA NEGRA ==================== -->
+  <section class="slide" data-speaker="yulieth" data-label="TURNO: YULIETH (3:05 – 3:55)">
+    <div class="slide-header">
+      <h1>4. Etapa 2 — Pruebas de Caja Negra (15 Casos)</h1>
+      <span class="tag">12 Aprobadas · 3 Fallidas</span>
+    </div>
+    <div class="slide-body">
+      <div class="box-note">
+        Se probaron las <strong>5 operaciones</strong> con entradas válidas e inválidas sin mirar el código: campos vacíos/espacios, prioridades inválidas (<code>URGENTE</code>, <code>CRITICA</code>), fechas erróneas (<code>20/09/2026</code>, <code>2026-13-45</code>, <code>2026-02-30</code>), IDs inexistentes (<code>999</code>) y tarea ya completada.
+      </div>
+      <table>
+        <thead>
+          <tr><th>Caso Fallido</th><th>Operación</th><th>Entrada Probada</th><th>Esperado vs. Obtenido</th><th>Defecto</th></tr>
+        </thead>
+        <tbody>
+          <tr class="row-fail">
+            <td><strong>CN03</strong></td><td>Crear tarea</td><td><code>Título = "   "</code> (solo espacios)</td>
+            <td>Debía rechazar → <strong>Creó la tarea (id 2)</strong></td><td><span class="pill pill-alta">DEF03</span></td>
+          </tr>
+          <tr class="row-fail">
+            <td><strong>CN09</strong></td><td>Completar tarea</td><td>ID de tarea <strong>ya completada</strong></td>
+            <td>Debía avisar que ya estaba completada → <strong>Repitió éxito</strong></td><td><span class="pill pill-media">DEF04</span></td>
+          </tr>
+          <tr class="row-fail">
+            <td><strong>CN12</strong></td><td>Crear tarea</td><td><code>Fecha = "2026-02-30"</code></td>
+            <td>Debía rechazar fecha inexistente → <strong>Creó la tarea</strong></td><td><span class="pill pill-alta">DEF05</span></td>
+          </tr>
+        </tbody>
+      </table>
+      <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:12px;">
+        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_05.png', 'Captura 05 — CN01, CN02 y CN03 (título solo espacios aceptado)')">
+          <img src="../evidencias/capturas/Captura_05.png" alt="Captura 05" style="max-height:175px;" />
+          <div class="cap-lbl">Captura 05 (CN03) — Ampliar</div>
+        </div>
+        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_08.png', 'Captura 08 — CN09 (completar tarea ya completada)')">
+          <img src="../evidencias/capturas/Captura_08.png" alt="Captura 08" style="max-height:175px;" />
+          <div class="cap-lbl">Captura 08 (CN09) — Ampliar</div>
+        </div>
+        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_09.png', 'Captura 09 — CN11 y CN12 (fecha 2026-02-30 aceptada)')">
+          <img src="../evidencias/capturas/Captura_09.png" alt="Captura 09" style="max-height:175px;" />
+          <div class="cap-lbl">Captura 09 (CN12) — Ampliar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 6: ETAPA 3 VALORES LÍMITE ==================== -->
+  <section class="slide" data-speaker="yulieth" data-label="TURNO: YULIETH (3:55 – 4:40)">
+    <div class="slide-header">
+      <h1>5. Etapa 3 — Análisis de Valores Límite (16 Casos)</h1>
+      <span class="tag">11 Aprobadas · 5 Fallidas</span>
+    </div>
+    <div class="slide-body">
+      <div class="grid-2-wide">
+        <div>
+          <table>
+            <thead>
+              <tr><th>ID</th><th>Campo</th><th>Valor Límite</th><th>Esperado</th><th>Obtenido</th><th>Estado</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>VL01–04</strong></td><td>titulo</td><td>0, 1, 49, 50 car.</td><td>0 inv.; 1–50 vál.</td><td>Coincide</td><td><span class="pill pill-ok">OK</span></td></tr>
+              <tr class="row-fail"><td><strong>VL05</strong></td><td>titulo</td><td><strong>51 caracteres</strong></td><td>Inválido (&gt; 50)</td><td><strong>Creó la tarea</strong></td><td><span class="pill pill-fail">FALLIDA</span></td></tr>
+              <tr><td><strong>VL06–07</strong></td><td>descripcion</td><td>0 y 199 car.</td><td>Válidos</td><td>Coincide</td><td><span class="pill pill-ok">OK</span></td></tr>
+              <tr class="row-fail"><td><strong>VL08</strong></td><td>descripcion</td><td><strong>200 caracteres</strong></td><td>Válido (≤ 200)</td><td><strong>Rechazada</strong></td><td><span class="pill pill-fail">FALLIDA</span></td></tr>
+              <tr><td><strong>VL09</strong></td><td>descripcion</td><td>201 caracteres</td><td>Inválido</td><td>Rechazada</td><td><span class="pill pill-ok">OK</span></td></tr>
+              <tr class="row-fail"><td><strong>VL10–11</strong></td><td>id</td><td><strong>-1 y 0</strong></td><td>Error de ID</td><td>"No existe" genérico</td><td><span class="pill pill-fail">FALLIDA</span></td></tr>
+              <tr><td><strong>VL12–15</strong></td><td>id / fecha</td><td>1, 999, Ene-01, Dic-31</td><td>Según dominio</td><td>Coincide</td><td><span class="pill pill-ok">OK</span></td></tr>
+              <tr class="row-fail"><td><strong>VL16</strong></td><td>fechaLimite</td><td><strong>2026-04-31</strong></td><td>Inválido</td><td><strong>Creó la tarea</strong></td><td><span class="pill pill-fail">FALLIDA</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_12.png', 'Captura 12 — VL04 (50 car.) y VL05 (51 car. aceptado por error > 51)')">
+            <img src="../evidencias/capturas/Captura_12.png" alt="Captura 12" style="max-height:190px;" />
+            <div class="cap-lbl">Captura 12 (VL05: 51 car. → DEF06)</div>
+          </div>
+          <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_14.png', 'Captura 14 — VL08 (200 car. rechazada por error >= 200) y VL09 (201 car.)')">
+            <img src="../evidencias/capturas/Captura_14.png" alt="Captura 14" style="max-height:190px;" />
+            <div class="cap-lbl">Captura 14 (VL08: 200 car. → DEF07)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 7: ETAPA 4 CAJA BLANCA (CÓDIGO) ==================== -->
+  <section class="slide" data-speaker="yulieth" data-label="TURNO: YULIETH (4:40 – 5:30)">
+    <div class="slide-header">
+      <h1>6. Etapa 4 — Caja Blanca: Análisis de validarTarea()</h1>
+      <span class="tag">GestorTareas.java</span>
+    </div>
+    <div class="slide-body">
+      <div class="grid-2-wide">
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <pre class="code">public String validarTarea(String titulo, String descripcion,
+                           String prioridad, String fechaLimite) {
+<span class="hl-bug">    if (titulo == null || titulo.isEmpty()) {        // D1: falta .trim()</span>
+        return ERR_TITULO_VACIO;
+    }
+<span class="hl-bug">    if (titulo.length() &gt; 51) {                      // D2: debía ser &gt; 50</span>
+        return ERR_TITULO_LARGO;
+    }
+<span class="hl-bug">    if (descripcion != null &amp;&amp; descripcion.length() &gt;= 200) { // D3: debía ser &gt; 200</span>
+        return ERR_DESC_LARGA;
+    }
+    if (!esPrioridadValida(prioridad)) {             // D4
+        return ERR_PRIORIDAD;
+    }
+    if (!esFechaValida(fechaLimite)) {               // D5
+        return ERR_FECHA;
+    }
+    return OK_VALIDACION;
+}
+<span class="hl-comment">// En esPrioridadValida(prioridad):</span>
+<span class="hl-bug">if (prioridad.equalsIgnoreCase("ALTA")) return true; // Rama oculta (CB07 → DEF08)</span></pre>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <table>
+            <thead><tr><th>Elemento</th><th>Total</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Condiciones atómicas</strong></td><td>7</td></tr>
+              <tr><td><strong>Decisiones (<code>if</code>)</strong></td><td>5 (D1–D5)</td></tr>
+              <tr><td><strong>Ramas posibles</strong></td><td>10 (2 por <code>if</code>)</td></tr>
+              <tr><td><strong>Caminos independientes</strong></td><td>6 (C1–C6) + C4b*</td></tr>
+              <tr><td><strong>Complejidad ciclomática</strong></td><td>V(G) = 6</td></tr>
+            </tbody>
+          </table>
+          <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_18.png', 'Captura 18 — CB04, CB05, CB06 y CB07 (prioridad alta en minúsculas aceptada)')">
+            <img src="../evidencias/capturas/Captura_18.png" alt="Captura 18" style="max-height:190px;" />
+            <div class="cap-lbl">Captura 18 (CB07: "alta" → DEF08) — Ampliar</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 8: DIAGRAMA DE FLUJO Y CAMINOS ==================== -->
+  <section class="slide" data-speaker="yulieth" data-label="TURNO: YULIETH (5:30 – 6:10)">
+    <div class="slide-header">
+      <h1>7. Diagrama de Flujo y Caminos de Caja Blanca</h1>
+      <span class="tag">100 % Cobertura de Caminos</span>
+    </div>
+    <div class="slide-body">
+      <div class="grid-2">
+        <div class="cap-card" style="justify-content:center;" onclick="openModal('../evidencias/graficos/diagrama_flujo_validarTarea.png', 'Diagrama de flujo de GestorTareas.validarTarea()')">
+          <img src="../evidencias/graficos/diagrama_flujo_validarTarea.png" alt="Diagrama de flujo" style="max-height:480px; background:#fff;" />
+          <div class="cap-lbl">Clic para ver el diagrama de flujo en pantalla completa</div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <table>
+            <thead>
+              <tr><th>Caso</th><th>Camino</th><th>Entrada clave</th><th>Estado</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>CB01</strong></td><td>C1 (D1=V)</td><td>Título vacío <code>""</code></td><td><span class="pill pill-ok">APROBADA</span></td></tr>
+              <tr><td><strong>CB02</strong></td><td>C2 (D2=V)</td><td>Título 52 car.</td><td><span class="pill pill-ok">APROBADA</span></td></tr>
+              <tr class="row-fail"><td><strong>CB03</strong></td><td>C3 (D3=V)</td><td>Desc. 200 car.</td><td><span class="pill pill-fail">FALLIDA</span></td></tr>
+              <tr><td><strong>CB04</strong></td><td>C4 (D4=V)</td><td><code>URGENTE</code></td><td><span class="pill pill-ok">APROBADA</span></td></tr>
+              <tr><td><strong>CB05</strong></td><td>C5 (D5=V)</td><td><code>2026-13-45</code></td><td><span class="pill pill-ok">APROBADA</span></td></tr>
+              <tr><td><strong>CB06</strong></td><td>C6 (Todas F)</td><td>Datos válidos</td><td><span class="pill pill-ok">APROBADA</span></td></tr>
+              <tr class="row-fail"><td><strong>CB07</strong></td><td>C4b* (oculta)</td><td>Prioridad <code>"alta"</code></td><td><span class="pill pill-fail">FALLIDA</span></td></tr>
+            </tbody>
+          </table>
+          <div class="box-note">
+            <strong>Caja Negra vs. Caja Blanca:</strong> La caja negra encontró los fallos visibles desde afuera, pero <strong>solo la caja blanca</strong> explicó el origen exacto en el código y descubrió la rama oculta de <code>"alta"</code> en minúsculas (<strong>DEF08</strong>).
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 9: DEFECTOS PARTE 1 ==================== -->
+  <section class="slide" data-speaker="anyela" data-label="TURNO: ANYELA (6:10 – 7:20)">
+    <div class="slide-header">
+      <h1>8. Registro de Defectos Encontrados (DEF01 – DEF05)</h1>
+      <span class="tag">Foco Principal · Parte 1 de 2</span>
+    </div>
+    <div class="slide-body">
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Defecto Identificado</th><th>Causa / Comportamiento Real</th><th>Severidad</th><th>Caso y Técnica</th></tr>
+        </thead>
+        <tbody>
+          <tr class="row-fail">
+            <td><strong>DEF01</strong></td>
+            <td>Excepción al eliminar tarea</td>
+            <td><code>tareas.remove(id)</code> usa el ID como índice de lista → lanza <code>IndexOutOfBoundsException</code> o borra otra tarea.</td>
+            <td><span class="pill pill-crit">Crítica</span></td>
+            <td><strong>PF05</strong><br/>Funcional</td>
+          </tr>
+          <tr>
+            <td><strong>DEF02</strong></td>
+            <td>Actualizar no cambia descripción</td>
+            <td><code>actualizarTarea()</code> omite <code>tarea.setDescripcion()</code>; reporta éxito pero conserva el texto anterior.</td>
+            <td><span class="pill pill-alta">Alta</span></td>
+            <td><strong>PF03</strong><br/>Funcional</td>
+          </tr>
+          <tr>
+            <td><strong>DEF03</strong></td>
+            <td>Acepta título solo con espacios</td>
+            <td><code>titulo.isEmpty()</code> no aplica <code>.trim()</code>; permite crear tareas con <code>"   "</code>.</td>
+            <td><span class="pill pill-alta">Alta</span></td>
+            <td><strong>CN03</strong><br/>Caja Negra</td>
+          </tr>
+          <tr>
+            <td><strong>DEF04</strong></td>
+            <td>No avisa en tarea ya completada</td>
+            <td>Repite <em>"Tarea completada correctamente"</em>; la constante <code>YA_COMPLETADA</code> nunca se usa.</td>
+            <td><span class="pill pill-media">Media</span></td>
+            <td><strong>CN09</strong><br/>Caja Negra</td>
+          </tr>
+          <tr>
+            <td><strong>DEF05</strong></td>
+            <td>Acepta fechas inexistentes</td>
+            <td>Permite <code>2026-02-30</code> y <code>2026-04-31</code> porque solo valida mes 1..12 y día 1..31.</td>
+            <td><span class="pill pill-alta">Alta</span></td>
+            <td><strong>CN12 / VL16</strong><br/>CN y AVL</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="box-warn">
+        <strong>Criterio de severidad:</strong> <em>Crítica</em> impide operar la función; <em>Alta</em> viola una regla de negocio o corrompe datos; <em>Media</em> entrega mensaje engañoso sin dañar el registro.
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 10: DEFECTOS PARTE 2 ==================== -->
+  <section class="slide" data-speaker="anyela" data-label="TURNO: ANYELA (7:20 – 8:25)">
+    <div class="slide-header">
+      <h1>9. Registro de Defectos Encontrados (DEF06 – DEF09)</h1>
+      <span class="tag">Foco Principal · Parte 2 de 2</span>
+    </div>
+    <div class="slide-body">
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Defecto Identificado</th><th>Causa / Comportamiento Real</th><th>Severidad</th><th>Caso y Técnica</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>DEF06</strong></td>
+            <td>Error de frontera en título (51 car.)</td>
+            <td>Permite 51 caracteres en lugar de máximo 50 porque evalúa <code>titulo.length() &gt; 51</code>.</td>
+            <td><span class="pill pill-alta">Alta</span></td>
+            <td><strong>VL05</strong><br/>Valores Límite</td>
+          </tr>
+          <tr>
+            <td><strong>DEF07</strong></td>
+            <td>Error de frontera en descripción (200)</td>
+            <td>Rechaza exactamente 200 caracteres (dato válido) porque evalúa <code>descripcion.length() &gt;= 200</code>.</td>
+            <td><span class="pill pill-alta">Alta</span></td>
+            <td><strong>VL08 / CB03</strong><br/>AVL y Caja Blanca</td>
+          </tr>
+          <tr class="row-fail">
+            <td><strong>DEF08</strong></td>
+            <td>Inconsistencia en prioridad (<code>"alta"</code>)</td>
+            <td>Rama oculta <code>equalsIgnoreCase("ALTA")</code> acepta <code>"alta"</code> en minúsculas pero rechaza <code>"baja"</code>/<code>"media"</code>.</td>
+            <td><span class="pill pill-alta">Alta</span></td>
+            <td><strong>CB07</strong><br/>Caja Blanca</td>
+          </tr>
+          <tr>
+            <td><strong>DEF09</strong></td>
+            <td>No distingue IDs fuera de dominio</td>
+            <td>Para ID <code>-1</code> y <code>0</code> muestra el mensaje genérico <em>"la tarea no existe"</em> en vez de error de identificador.</td>
+            <td><span class="pill pill-baja">Baja</span></td>
+            <td><strong>VL10 / VL11</strong><br/>Valores Límite</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="grid-4" style="margin-top:6px;">
+        <div class="kpi" style="border-top-color:#b91c1c;"><div class="num" style="color:#b91c1c;">1</div><div class="lbl">Crítica (DEF01)</div></div>
+        <div class="kpi" style="border-top-color:#ea580c;"><div class="num" style="color:#ea580c;">6</div><div class="lbl">Alta (DEF02,03,05–08)</div></div>
+        <div class="kpi" style="border-top-color:#eab308;"><div class="num" style="color:#ca8a04;">1</div><div class="lbl">Media (DEF04)</div></div>
+        <div class="kpi" style="border-top-color:#2563eb;"><div class="num" style="color:#2563eb;">1</div><div class="lbl">Baja (DEF09)</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SLIDE 11: CONCLUSIONES Y MEJORAS ==================== -->
+  <section class="slide" data-speaker="anyela" data-label="TURNO: ANYELA + TODOS (8:25 – 9:15)">
+    <div class="slide-header">
+      <h1>10. Conclusiones y Propuestas de Mejora</h1>
+      <span class="tag">Cierre del Proyecto</span>
+    </div>
+    <div class="slide-body">
+      <div class="grid-2">
+        <div>
+          <h3 style="color:var(--green-dark); margin-bottom:10px; font-size:16px;">Hallazgos y aprendizajes clave</h3>
+          <ul class="list-clean">
+            <li><strong>Compilar y correr no garantiza calidad:</strong> la app ejecutó sin errores de compilación, pero escondía 9 defectos reales (1 crítico y 6 altos).</li>
+            <li><strong>Técnicas complementarias:</strong> ninguna técnica aislada habría encontrado todos los fallos; cada etapa descubrió errores distintos.</li>
+            <li><strong>Trazabilidad completa:</strong> 43 casos documentados con 18 capturas numeradas y pasos reproducibles para corregir sin ambigüedad.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 style="color:var(--green-dark); margin-bottom:10px; font-size:16px;">Plan de corrección y calidad continua</h3>
+          <ul class="list-clean">
+            <li><strong>Correcciones inmediatas:</strong> cambiar a <code>tareas.remove(tarea)</code>, agregar <code>setDescripcion()</code>, usar <code>trim()</code>, corregir <code>&gt; 50</code> y <code>&gt; 200</code>, validar fechas con <code>LocalDate.parse()</code> y quitar <code>equalsIgnoreCase("ALTA")</code>.</li>
+            <li><strong>Automatización futura:</strong> migrar los 43 casos a pruebas unitarias en <strong>JUnit</strong> para evitar regresiones.</li>
+            <li><strong>Análisis estático:</strong> integrar <strong>Checkstyle / SonarQube</strong> en un pipeline CI/CD.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="box-note" style="text-align:center; font-size:14.5px;">
+        <strong>¡Muchas gracias!</strong> — Cristian Camilo Tabares Villanueva · Yulieth Esperanza Soto Jiménez · Anyela Daiana Torres Borrero · Grupo 55525 · CUN
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<div class="controls">
+  <div>Usa las teclas <strong>← / →</strong> o los botones para avanzar · <strong>Clic en cualquier captura</strong> para ampliar</div>
+  <div class="btn-group">
+    <button id="btnPrev" onclick="changeSlide(-1)">← Anterior</button>
+    <button id="btnNext" onclick="changeSlide(1)">Siguiente →</button>
+    <button onclick="toggleFull()">Pantalla completa (F)</button>
+  </div>
+</div>
+
+<!-- Modal Zoom -->
+<div id="imgModal" class="modal" onclick="closeModal()">
+  <img id="modalImg" src="" alt="Evidencia ampliada" />
+  <div id="modalCap" class="modal-cap"></div>
+</div>
+
+<script>
+  const slides = Array.from(document.querySelectorAll('.slide'));
+  let current = 0;
+
+  function updateUI() {
+    slides.forEach((s, i) => s.classList.toggle('active', i === current));
+    const s = slides[current];
+    const badge = document.getElementById('speakerBadge');
+    badge.textContent = s.dataset.label;
+    badge.className = 'badge-speaker speaker-' + s.dataset.speaker;
+    document.getElementById('slideCounter').textContent = `Diapositiva ${current + 1} / ${slides.length}`;
+    document.getElementById('progressBar').style.width = (((current + 1) / slides.length) * 100) + '%';
+    document.getElementById('btnPrev').disabled = current === 0;
+    document.getElementById('btnNext').disabled = current === slides.length - 1;
+  }
+
+  function changeSlide(delta) {
+    const next = current + delta;
+    if (next >= 0 && next < slides.length) {
+      current = next;
+      updateUI();
+    }
+  }
+
+  function openModal(src, cap) {
+    document.getElementById('modalImg').src = src;
+    document.getElementById('modalCap').textContent = cap + '  (Clic en cualquier parte o ESC para cerrar)';
+    document.getElementById('imgModal').classList.add('open');
+  }
+  function closeModal() {
+    document.getElementById('imgModal').classList.remove('open');
+  }
+  function toggleFull() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+    else document.exitFullscreen();
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeModal();
+    else if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); changeSlide(1); }
+    else if (e.key === 'ArrowLeft') { e.preventDefault(); changeSlide(-1); }
+    else if (e.key.toLowerCase() === 'f') toggleFull();
+  });
+
+  updateUI();
+</script>
+</body>
+</html>

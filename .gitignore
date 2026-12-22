@@ -4,6 +4,5 @@
 .DS_Store
 Thumbs.db
 
-# Guion personal y presentacion local de sustentacion
+# Guion personal de sustentacion (solo uso local)
 entregable/Guion_Sustentacion.md
-presentacion/

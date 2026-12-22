@@ -18,6 +18,7 @@ Cada carpeta cuenta con su propio `README.md` explicando en detalle su contenido
 | Carpeta | Descripción | Documentación |
 |---|---|---|
 | [`entregable/`](./entregable/) | Informe completo del ACA en formato Word (`.docx`) listo para validación, ajustes finales y exportación a PDF. | [Ver `entregable/README.md`](./entregable/README.md) |
+| [`presentacion/`](./presentacion/) | Presentación interactiva en HTML (`index.html`) para proyectar durante el video de sustentación. | [Abrir `presentacion/index.html`](./presentacion/index.html) |
 | [`app/`](./app/) | Aplicación Java asignada por el docente (`GestorTareas.zip` intacto y código fuente sin modificaciones). | [Ver `app/README.md`](./app/README.md) |
 | [`evidencias/`](./evidencias/) | Las 18 capturas reales de ejecución en consola (`Captura_01.png` a `Captura_18.png`), diagrama de flujo de `validarTarea()` y gráficos de resultados. | [Ver `evidencias/README.md`](./evidencias/README.md) |
 | [`docs/`](./docs/) | Guía oficial del ACA, `Plan.md`, `Resumen_Semanas_y_Sesiones.md`, PDFs semanales (`G1`–`G7`) y transcripciones de sesiones sincrónicas. | [Ver `docs/README.md`](./docs/README.md) |
