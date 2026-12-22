@@ -4,6 +4,7 @@ Repositorio de trabajo y entrega de la **Actividad de Construcción Aplicada (AC
 
 - **Integrantes (Grupo 55525):**
   - Cristian Camilo Tabares Villanueva (`cristian.tabaresv@cun.edu.co`)
+  - Yulieth Esperanza Soto Jiménez (`yulieth.soto@cun.edu.co`)
   - Anyela Daiana Torres Borrero (`anyela.torresb@cun.edu.co`)
 - **Docente:** Ing. Sergio Alexander Mora Novoa
 - **Proyecto:** Diseño y ejecución de pruebas para una aplicación de gestión de tareas en Java (43 casos ejecutados en 4 etapas y 9 defectos documentados).
