@@ -51,16 +51,6 @@
     border-bottom: 1px solid #1e293b;
     flex-shrink: 0;
   }
-  .topbar .badge-speaker {
-    padding: 4px 12px;
-    border-radius: 999px;
-    font-weight: 700;
-    font-size: 12px;
-    letter-spacing: 0.3px;
-  }
-  .speaker-cristian { background: #1d4ed8; color: #fff; }
-  .speaker-yulieth { background: #0d9488; color: #fff; }
-  .speaker-ambos { background: var(--green); color: #fff; }
 
   .progress-wrap {
     height: 4px;
@@ -364,7 +354,6 @@
 
 <div class="topbar">
   <div><strong>ACA Calidad de Software</strong> — Aplicación de Gestión de Tareas (CUN · Grupo 55525)</div>
-  <div id="speakerBadge" class="badge-speaker speaker-ambos">TURNO: CRISTIAN + YULIETH</div>
   <div id="slideCounter">Diapositiva 1 / 11</div>
 </div>
 <div class="progress-wrap"><div id="progressBar" class="progress-bar" style="width: 9%"></div></div>
@@ -848,10 +837,6 @@
 
   function updateUI() {
     slides.forEach((s, i) => s.classList.toggle('active', i === current));
-    const s = slides[current];
-    const badge = document.getElementById('speakerBadge');
-    badge.textContent = s.dataset.label;
-    badge.className = 'badge-speaker speaker-' + s.dataset.speaker;
     document.getElementById('slideCounter').textContent = `Diapositiva ${current + 1} / ${slides.length}`;
     document.getElementById('progressBar').style.width = (((current + 1) / slides.length) * 100) + '%';
     document.getElementById('btnPrev').disabled = current === 0;
