@@ -294,6 +294,18 @@
     line-height: 1.4;
   }
 
+  .link-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .link-card {
+    display: flex; flex-direction: column; gap: 6px;
+    background: #f8fafc; border: 1px solid var(--border); border-left: 5px solid var(--green);
+    border-radius: 10px; padding: 14px 18px; text-decoration: none; color: var(--text);
+    transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  }
+  .link-card:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,0.12); border-color: var(--green-dark); background: var(--green-soft); }
+  .link-card .lc-title { font-size: 15px; font-weight: 800; color: var(--green-dark); }
+  .link-card .lc-desc { font-size: 13px; color: var(--muted); line-height: 1.35; }
+  .link-card .lc-url { font-size: 11.5px; font-family: 'Consolas', monospace; color: var(--blue); word-break: break-all; }
+
   /* Bottom controls */
   .controls {
     height: 52px;
@@ -354,7 +366,7 @@
 
 <div class="topbar">
   <div><strong>ACA Calidad de Software</strong> — Aplicación de Gestión de Tareas (CUN · Grupo 55525)</div>
-  <div id="slideCounter">Diapositiva 1 / 11</div>
+  <div id="slideCounter">Diapositiva 1 / 12</div>
 </div>
 <div class="progress-wrap"><div id="progressBar" class="progress-bar" style="width: 9%"></div></div>
 
@@ -466,8 +478,8 @@
             Todos los resultados esperados se redactaron <strong>antes</strong> de ejecutar cada prueba en consola para garantizar objetividad.
           </div>
         </div>
-        <div class="cap-card" onclick="openModal('../evidencias/graficos/graficos_resultados.png', 'Resultados por técnica de prueba y defectos únicos por severidad')">
-          <img src="../evidencias/graficos/graficos_resultados.png" alt="Gráficos de resultados" style="max-height:310px; background:#fff;" />
+        <div class="cap-card" onclick="openModal('evidencias/graficos/graficos_resultados.png', 'Resultados por técnica de prueba y defectos únicos por severidad')">
+          <img src="evidencias/graficos/graficos_resultados.png" alt="Gráficos de resultados" style="max-height:310px; background:#fff;" />
           <div class="cap-lbl">Clic para ampliar gráficos de resultados y severidades</div>
         </div>
       </div>
@@ -494,12 +506,12 @@
         </tbody>
       </table>
       <div class="grid-2">
-        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_02.png', 'Captura 02 — PF03: Actualizar tarea no modifica la descripción (DEF02)')">
-          <img src="../evidencias/capturas/Captura_02.png" alt="Captura 02" />
+        <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_02.png', 'Captura 02 — PF03: Actualizar tarea no modifica la descripción (DEF02)')">
+          <img src="evidencias/capturas/Captura_02.png" alt="Captura 02" />
           <div class="cap-lbl">Captura 02 (PF03 → DEF02) — Clic para ampliar</div>
         </div>
-        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_04.png', 'Captura 04 — PF05: Excepción IndexOutOfBoundsException al eliminar (DEF01)')">
-          <img src="../evidencias/capturas/Captura_04.png" alt="Captura 04" />
+        <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_04.png', 'Captura 04 — PF05: Excepción IndexOutOfBoundsException al eliminar (DEF01)')">
+          <img src="evidencias/capturas/Captura_04.png" alt="Captura 04" />
           <div class="cap-lbl">Captura 04 (PF05 → DEF01) — Clic para ampliar</div>
         </div>
       </div>
@@ -536,16 +548,16 @@
         </tbody>
       </table>
       <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:12px;">
-        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_05.png', 'Captura 05 — CN01, CN02 y CN03 (título solo espacios aceptado)')">
-          <img src="../evidencias/capturas/Captura_05.png" alt="Captura 05" style="max-height:175px;" />
+        <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_05.png', 'Captura 05 — CN01, CN02 y CN03 (título solo espacios aceptado)')">
+          <img src="evidencias/capturas/Captura_05.png" alt="Captura 05" style="max-height:175px;" />
           <div class="cap-lbl">Captura 05 (CN03) — Ampliar</div>
         </div>
-        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_08.png', 'Captura 08 — CN09 (completar tarea ya completada)')">
-          <img src="../evidencias/capturas/Captura_08.png" alt="Captura 08" style="max-height:175px;" />
+        <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_08.png', 'Captura 08 — CN09 (completar tarea ya completada)')">
+          <img src="evidencias/capturas/Captura_08.png" alt="Captura 08" style="max-height:175px;" />
           <div class="cap-lbl">Captura 08 (CN09) — Ampliar</div>
         </div>
-        <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_09.png', 'Captura 09 — CN11 y CN12 (fecha 2026-02-30 aceptada)')">
-          <img src="../evidencias/capturas/Captura_09.png" alt="Captura 09" style="max-height:175px;" />
+        <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_09.png', 'Captura 09 — CN11 y CN12 (fecha 2026-02-30 aceptada)')">
+          <img src="evidencias/capturas/Captura_09.png" alt="Captura 09" style="max-height:175px;" />
           <div class="cap-lbl">Captura 09 (CN12) — Ampliar</div>
         </div>
       </div>
@@ -578,12 +590,12 @@
           </table>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px;">
-          <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_12.png', 'Captura 12 — VL04 (50 car.) y VL05 (51 car. aceptado por error > 51)')">
-            <img src="../evidencias/capturas/Captura_12.png" alt="Captura 12" style="max-height:190px;" />
+          <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_12.png', 'Captura 12 — VL04 (50 car.) y VL05 (51 car. aceptado por error > 51)')">
+            <img src="evidencias/capturas/Captura_12.png" alt="Captura 12" style="max-height:190px;" />
             <div class="cap-lbl">Captura 12 (VL05: 51 car. → DEF06)</div>
           </div>
-          <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_14.png', 'Captura 14 — VL08 (200 car. rechazada por error >= 200) y VL09 (201 car.)')">
-            <img src="../evidencias/capturas/Captura_14.png" alt="Captura 14" style="max-height:190px;" />
+          <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_14.png', 'Captura 14 — VL08 (200 car. rechazada por error >= 200) y VL09 (201 car.)')">
+            <img src="evidencias/capturas/Captura_14.png" alt="Captura 14" style="max-height:190px;" />
             <div class="cap-lbl">Captura 14 (VL08: 200 car. → DEF07)</div>
           </div>
         </div>
@@ -633,8 +645,8 @@
               <tr><td><strong>Complejidad ciclomática</strong></td><td>V(G) = 6</td></tr>
             </tbody>
           </table>
-          <div class="cap-card" onclick="openModal('../evidencias/capturas/Captura_18.png', 'Captura 18 — CB04, CB05, CB06 y CB07 (prioridad alta en minúsculas aceptada)')">
-            <img src="../evidencias/capturas/Captura_18.png" alt="Captura 18" style="max-height:190px;" />
+          <div class="cap-card" onclick="openModal('evidencias/capturas/Captura_18.png', 'Captura 18 — CB04, CB05, CB06 y CB07 (prioridad alta en minúsculas aceptada)')">
+            <img src="evidencias/capturas/Captura_18.png" alt="Captura 18" style="max-height:190px;" />
             <div class="cap-lbl">Captura 18 (CB07: "alta" → DEF08) — Ampliar</div>
           </div>
         </div>
@@ -650,8 +662,8 @@
     </div>
     <div class="slide-body">
       <div class="grid-2">
-        <div class="cap-card" style="justify-content:center;" onclick="openModal('../evidencias/graficos/diagrama_flujo_validarTarea.png', 'Diagrama de flujo de GestorTareas.validarTarea()')">
-          <img src="../evidencias/graficos/diagrama_flujo_validarTarea.png" alt="Diagrama de flujo" style="max-height:480px; background:#fff;" />
+        <div class="cap-card" style="justify-content:center;" onclick="openModal('evidencias/graficos/diagrama_flujo_validarTarea.png', 'Diagrama de flujo de GestorTareas.validarTarea()')">
+          <img src="evidencias/graficos/diagrama_flujo_validarTarea.png" alt="Diagrama de flujo" style="max-height:480px; background:#fff;" />
           <div class="cap-lbl">Clic para ver el diagrama de flujo en pantalla completa</div>
         </div>
         <div style="display:flex; flex-direction:column; gap:10px;">
@@ -810,6 +822,47 @@
       </div>
       <div class="box-note" style="text-align:center; font-size:15px;">
         <strong>¡Muchas gracias!</strong> — Cristian Camilo Tabares Villanueva &amp; Yulieth Esperanza Soto Jiménez · Grupo 55525 · Calidad de Software (CUN)
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==================== SLIDE 12: RECURSOS Y ACCESOS ==================== -->
+  <section class="slide">
+    <div class="slide-header">
+      <h1>11. Recursos y Accesos del Repositorio</h1>
+      <span class="tag">GitHub &amp; Documentación</span>
+    </div>
+    <div class="slide-body">
+      <div class="box-note">
+        Todos los entregables, el código fuente Java original sin modificaciones, las 18 capturas de consola y la documentación académica están disponibles en el repositorio oficial del proyecto:
+      </div>
+      <div class="link-grid">
+        <a class="link-card" href="https://github.com/soycamiloypunto/calidad_software" target="_blank" rel="noopener">
+          <div class="lc-title">Repositorio General en GitHub</div>
+          <div class="lc-desc">Vista principal del proyecto, estructura de carpetas e índice general (README).</div>
+          <div class="lc-url">github.com/soycamiloypunto/calidad_software</div>
+        </a>
+        <a class="link-card" href="https://github.com/soycamiloypunto/calidad_software/blob/main/entregable/ACA_Calidad_Software_Grupo_55525.docx" target="_blank" rel="noopener">
+          <div class="lc-title">Informe Final ACA (Documento Word)</div>
+          <div class="lc-desc">Documento completo con las 14 secciones, tablas de 43 casos, 9 defectos, glosario y referencias APA 7.</div>
+          <div class="lc-url">entregable/ACA_Calidad_Software_Grupo_55525.docx</div>
+        </a>
+        <a class="link-card" href="https://github.com/soycamiloypunto/calidad_software/tree/main/app" target="_blank" rel="noopener">
+          <div class="lc-title">Aplicación Java Objeto de Prueba (Sin Modificar)</div>
+          <div class="lc-desc">Archivo original GestorTareas.zip y clases Tarea.java, GestorTareas.java y App.java intactas.</div>
+          <div class="lc-url">app/GestorTareas/ &amp; app/GestorTareas.zip</div>
+        </a>
+        <a class="link-card" href="https://github.com/soycamiloypunto/calidad_software/tree/main/evidencias" target="_blank" rel="noopener">
+          <div class="lc-title">Evidencias de Ejecución y Gráficos</div>
+          <div class="lc-desc">Las 18 capturas reales de consola (Captura_01 a Captura_18), diagrama de flujo y gráficos de resultados.</div>
+          <div class="lc-url">evidencias/capturas/ &amp; evidencias/graficos/</div>
+        </a>
+        <a class="link-card" href="https://github.com/soycamiloypunto/calidad_software/tree/main/docs" target="_blank" rel="noopener" style="grid-column: span 2;">
+          <div class="lc-title">Documentación Académica y Guías del Curso</div>
+          <div class="lc-desc">Guía oficial del ACA, Plan inicial de trabajo con rúbricas, resumen de semanas 1–7, guías G1–G7 y transcripciones de sesiones sincrónicas.</div>
+          <div class="lc-url">docs/ (ACA Calidad de Software.pdf, Plan.md, guias/, sesiones/)</div>
+        </a>
       </div>
     </div>
   </section>
