@@ -4,6 +4,7 @@
 .DS_Store
 Thumbs.db
 
-# Guion personal de sustentacion y videos locales
+# Guion personal, plan de desarrollo local y videos locales
 entregable/Guion_Sustentacion.md
+docs/Plan.md
 *.mp4
