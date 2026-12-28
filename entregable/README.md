@@ -2,14 +2,13 @@
 
 Contiene el informe final listo para revisión en Microsoft Word.
 
-## Archivo principal
+## Archivos finales (Grupo 55525)
 
-- **`ACA_Calidad_Software_Grupo_55525.docx`**: Informe completo (Grupo 55525 — Cristian Camilo Tabares Villanueva y Yulieth Esperanza Soto Jiménez) con las 14 secciones obligatorias de la guía, Glosario de términos y Referencias en APA 7, formateado en Arial 12 pt, interlineado 1,5 y márgenes de 2,54 cm (con secciones en horizontal para las tablas amplias de casos y defectos).
+- **`ACA_Calidad_Software_Grupo_55525.pdf`**: Informe final en PDF listo para entrega en **CUN Digital → Tema 6** (incluye las 14 secciones obligatorias, 43 casos de prueba, 18 capturas de consola, diagrama de flujo, gráficos de resultados, 9 defectos, enlace a la sustentación en YouTube, glosario y referencias en APA 7).
+- **`ACA_Calidad_Software_Grupo_55525.docx`**: Versión editable en Microsoft Word del informe final.
 
-## Pendientes antes de subir a CUN Digital (límite: 3 de enero de 2027, 11:59 p.m.)
+## Recordatorio de entrega en CUN Digital (límite: 3 de enero de 2027, 11:59 p.m.)
 
-1. Grabar el video de sustentación con ambos integrantes (máximo 10 minutos), subirlo a YouTube o Google Drive institucional con permisos verificados y pegar el enlace en la **Sección 14**.
-2. Exportar el archivo validado desde Word a **PDF**.
-3. **Entrega individual obligatoria:** Cristian y Yulieth deben subir el mismo PDF cada uno desde su propia cuenta en **CUN Digital → Tema 6** (previa Evaluación Docente 3).
+- **Entrega individual obligatoria:** Tanto Cristian Camilo Tabares Villanueva como Yulieth Esperanza Soto Jiménez deben completar la **Evaluación Docente 3** y subir el mismo archivo `ACA_Calidad_Software_Grupo_55525.pdf` cada uno desde su propia cuenta en **CUN Digital → Tema 6**.
 
 [Volver al README principal](../README.md)
